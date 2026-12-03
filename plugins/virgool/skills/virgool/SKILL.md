@@ -1,6 +1,6 @@
 ---
 name: virgool
-description: "Read-only Virgool (virgool.ir) Persian blog platform: search, posts, authors, topics, publications. Use when the user asks about Virgool Blog (virgool.io) or wants Persian blog posts, forum topics or parenting articles in Iran."
+description: "Read-only Virgool (virgool.ir) Persian blog platform: search, posts, authors, topics, publications. Use when the user asks about Virgool Blog (virgool.ir) or wants Persian blog posts, forum topics or parenting articles in Iran."
 ---
 
 # Virgool Blog

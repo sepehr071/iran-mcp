@@ -1,6 +1,6 @@
 ---
 name: varzesh3
-description: "Read-only Varzesh3 (varzesh3.com) Iranian sports: live scores, tables, fixtures, teams, news. Use when the user asks about Varzesh3 Sports (varzesh3.com) or wants live scores, league tables, fixtures or sports news in Iran."
+description: "Read-only Varzesh3 (varzesh3.com) Iranian sports: live scores, tables, fixtures, teams, news. Use when the user asks about Varzesh3 Sports (varzesh3.ir) or wants live scores, league tables, fixtures or sports news in Iran."
 ---
 
 # Varzesh3 Sports
