@@ -6257,20 +6257,13 @@
     "category": "stocks",
     "site": "https://codal.ir",
     "description": "Read-only codal.ir: search disclosures of Iranian listed companies, read letters and statements.",
-    "version": "0.2.3",
+    "version": "0.2.5",
     "pypi": "codal-mcp",
     "repository": "https://github.com/sepehr071/codal-mcp",
     "registry_name": "io.github.sepehr071/codal-mcp",
     "run": "uvx codal-mcp",
     "read_only": true,
-    "env": [
-      {
-        "name": "CODAL_MCP_PROXY",
-        "isRequired": false,
-        "isSecret": false,
-        "description": "Optional HTTP proxy URL for the codal.ir requests; system proxy settings are ignored. codal.ir often answers only Iranian connections. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
-      }
-    ],
+    "env": [],
     "tool_count": 5,
     "tools": [
       {
