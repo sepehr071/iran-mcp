@@ -20,7 +20,7 @@ The tools below come from the `cbi-mcp` MCP server. If they are not available, i
 - `cb_liquidity`: Get Iran's liquidity (نقدینگی, M2) as numbers from the newest monthly report, plus the latest statements on it.
 - `cb_publications`: List the newest Central Bank publications of one kind with download links (PDF/Excel), newest first.
 - `cb_statistics`: Read one table of the Central Bank's monthly statistics Excel file as rows of numbers and Persian labels.
-- `cb_bond_auctions`: Get the results of the Central Bank's weekly government Islamic securities (sukuk) auctions: sold amounts and yields.
+- `cb_bond_auctions`: Get the Central Bank's weekly government Islamic securities (sukuk) sale auction results.
 - `cb_open_market`: List the Central Bank's weekly open market operation reports and read the newest one's repo auction figures.
 
 ## Rules

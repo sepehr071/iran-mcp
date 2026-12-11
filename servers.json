@@ -42,7 +42,7 @@
       {
         "name": "food_menu",
         "title": "Restaurant menu",
-        "summary": "Get one restaurant's menu: every item with price, discount, packaging fee and availability.",
+        "summary": "Get one restaurant's menu with item prices, discounts and availability.",
         "read_only": true
       },
       {
@@ -456,7 +456,7 @@
       {
         "name": "dk_fresh_search",
         "title": "Search groceries",
-        "summary": "Search or browse Digikala Fresh (supermarket). category_code beats query and also returns sub-categories.",
+        "summary": "Search or browse Digikala Fresh. category_code beats query and also returns sub-categories.",
         "read_only": true
       },
       {
@@ -474,7 +474,7 @@
       {
         "name": "dk_reviews",
         "title": "Product reviews",
-        "summary": "Read customer reviews: stars 1-5 (null = none), text, pros/cons, verified buyer flag.",
+        "summary": "Read customer reviews: stars 1-5 when rated, text, pros/cons, verified buyer flag.",
         "read_only": true
       },
       {
@@ -1560,7 +1560,7 @@
       {
         "name": "kh_store_info",
         "title": "Shipping, returns and store rules",
-        "summary": "Get Khanoumi's order rules from the official FAQ: packaging cost, shipping fees and times, returns, payment and refunds, authenticity guarantee, pink-box rules.",
+        "summary": "Get Khanoumi's order rules: packaging cost, delivery, returns, payment and refunds, authenticity guarantee, pink-box rules.",
         "read_only": true
       },
       {
@@ -1584,7 +1584,7 @@
       {
         "name": "kh_similar",
         "title": "Similar and complementary products",
-        "summary": "List alternatives to a product (about 20) or the products the shop pairs with it, with prices and stock.",
+        "summary": "List alternatives to a product or the products the shop pairs with it, with prices and stock.",
         "read_only": true
       }
     ]
@@ -3744,7 +3744,7 @@
       {
         "name": "ns_zone_check",
         "title": "Tehran traffic and odd-even zone check",
-        "summary": "Check whether a point is inside Tehran's traffic-plan zone or odd-even (air-pollution) zone, with plan hours.",
+        "summary": "Check whether a point is inside an active Tehran traffic or odd-even (air-pollution) zone.",
         "read_only": true
       },
       {
@@ -5742,7 +5742,7 @@
       {
         "name": "ap_search",
         "title": "Search apps",
-        "summary": "Search Cafe Bazaar and/or Myket for apps and games by name; returns package names, ratings and store URLs.",
+        "summary": "Search Cafe Bazaar and/or Myket for apps and games by name, with package names, store URLs and available ratings.",
         "read_only": true
       },
       {
@@ -6851,7 +6851,7 @@
       {
         "name": "cb_bond_auctions",
         "title": "Government bond auctions",
-        "summary": "Get the results of the Central Bank's weekly government Islamic securities (sukuk) auctions: sold amounts and yields.",
+        "summary": "Get the Central Bank's weekly government Islamic securities (sukuk) sale auction results.",
         "read_only": true
       },
       {

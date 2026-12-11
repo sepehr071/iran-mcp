@@ -14,7 +14,7 @@ The tools below come from the `snapp-mcp` MCP server. If they are not available,
 - `food_search`: Search dishes by name near a delivery point, with price, discount and restaurant.
 - `food_find_cheapest`: Find the cheapest way to get a dish: scans menus of nearby open restaurants plus FoodParty deals.
 - `food_restaurants`: List restaurants delivering to a point, with rating, delivery fee, ETA and coupon info.
-- `food_menu`: Get one restaurant's menu: every item with price, discount, packaging fee and availability.
+- `food_menu`: Get one restaurant's menu with item prices, discounts and availability.
 - `food_order_costs`: Get the extra costs and conditions of ordering from one restaurant.
 - `food_reviews`: Read recent customer reviews of a restaurant (rating, text, what they ordered, vendor reply).
 - `food_party_deals`: List today's FoodParty flash deals (deep discounts, limited stock, time window) still in stock.

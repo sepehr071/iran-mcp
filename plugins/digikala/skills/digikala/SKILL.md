@@ -22,10 +22,10 @@ The tools below come from the `digikala-mcp` MCP server. If they are not availab
 - `dk_seller`: Get a seller's reputation (rating 0-5, on-time shipping, cancellations, returns) and products.
 - `dk_deals`: List today's Incredible Offers (flash deals), biggest discount first, in-stock only.
 - `dk_best_sellers`: List current best sellers, overall or in one main category; also returns the main categories' ids for category_id.
-- `dk_fresh_search`: Search or browse Digikala Fresh (supermarket). category_code beats query and also returns sub-categories.
+- `dk_fresh_search`: Search or browse Digikala Fresh. category_code beats query and also returns sub-categories.
 - `dk_product`: Get one product's price, stock, rating, specs and every seller's offer (cheapest first).
 - `dk_price_history`: Get ~30 days of daily buy-box prices (Toman) per color/variant, with lowest and highest.
-- `dk_reviews`: Read customer reviews: stars 1-5 (null = none), text, pros/cons, verified buyer flag.
+- `dk_reviews`: Read customer reviews: stars 1-5 when rated, text, pros/cons, verified buyer flag.
 - `dk_questions`: Read customers' questions (20 per page) with up to 2 answers each (answered_by: buyer, seller, ...).
 - `dk_similar`: List products similar to one (same kind, other models and brands); sort='cheapest' for cheaper ones.
 - `dk_compare`: Compare 2-4 products side by side: price and rating, then the spec rows where they differ.
