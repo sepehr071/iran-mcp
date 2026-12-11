@@ -154,30 +154,31 @@ def banner(fa: bool, catalog: list, h: int = H) -> str:
 
 # Release banner: version and the changelog's headline numbers, updated by hand each release.
 # (figure, Persian figure, English line, Persian line, colour)
-RELEASE = "v2.5"
+RELEASE = "v2.6"
 HIGHLIGHTS = [
-    ("+19", "+۱۹", "new servers", "سرور تازه", "#2fe0cf"),
-    ("5", "۵", "new categories", "دستهٔ تازه", "#ffc23d"),
-    ("+156", "+۱۵۶", "new tools", "ابزار تازه", "#ff5c8f"),
-    ("Same", "همان", "tool names", "نام ابزارها", "#7c3aed"),
+    ("+1", "+۱", "new server", "سرور تازه", "#2fe0cf"),
+    ("+18", "+۱۸", "Ganjoor tools", "ابزار گنجور", "#ffc23d"),
+    ("38", "۳۸", "server source updates", "سرور با کد به\u200cروز", "#ff5c8f"),
+    ("Git", "Git", "pinned source release", "انتشار کد منبع", "#7c3aed"),
 ]
 
 
 def release(fa: bool, catalog: list, h: int = H) -> str:
     servers, tools = len(catalog), sum(s["tool_count"] for s in catalog)
+    read_only = sum(s["read_only"] for s in catalog)
     card_x, panel_x = (650, 40) if fa else (40, 670)
     if fa:
         anchor, tx, font = "end", card_x + 590 - 44, PERSIAN
-        title, subtitle, changes = "۱۹ سرور تازه", "ویدیو، رادیو، سینما، قطار و هوا", "همهٔ تغییرها: CHANGELOG.md"
+        title, subtitle, changes = "رفع خطاها", "گنجور به فهرست اضافه شد", "همهٔ تغییرها: CHANGELOG.md"
         stats = [(f"{servers} سرور".translate(FA_DIGITS), "#2fe0cf", 140),
                  (f"{tools} ابزار".translate(FA_DIGITS), "#ffc23d", 140),
-                 ("فقط خواندنی", "#ff5c8f", 170)]
+                 (f"{read_only} فقط خواندنی".translate(FA_DIGITS), "#ff5c8f", 170)]
         desc = f"iran-mcp {RELEASE}: " + "، ".join(f"{n} {fa_line}" for _, n, _, fa_line, _ in HIGHLIGHTS)
     else:
         anchor, tx, font = "start", card_x + 44, LATIN
-        title, subtitle, changes = "19 new servers.", "Video, radio, trains, weather.", "Full changelog: CHANGELOG.md"
+        title, subtitle, changes = "Audit fixes", "Ganjoor joins the catalog.", "Full changelog: CHANGELOG.md"
         stats = [(f"{servers} servers", "#2fe0cf", 150), (f"{tools} tools", "#ffc23d", 140),
-                 ("Read-only", "#ff5c8f", 150)]
+                 (f"{read_only} read-only", "#ff5c8f", 150)]
         desc = f"iran-mcp {RELEASE}: " + ", ".join(f"{n} {en_line}" for n, _, en_line, _, _ in HIGHLIGHTS)
 
     out = []

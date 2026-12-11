@@ -9,7 +9,7 @@ Unofficial read-only Snappfood & SnappMarket: search food and groceries, compare
 - `food_search`: Search dishes by name near a delivery point, with price, discount and restaurant.
 - `food_find_cheapest`: Find the cheapest way to get a dish: scans menus of nearby open restaurants plus FoodParty deals.
 - `food_restaurants`: List restaurants delivering to a point, with rating, delivery fee, ETA and coupon info.
-- `food_menu`: Get one restaurant's menu: every item with price, discount, packaging fee and availability.
+- `food_menu`: Get one restaurant's menu with item prices, discounts and availability.
 - `food_order_costs`: Get the extra costs and conditions of ordering from one restaurant.
 - `food_reviews`: Read recent customer reviews of a restaurant (rating, text, what they ordered, vendor reply).
 - `food_party_deals`: List today's FoodParty flash deals (deep discounts, limited stock, time window) still in stock.
@@ -80,10 +80,10 @@ Unofficial read-only Digikala: search products, compare sellers, price history, 
 - `dk_seller`: Get a seller's reputation (rating 0-5, on-time shipping, cancellations, returns) and products.
 - `dk_deals`: List today's Incredible Offers (flash deals), biggest discount first, in-stock only.
 - `dk_best_sellers`: List current best sellers, overall or in one main category; also returns the main categories' ids for category_id.
-- `dk_fresh_search`: Search or browse Digikala Fresh (supermarket). category_code beats query and also returns sub-categories.
+- `dk_fresh_search`: Search or browse Digikala Fresh. category_code beats query and also returns sub-categories.
 - `dk_product`: Get one product's price, stock, rating, specs and every seller's offer (cheapest first).
 - `dk_price_history`: Get ~30 days of daily buy-box prices (Toman) per color/variant, with lowest and highest.
-- `dk_reviews`: Read customer reviews: stars 1-5 (null = none), text, pros/cons, verified buyer flag.
+- `dk_reviews`: Read customer reviews: stars 1-5 when rated, text, pros/cons, verified buyer flag.
 - `dk_questions`: Read customers' questions (20 per page) with up to 2 answers each (answered_by: buyer, seller, ...).
 - `dk_similar`: List products similar to one (same kind, other models and brands); sort='cheapest' for cheaper ones.
 - `dk_compare`: Compare 2-4 products side by side: price and rating, then the spec rows where they differ.
@@ -274,11 +274,11 @@ Unofficial read-only Khanoumi: search cosmetics and skin care, compare prices, s
 - `kh_categories`: List Khanoumi's category tree with ids, URL paths and product counts.
 - `kh_brands`: Find brands by name (about 3,200) with their slugs, for the `brands` of kh_browse / kh_filters.
 - `kh_deals`: List today's home-page deals (daily pink box "جعبه صورتی" and other rows), biggest discount first, plus the public discount code of the pop-up campaign.
-- `kh_store_info`: Get Khanoumi's order rules from the official FAQ: packaging cost, shipping fees and times, returns, payment and refunds, authenticity guarantee, pink-box rules.
+- `kh_store_info`: Get Khanoumi's order rules: packaging cost, delivery, returns, payment and refunds, authenticity guarantee, pink-box rules.
 - `kh_blog_search`: Search the Khanoumi magazine (مجله خانومی): buying guides, care routines, ingredient explainers, with links.
 - `kh_product`: Get one product's full record: price and discount (Toman), every shade / size / seller variant with its own price, stock and max quantity, rating, brand, categories, attributes and description.
 - `kh_reviews`: Read customer comments on a product, newest first, with a verified-buyer flag and photos.
-- `kh_similar`: List alternatives to a product (about 20) or the products the shop pairs with it, with prices and stock.
+- `kh_similar`: List alternatives to a product or the products the shop pairs with it, with prices and stock.
 
 ## Asal Banoo (`asalbanoo-mcp`, 12 tools)
 
@@ -659,7 +659,7 @@ Read-only Neshan map of Iran: places, reviews, photos, routes, travel times, zon
 - `ns_air_quality`: Get today's air quality index (AQI) of an Iranian city from Neshan, with pollutants and the readings of each station.
 - `ns_route`: Get car, motorcycle, bicycle or walking directions on Neshan: distance, travel time and turn-by-turn steps.
 - `ns_travel_times`: Get the travel time from one point to several places on Neshan, fastest first.
-- `ns_zone_check`: Check whether a point is inside Tehran's traffic-plan zone or odd-even (air-pollution) zone, with plan hours.
+- `ns_zone_check`: Check whether a point is inside an active Tehran traffic or odd-even (air-pollution) zone.
 - `ns_transit_route`: Get bus, BRT and metro options between two points on Neshan, with lines, stops, walking and fares.
 
 ## Balad Maps (`balad-mcp`, 9 tools)
@@ -1011,7 +1011,7 @@ Read-only Karlancer (karlancer.com) freelance projects, freelancers and services
 
 Unofficial read-only Cafe Bazaar and Myket: search apps, compare versions and ratings, top lists.
 
-- `ap_search`: Search Cafe Bazaar and/or Myket for apps and games by name; returns package names, ratings and store URLs.
+- `ap_search`: Search Cafe Bazaar and/or Myket for apps and games by name, with package names, store URLs and available ratings.
 - `ap_app`: Get one app's metadata from one store: version, rating and rating count, installs, size, update date, developer, price, description.
 - `ap_compare`: Compare one package across Cafe Bazaar and Myket: version, rating, rating count, installs, size, update date, price.
 - `ap_top`: List the top ('best') or newest ('new') apps or games of a store, per category or store-wide.
@@ -1210,7 +1210,7 @@ Read-only Central Bank of Iran (cbi.ir): official FX rates, inflation, policy ra
 - `cb_liquidity`: Get Iran's liquidity (نقدینگی, M2) as numbers from the newest monthly report, plus the latest statements on it.
 - `cb_publications`: List the newest Central Bank publications of one kind with download links (PDF/Excel), newest first.
 - `cb_statistics`: Read one table of the Central Bank's monthly statistics Excel file as rows of numbers and Persian labels.
-- `cb_bond_auctions`: Get the results of the Central Bank's weekly government Islamic securities (sukuk) auctions: sold amounts and yields.
+- `cb_bond_auctions`: Get the Central Bank's weekly government Islamic securities (sukuk) sale auction results.
 - `cb_open_market`: List the Central Bank's weekly open market operation reports and read the newest one's repo auction figures.
 
 ## Statistical Centre of Iran (`amar-mcp`, 12 tools)

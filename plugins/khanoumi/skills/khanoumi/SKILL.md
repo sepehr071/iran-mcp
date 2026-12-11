@@ -18,11 +18,11 @@ The tools below come from the `khanoumi-mcp` MCP server. If they are not availab
 - `kh_categories`: List Khanoumi's category tree with ids, URL paths and product counts.
 - `kh_brands`: Find brands by name (about 3,200) with their slugs, for the `brands` of kh_browse / kh_filters.
 - `kh_deals`: List today's home-page deals (daily pink box "جعبه صورتی" and other rows), biggest discount first, plus the public discount code of the pop-up campaign.
-- `kh_store_info`: Get Khanoumi's order rules from the official FAQ: packaging cost, shipping fees and times, returns, payment and refunds, authenticity guarantee, pink-box rules.
+- `kh_store_info`: Get Khanoumi's order rules: packaging cost, delivery, returns, payment and refunds, authenticity guarantee, pink-box rules.
 - `kh_blog_search`: Search the Khanoumi magazine (مجله خانومی): buying guides, care routines, ingredient explainers, with links.
 - `kh_product`: Get one product's full record: price and discount (Toman), every shade / size / seller variant with its own price, stock and max quantity, rating, brand, categories, attributes and description.
 - `kh_reviews`: Read customer comments on a product, newest first, with a verified-buyer flag and photos.
-- `kh_similar`: List alternatives to a product (about 20) or the products the shop pairs with it, with prices and stock.
+- `kh_similar`: List alternatives to a product or the products the shop pairs with it, with prices and stock.
 
 ## Rules
 

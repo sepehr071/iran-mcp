@@ -20,7 +20,7 @@ The tools below come from the `neshan-mcp` MCP server. If they are not available
 - `ns_air_quality`: Get today's air quality index (AQI) of an Iranian city from Neshan, with pollutants and the readings of each station.
 - `ns_route`: Get car, motorcycle, bicycle or walking directions on Neshan: distance, travel time and turn-by-turn steps.
 - `ns_travel_times`: Get the travel time from one point to several places on Neshan, fastest first.
-- `ns_zone_check`: Check whether a point is inside Tehran's traffic-plan zone or odd-even (air-pollution) zone, with plan hours.
+- `ns_zone_check`: Check whether a point is inside an active Tehran traffic or odd-even (air-pollution) zone.
 - `ns_transit_route`: Get bus, BRT and metro options between two points on Neshan, with lines, stops, walking and fares.
 
 ## Rules

@@ -11,7 +11,7 @@ The tools below come from the `iran-apps-mcp` MCP server. If they are not availa
 
 ## Tools
 
-- `ap_search`: Search Cafe Bazaar and/or Myket for apps and games by name; returns package names, ratings and store URLs.
+- `ap_search`: Search Cafe Bazaar and/or Myket for apps and games by name, with package names, store URLs and available ratings.
 - `ap_app`: Get one app's metadata from one store: version, rating and rating count, installs, size, update date, developer, price, description.
 - `ap_compare`: Compare one package across Cafe Bazaar and Myket: version, rating, rating count, installs, size, update date, price.
 - `ap_top`: List the top ('best') or newest ('new') apps or games of a store, per category or store-wide.

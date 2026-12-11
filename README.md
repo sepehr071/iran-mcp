@@ -20,13 +20,35 @@ Install them as Claude Code plugins with skills, or as Agent Skills for Codex, C
 
 Web catalog (in Persian): [mcpfarsi.ir](https://mcpfarsi.ir/), the Persian MCP marketplace.
 
-[What's new](#whats-new-in-v25) · [Quick start](#quick-start) · [The servers](#the-servers) · [For AI agents](#for-ai-agents) · [All tools](TOOLS.md) · [FAQ](#faq)
+[What's new](#whats-new-in-v26) · [Quick start](#quick-start) · [The servers](#the-servers) · [For AI agents](#for-ai-agents) · [All tools](TOOLS.md) · [FAQ](#faq)
 
 </div>
 
 ---
 
-## What's new in v2.5
+## What's new in v2.6
+
+<img src="assets/release-v2.6.svg" alt="iran-mcp v2.6: Ganjoor poetry and 38 audited server source updates" width="100%">
+
+- **Persian poetry:** [ganjoor-mcp](https://github.com/sepehr071/ganjoor-mcp) adds 18 tools for finding poems and quoted verses, reading couplet meanings, and exploring poets, meters, and recitations.
+- **Shopping:** Digikala category, seller, deals, and Fresh product reads were restored. Snapp Food menus, Okala offers, and Shopino listings were repaired.
+- **Travel and healthcare:** Flytoday hotel-place search is back and train stops stay available when wagon details are missing. Doctoreto center and magazine reads were restored.
+- **Public data:** Amar and CBI handle current report layouts. TGJU symbol search can use public listings during index or quote-feed errors.
+
+This release updates 38 audited server source pins. See the [full changelog](CHANGELOG.md#v26-2026-12-11) for the fixes and live verification limits.
+
+### Run the v2.6 source snapshot
+
+The tag pins the audited source commits. Marketplace plugins and `.mcp.json` use the individual package versions published to PyPI. To run a fix from this source snapshot, clone the tag with its submodules and launch the selected server from its local package directory:
+
+```bash
+git clone --branch v2.6 --recurse-submodules https://github.com/sepehr071/iran-mcp.git
+cd iran-mcp
+uvx --from ./servers/digikala-mcp digikala-mcp
+```
+
+<details>
+<summary><b>What's new in v2.5</b></summary>
 
 <img src="assets/release-v2.5.svg" alt="iran-mcp v2.5: 19 new servers, 5 new categories, 156 new tools, same tool names" width="100%">
 
@@ -46,6 +68,8 @@ Web catalog (in Persian): [mcpfarsi.ir](https://mcpfarsi.ir/), the Persian MCP m
 - **Every server updated** to its latest release. Tool names of the existing servers are unchanged.
 
 Full list: [CHANGELOG.md](CHANGELOG.md).
+
+</details>
 
 <details>
 <summary><b>What's new in v2.4</b></summary>
