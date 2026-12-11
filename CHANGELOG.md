@@ -1,10 +1,40 @@
 # Changelog
 
-## Unreleased
+## v2.6 (2026-12-11)
+
+Ganjoor adds 18 Persian poetry tools. The catalog also updates 38 audited server source pins with changes from 45 merged public PRs.
 
 ### Added
 
 - **[ganjoor-mcp](https://github.com/sepehr071/ganjoor-mcp)**, 18 tools: Ganjoor classical Persian poetry: poem search by words or meaning, quoted-line lookup, poems with couplet meanings, poets, books, meters, recitations, Hafez faal. New `literature` category.
+
+### Fixed in the source snapshot
+
+- **Digikala** restores category and seller listings, Incredible Offers, and Fresh product detail with matching shop and product IDs. Current category lookup returns main categories, matches, and featured children when the legacy tree fails. Results from that fallback carry `complete: false`. [Categories and sellers](https://github.com/sepehr071/digikala-mcp/pull/12) · [Offers](https://github.com/sepehr071/digikala-mcp/pull/13) · [Fresh](https://github.com/sepehr071/digikala-mcp/pull/14) · [Category lookup](https://github.com/sepehr071/digikala-mcp/pull/15)
+- **Snapp, Okala, and Shopino** restore public Food menus, storefront offers and deal details, and curated listings and courier cities, respectively. Snapp Market treats HTTP 204 as an empty search. [Snapp](https://github.com/sepehr071/snapp-mcp/pull/13) · [Okala](https://github.com/sepehr071/okala-mcp/pull/11) · [Shopino](https://github.com/sepehr071/shopino-mcp/pull/11)
+- **30book and Fidibo** recover rendered book details and sort each Fidibo result page by payable price. [30book](https://github.com/sepehr071/30book-mcp/pull/1) · [Fidibo](https://github.com/sepehr071/fidibo-mcp/pull/1)
+- **Darukade, Emalls, and Masterkala** handle canonical product redirects, current category and seller link casing, and single-image product records. [Darukade](https://github.com/sepehr071/darukade-mcp/pull/6) · [Emalls](https://github.com/sepehr071/emalls-ir-mcp/pull/7) · [Masterkala](https://github.com/sepehr071/masterkala-mcp/pull/11)
+- **Divar** restores displayed deposits and rent from rental listings and handles the current post-category field. [Divar](https://github.com/sepehr071/divar-mcp/pull/1)
+- **Doctoreto** restores center search and public magazine search, summaries, and article text. [Centers](https://github.com/sepehr071/doctoreto-mcp/pull/11) · [Magazine](https://github.com/sepehr071/doctoreto-mcp/pull/12)
+- **Flytoday, Jabama, and mrBilit** restore hotel-place search, retain train stops when optional wagon details fail, recover FAQ search, and match the quoted mrBilit fare when the provider changes fare order. [Flytoday hotels](https://github.com/sepehr071/flytoday-mcp/pull/11) · [Flytoday train stops](https://github.com/sepehr071/flytoday-mcp/pull/12) · [Jabama](https://github.com/sepehr071/jabama-mcp/pull/11) · [mrBilit](https://github.com/sepehr071/mrbilit-mcp/pull/11)
+- **Neshan and Khanoumi** expose current provider state, including inactive traffic plans and explicitly disabled similar-product recommendations. [Neshan](https://github.com/sepehr071/neshan-mcp/pull/6) · [Khanoumi](https://github.com/sepehr071/khanoumi-mcp/pull/12)
+- **Amar, CBI, IME, and Iran Tax** handle current labour, household, CPI, auction, repo, and tax reports. IME explains an empty live board and points to daily history. [Amar labour](https://github.com/sepehr071/amar-mcp/pull/7) · [Amar household and CPI](https://github.com/sepehr071/amar-mcp/pull/8) · [CBI](https://github.com/sepehr071/cbi-mcp/pull/1) · [IME](https://github.com/sepehr071/ime-mcp/pull/1) · [Iran Tax](https://github.com/sepehr071/iran-tax-mcp/pull/1)
+- **Iran Crypto** uses Tetherland's current market-data host and Bit24's positive USDT quotes. **TGJU** searches public market directories during search-index errors and keeps symbol lookup available during quote-feed errors. [Iran Crypto](https://github.com/sepehr071/iran-crypto-mcp/pull/14) · [TGJU directory](https://github.com/sepehr071/tgju-mcp/pull/10) · [TGJU quote fallback](https://github.com/sepehr071/tgju-mcp/pull/11)
+- **Iran Insurance** restores BimeBazar public place lookups and travel quotes on the current wizard host. [Iran Insurance](https://github.com/sepehr071/iran-insurance-mcp/pull/6)
+- **Iran Apps and Iran Downloads** handle current Cafe Bazaar app lists and cursor pagination, and use the current P30Download search form and result cards. P30Download item details and the latest feed passed live. [Iran Apps](https://github.com/sepehr071/iran-apps-mcp/pull/10) · [Iran Downloads](https://github.com/sepehr071/iran-downloads-mcp/pull/10)
+- **Gamefa, Iran News, Varzesh3, and Time.ir** restore related articles, migrate Varzesh3 RSS and search to its current domain, and recover calendar and occasions reads. [Gamefa](https://github.com/sepehr071/gamefa-mcp/pull/1) · [Iran News](https://github.com/sepehr071/iran-news-mcp/pull/2) · [Varzesh3](https://github.com/sepehr071/varzesh3-mcp/pull/2) · [Time.ir](https://github.com/sepehr071/time-ir-mcp/pull/1)
+
+### Verification
+
+- Updated live checks for Banimode inventory, Digistyle variant pricing, IFB holidays, Safar724 seat details, IRSC event responses, Iranketab award filters, Maktabkhooneh course publishers, Quera registration status, and Torob seller catalogs and pagination.
+  [Banimode](https://github.com/sepehr071/banimode-mcp/pull/10) · [Digistyle](https://github.com/sepehr071/digistyle-mcp/pull/6) · [IFB](https://github.com/sepehr071/ifb-mcp/pull/1) · [Safar724](https://github.com/sepehr071/iran-bus-mcp/pull/6) · [IRSC](https://github.com/sepehr071/iran-quake-mcp/pull/10) · [Iranketab](https://github.com/sepehr071/iranketab-mcp/pull/1) · [Maktabkhooneh](https://github.com/sepehr071/maktabkhooneh-mcp/pull/10) · [Quera](https://github.com/sepehr071/quera-mcp/pull/6) · [Torob](https://github.com/sepehr071/torob-mcp/pull/1)
+
+### Live limits
+
+- The full legacy Digikala category tree remains unavailable. Current Fresh shop search was verified in a browser guest session. Standalone requests to that search route returned HTTP 500.
+- P30Download and Soft98 can still reject MCP search requests. The IFB market-watch check awaits a trading session.
+
+The tag pins these source commits. Marketplace plugins and `.mcp.json` resolve individual published PyPI package versions. To run the tagged source, see [Run the v2.6 source snapshot](README.md#run-the-v26-source-snapshot).
 
 ## v2.5 (2026-11-18)
 
