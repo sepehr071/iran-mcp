@@ -3,235 +3,235 @@
     "snapp": {
       "command": "uvx",
       "args": [
-        "snapp-mcp@0.4.2"
+        "snapp-mcp@0.4.3"
       ]
     },
     "okala": {
       "command": "uvx",
       "args": [
-        "okala-mcp@0.4.2"
+        "okala-mcp@0.4.3"
       ]
     },
     "tapsifood": {
       "command": "uvx",
       "args": [
-        "tapsifood-mcp@0.2.2"
+        "tapsifood-mcp@0.2.3"
       ]
     },
     "digikala": {
       "command": "uvx",
       "args": [
-        "digikala-mcp@0.6.3"
+        "digikala-mcp@0.6.4"
       ]
     },
     "technolife": {
       "command": "uvx",
       "args": [
-        "technolife-mcp@0.5.3"
+        "technolife-mcp@0.5.4"
       ]
     },
     "masterkala": {
       "command": "uvx",
       "args": [
-        "masterkala-mcp@0.5.2"
+        "masterkala-mcp@0.5.3"
       ]
     },
     "baneh": {
       "command": "uvx",
       "args": [
-        "baneh-mcp@0.2.2"
+        "baneh-mcp@0.2.3"
       ]
     },
     "torob": {
       "command": "uvx",
       "args": [
-        "torob-mcp@0.2.3"
+        "torob-mcp@0.2.4"
       ]
     },
     "basalam": {
       "command": "uvx",
       "args": [
-        "basalam-mcp@0.2.2"
+        "basalam-mcp@0.2.3"
       ]
     },
     "emalls-ir": {
       "command": "uvx",
       "args": [
-        "emalls-ir-mcp@0.2.1"
+        "emalls-ir-mcp@0.2.2"
       ]
     },
     "mobile-ir": {
       "command": "uvx",
       "args": [
-        "mobile-ir-mcp@0.2.2"
+        "mobile-ir-mcp@0.2.3"
       ]
     },
     "zoomit": {
       "command": "uvx",
       "args": [
-        "zoomit-mcp@0.2.2"
+        "zoomit-mcp@0.2.3"
       ]
     },
     "snappshop": {
       "command": "uvx",
       "args": [
-        "snappshop-mcp@0.2.2"
+        "snappshop-mcp@0.2.3"
       ]
     },
     "khanoumi": {
       "command": "uvx",
       "args": [
-        "khanoumi-mcp@0.4.2"
+        "khanoumi-mcp@0.4.3"
       ]
     },
     "asalbanoo": {
       "command": "uvx",
       "args": [
-        "asalbanoo-mcp@0.5.2"
+        "asalbanoo-mcp@0.5.3"
       ]
     },
     "shopino": {
       "command": "uvx",
       "args": [
-        "shopino-mcp@0.5.2"
+        "shopino-mcp@0.5.3"
       ]
     },
     "banimode": {
       "command": "uvx",
       "args": [
-        "banimode-mcp@0.2.2"
+        "banimode-mcp@0.2.3"
       ]
     },
     "digistyle": {
       "command": "uvx",
       "args": [
-        "digistyle-mcp@0.1.1"
+        "digistyle-mcp@0.1.2"
       ]
     },
     "divar": {
       "command": "uvx",
       "args": [
-        "divar-mcp@0.3.2"
+        "divar-mcp@0.3.3"
       ]
     },
     "sheypoor": {
       "command": "uvx",
       "args": [
-        "sheypoor-mcp@0.2.2"
+        "sheypoor-mcp@0.2.3"
       ]
     },
     "kilid": {
       "command": "uvx",
       "args": [
-        "kilid-mcp@0.1.2"
+        "kilid-mcp@0.1.3"
       ]
     },
     "bama-ir": {
       "command": "uvx",
       "args": [
-        "bama-ir-mcp@0.2.1"
+        "bama-ir-mcp@0.2.2"
       ]
     },
     "karnameh": {
       "command": "uvx",
       "args": [
-        "karnameh-mcp@0.2.1"
+        "karnameh-mcp@0.2.2"
       ]
     },
     "hamrah-mechanic": {
       "command": "uvx",
       "args": [
-        "hamrah-mechanic-mcp@0.2.1"
+        "hamrah-mechanic-mcp@0.2.2"
       ]
     },
     "khodro45": {
       "command": "uvx",
       "args": [
-        "khodro45-mcp@0.1.1"
+        "khodro45-mcp@0.1.2"
       ]
     },
     "otaghak": {
       "command": "uvx",
       "args": [
-        "otaghak-mcp@0.4.2"
+        "otaghak-mcp@0.4.3"
       ]
     },
     "jabama": {
       "command": "uvx",
       "args": [
-        "jabama-mcp@0.5.2"
+        "jabama-mcp@0.5.3"
       ]
     },
     "mrbilit": {
       "command": "uvx",
       "args": [
-        "mrbilit-mcp@0.5.2"
+        "mrbilit-mcp@0.5.3"
       ]
     },
     "flytoday": {
       "command": "uvx",
       "args": [
-        "flytoday-mcp@0.4.2"
+        "flytoday-mcp@0.4.3"
       ]
     },
     "alibaba-ir": {
       "command": "uvx",
       "args": [
-        "alibaba-ir-mcp@0.2.1"
+        "alibaba-ir-mcp@0.2.2"
       ]
     },
     "eghamat24": {
       "command": "uvx",
       "args": [
-        "eghamat24-mcp@0.2.1"
+        "eghamat24-mcp@0.2.2"
       ]
     },
     "snapptrip": {
       "command": "uvx",
       "args": [
-        "snapptrip-mcp@0.1.2"
+        "snapptrip-mcp@0.1.3"
       ]
     },
     "raja": {
       "command": "uvx",
       "args": [
-        "raja-mcp@0.1.2"
+        "raja-mcp@0.1.3"
       ]
     },
     "iran-bus": {
       "command": "uvx",
       "args": [
-        "iran-bus-mcp@0.1.2"
+        "iran-bus-mcp@0.1.3"
       ]
     },
     "neshan": {
       "command": "uvx",
       "args": [
-        "neshan-mcp@0.2.2"
+        "neshan-mcp@0.2.3"
       ]
     },
     "balad": {
       "command": "uvx",
       "args": [
-        "balad-mcp@0.2.2"
+        "balad-mcp@0.2.3"
       ]
     },
     "iran-roads": {
       "command": "uvx",
       "args": [
-        "iran-roads-mcp@0.1.2"
+        "iran-roads-mcp@0.1.3"
       ]
     },
     "paziresh24": {
       "command": "uvx",
       "args": [
-        "paziresh24-mcp@0.5.2"
+        "paziresh24-mcp@0.5.3"
       ]
     },
     "doctoreto": {
       "command": "uvx",
       "args": [
-        "doctoreto-mcp@0.5.2"
+        "doctoreto-mcp@0.5.3"
       ]
     },
     "exiryab": {
@@ -243,295 +243,295 @@
     "darukade": {
       "command": "uvx",
       "args": [
-        "darukade-mcp@0.2.1"
+        "darukade-mcp@0.2.2"
       ]
     },
     "taaghche": {
       "command": "uvx",
       "args": [
-        "taaghche-mcp@0.4.2"
+        "taaghche-mcp@0.4.3"
       ]
     },
     "fidibo": {
       "command": "uvx",
       "args": [
-        "fidibo-mcp@0.4.2"
+        "fidibo-mcp@0.4.3"
       ]
     },
     "30book": {
       "command": "uvx",
       "args": [
-        "30book-mcp@0.4.2"
+        "30book-mcp@0.4.3"
       ]
     },
     "iranketab": {
       "command": "uvx",
       "args": [
-        "iranketab-mcp@0.2.2"
+        "iranketab-mcp@0.2.3"
       ]
     },
     "maktabkhooneh": {
       "command": "uvx",
       "args": [
-        "maktabkhooneh-mcp@0.2.2"
+        "maktabkhooneh-mcp@0.2.3"
       ]
     },
     "faradars": {
       "command": "uvx",
       "args": [
-        "faradars-mcp@0.2.2"
+        "faradars-mcp@0.2.3"
       ]
     },
     "jobinja": {
       "command": "uvx",
       "args": [
-        "jobinja-mcp@0.2.1"
+        "jobinja-mcp@0.2.2"
       ]
     },
     "jobvision": {
       "command": "uvx",
       "args": [
-        "jobvision-mcp@0.2.1"
+        "jobvision-mcp@0.2.2"
       ]
     },
     "irantalent": {
       "command": "uvx",
       "args": [
-        "irantalent-mcp@0.2.1"
+        "irantalent-mcp@0.2.2"
       ]
     },
     "quera": {
       "command": "uvx",
       "args": [
-        "quera-mcp@0.2.1"
+        "quera-mcp@0.2.2"
       ]
     },
     "iran-jobs": {
       "command": "uvx",
       "args": [
-        "iran-jobs-mcp@0.2.1"
+        "iran-jobs-mcp@0.2.2"
       ]
     },
     "ponisha": {
       "command": "uvx",
       "args": [
-        "ponisha-mcp@0.2.1"
+        "ponisha-mcp@0.2.2"
       ]
     },
     "karlancer": {
       "command": "uvx",
       "args": [
-        "karlancer-mcp@0.2.2"
+        "karlancer-mcp@0.2.3"
       ]
     },
     "iran-apps": {
       "command": "uvx",
       "args": [
-        "iran-apps-mcp@0.2.2"
+        "iran-apps-mcp@0.2.3"
       ]
     },
     "iran-downloads": {
       "command": "uvx",
       "args": [
-        "iran-downloads-mcp@0.2.2"
+        "iran-downloads-mcp@0.2.3"
       ]
     },
     "iran-cloud-status": {
       "command": "uvx",
       "args": [
-        "iran-cloud-status-mcp@0.2.1"
+        "iran-cloud-status-mcp@0.2.2"
       ]
     },
     "tgju": {
       "command": "uvx",
       "args": [
-        "tgju-mcp@0.2.2"
+        "tgju-mcp@0.2.3"
       ]
     },
     "iran-crypto": {
       "command": "uvx",
       "args": [
-        "iran-crypto-mcp@0.5.2"
+        "iran-crypto-mcp@0.5.3"
       ]
     },
     "milligold": {
       "command": "uvx",
       "args": [
-        "milligold-mcp@0.3.2"
+        "milligold-mcp@0.3.3"
       ]
     },
     "iran-gold": {
       "command": "uvx",
       "args": [
-        "iran-gold-mcp@0.4.2"
+        "iran-gold-mcp@0.4.3"
       ]
     },
     "tsetmc": {
       "command": "uvx",
       "args": [
-        "tsetmc-mcp@0.2.2"
+        "tsetmc-mcp@0.2.3"
       ]
     },
     "codal": {
       "command": "uvx",
       "args": [
-        "codal-mcp@0.2.5"
+        "codal-mcp@0.2.6"
       ]
     },
     "ifb": {
       "command": "uvx",
       "args": [
-        "ifb-mcp@0.2.1"
+        "ifb-mcp@0.2.2"
       ]
     },
     "fipiran": {
       "command": "uvx",
       "args": [
-        "fipiran-mcp@0.2.1"
+        "fipiran-mcp@0.2.2"
       ]
     },
     "ime": {
       "command": "uvx",
       "args": [
-        "ime-mcp@0.2.2"
+        "ime-mcp@0.2.3"
       ]
     },
     "iran-brokers": {
       "command": "uvx",
       "args": [
-        "iran-brokers-mcp@0.2.2"
+        "iran-brokers-mcp@0.2.3"
       ]
     },
     "cbi": {
       "command": "uvx",
       "args": [
-        "cbi-mcp@0.2.1"
+        "cbi-mcp@0.2.2"
       ]
     },
     "amar": {
       "command": "uvx",
       "args": [
-        "amar-mcp@0.2.3"
+        "amar-mcp@0.2.4"
       ]
     },
     "iran-news": {
       "command": "uvx",
       "args": [
-        "iran-news-mcp@0.3.2"
+        "iran-news-mcp@0.3.3"
       ]
     },
     "digiato": {
       "command": "uvx",
       "args": [
-        "digiato-mcp@0.1.1"
+        "digiato-mcp@0.1.2"
       ]
     },
     "varzesh3": {
       "command": "uvx",
       "args": [
-        "varzesh3-mcp@0.2.2"
+        "varzesh3-mcp@0.2.3"
       ]
     },
     "gamefa": {
       "command": "uvx",
       "args": [
-        "gamefa-mcp@0.2.1"
+        "gamefa-mcp@0.2.2"
       ]
     },
     "iran-vod": {
       "command": "uvx",
       "args": [
-        "iran-vod-mcp@0.2.1"
+        "iran-vod-mcp@0.2.2"
       ]
     },
     "aparat": {
       "command": "uvx",
       "args": [
-        "aparat-mcp@0.1.2"
+        "aparat-mcp@0.1.3"
       ]
     },
     "namasha": {
       "command": "uvx",
       "args": [
-        "namasha-mcp@0.1.1"
+        "namasha-mcp@0.1.2"
       ]
     },
     "telewebion": {
       "command": "uvx",
       "args": [
-        "telewebion-mcp@0.1.2"
+        "telewebion-mcp@0.1.3"
       ]
     },
     "iranseda": {
       "command": "uvx",
       "args": [
-        "iranseda-mcp@0.1.1"
+        "iranseda-mcp@0.1.2"
       ]
     },
     "cinematicket": {
       "command": "uvx",
       "args": [
-        "cinematicket-mcp@0.1.2"
+        "cinematicket-mcp@0.1.3"
       ]
     },
     "tiwall": {
       "command": "uvx",
       "args": [
-        "tiwall-mcp@0.1.2"
+        "tiwall-mcp@0.1.3"
       ]
     },
     "time-ir": {
       "command": "uvx",
       "args": [
-        "time-ir-mcp@0.2.2"
+        "time-ir-mcp@0.2.3"
       ]
     },
     "iran-quake": {
       "command": "uvx",
       "args": [
-        "iran-quake-mcp@0.2.2"
+        "iran-quake-mcp@0.2.3"
       ]
     },
     "iran-weather": {
       "command": "uvx",
       "args": [
-        "iran-weather-mcp@0.1.1"
+        "iran-weather-mcp@0.1.2"
       ]
     },
     "qavanin": {
       "command": "uvx",
       "args": [
-        "qavanin-mcp@0.2.3"
+        "qavanin-mcp@0.2.4"
       ]
     },
     "rrk": {
       "command": "uvx",
       "args": [
-        "rrk-mcp@0.2.1"
+        "rrk-mcp@0.2.2"
       ]
     },
     "iran-tax": {
       "command": "uvx",
       "args": [
-        "iran-tax-mcp@0.2.2"
+        "iran-tax-mcp@0.2.3"
       ]
     },
     "iran-insurance": {
       "command": "uvx",
       "args": [
-        "iran-insurance-mcp@0.2.1"
+        "iran-insurance-mcp@0.2.2"
       ]
     },
     "rasmio": {
       "command": "uvx",
       "args": [
-        "rasmio-mcp@0.2.1"
+        "rasmio-mcp@0.2.2"
       ]
     },
     "iran-dictionary": {
       "command": "uvx",
       "args": [
-        "iran-dictionary-mcp@0.1.2"
+        "iran-dictionary-mcp@0.1.3"
       ]
     },
     "persian-wikipedia": {
@@ -543,19 +543,19 @@
     "ganjoor": {
       "command": "uvx",
       "args": [
-        "ganjoor-mcp@0.1.0"
+        "ganjoor-mcp@0.1.1"
       ]
     },
     "virgool": {
       "command": "uvx",
       "args": [
-        "virgool-mcp@0.1.0"
+        "virgool-mcp@0.1.1"
       ]
     },
     "ninisite": {
       "command": "uvx",
       "args": [
-        "ninisite-mcp@0.1.0"
+        "ninisite-mcp@0.1.1"
       ]
     },
     "payping": {

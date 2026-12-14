@@ -1,7 +1,7 @@
 {
   "name": "iran-jobs",
   "displayName": "Iran Jobs (IranTalent + Jobinja + Jobvision)",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Read-only Iran jobs: IranTalent, Jobinja, Jobvision side by side. Ads, companies, reviews, pay.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "iran-jobs": {
       "command": "uvx",
       "args": [
-        "iran-jobs-mcp@0.2.1"
+        "iran-jobs-mcp@0.2.2"
       ]
     }
   }

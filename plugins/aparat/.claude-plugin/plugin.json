@@ -1,7 +1,7 @@
 {
   "name": "aparat",
   "displayName": "Aparat Videos",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Read-only Aparat (aparat.com) Iranian video platform: search, videos, channels, trending, comments.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "aparat": {
       "command": "uvx",
       "args": [
-        "aparat-mcp@0.1.2"
+        "aparat-mcp@0.1.3"
       ]
     }
   }

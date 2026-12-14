@@ -1,7 +1,7 @@
 {
   "name": "ninisite",
   "displayName": "Ninisite Parenting",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read-only Ninisite (ninisite.com) parenting forum topics, articles and pregnancy weeks.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "ninisite": {
       "command": "uvx",
       "args": [
-        "ninisite-mcp@0.1.0"
+        "ninisite-mcp@0.1.1"
       ]
     }
   }

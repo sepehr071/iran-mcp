@@ -1,7 +1,7 @@
 {
   "name": "iran-insurance",
   "displayName": "Iran Insurance (BimeBazar + Azki)",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Read-only Iran insurance: BimeBazar and Azki side by side. Quotes, ratings, travel prices, guides.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "iran-insurance": {
       "command": "uvx",
       "args": [
-        "iran-insurance-mcp@0.2.1"
+        "iran-insurance-mcp@0.2.2"
       ]
     }
   }

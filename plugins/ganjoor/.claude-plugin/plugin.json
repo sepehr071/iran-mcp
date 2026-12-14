@@ -1,7 +1,7 @@
 {
   "name": "ganjoor",
   "displayName": "Ganjoor Poetry",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read-only Ganjoor (ganjoor.net) Persian poetry: poems with meanings, search, meters, audio.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "ganjoor": {
       "command": "uvx",
       "args": [
-        "ganjoor-mcp@0.1.0"
+        "ganjoor-mcp@0.1.1"
       ]
     }
   }

@@ -1,7 +1,7 @@
 {
   "name": "tiwall",
   "displayName": "Tiwall Events",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Read-only Tiwall (tiwall.com) Iranian event tickets: theatre, concerts, venues, sessions, prices.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "tiwall": {
       "command": "uvx",
       "args": [
-        "tiwall-mcp@0.1.2"
+        "tiwall-mcp@0.1.3"
       ]
     }
   }

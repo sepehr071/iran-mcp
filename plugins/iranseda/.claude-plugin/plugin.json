@@ -1,7 +1,7 @@
 {
   "name": "iranseda",
   "displayName": "Iranseda Radio Archive",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Read-only Iranseda (IRIB audio): radio channels, live streams, schedules, audiobooks, music, Quran.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "iranseda": {
       "command": "uvx",
       "args": [
-        "iranseda-mcp@0.1.1"
+        "iranseda-mcp@0.1.2"
       ]
     }
   }

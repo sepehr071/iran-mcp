@@ -1,7 +1,7 @@
 {
   "name": "iran-bus",
   "displayName": "Iran Bus Tickets",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Read-only Iranian bus tickets (Safar724): trips, Toman prices, free seats, cheapest ticket.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "iran-bus": {
       "command": "uvx",
       "args": [
-        "iran-bus-mcp@0.1.2"
+        "iran-bus-mcp@0.1.3"
       ]
     }
   }

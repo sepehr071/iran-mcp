@@ -1,7 +1,7 @@
 {
   "name": "snapptrip",
   "displayName": "SnappTrip Hotels and Flights",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Read-only SnappTrip: Iranian hotel search, rooms, reviews, calendar prices and domestic flights.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "snapptrip": {
       "command": "uvx",
       "args": [
-        "snapptrip-mcp@0.1.2"
+        "snapptrip-mcp@0.1.3"
       ]
     }
   }

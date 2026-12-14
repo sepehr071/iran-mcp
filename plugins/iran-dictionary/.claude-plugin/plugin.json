@@ -1,7 +1,7 @@
 {
   "name": "iran-dictionary",
   "displayName": "Iran Dictionary (Abadis + Vajehyab)",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Read-only Persian dictionaries: Abadis and Vajehyab. Meanings, synonyms, translation, names.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "iran-dictionary": {
       "command": "uvx",
       "args": [
-        "iran-dictionary-mcp@0.1.2"
+        "iran-dictionary-mcp@0.1.3"
       ]
     }
   }

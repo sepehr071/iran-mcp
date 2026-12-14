@@ -1,7 +1,7 @@
 {
   "name": "digiato",
   "displayName": "Digiato Tech News",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Read-only Digiato tech news: latest, by category, search, full articles, reviews and tags.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "digiato": {
       "command": "uvx",
       "args": [
-        "digiato-mcp@0.1.1"
+        "digiato-mcp@0.1.2"
       ]
     }
   }

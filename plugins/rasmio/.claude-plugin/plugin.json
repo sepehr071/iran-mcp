@@ -1,7 +1,7 @@
 {
   "name": "rasmio",
   "displayName": "Rasmio Company Registry",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Read-only Rasmio (rasmio.com): Iranian companies, board members, gazette ads, products, brands.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "rasmio": {
       "command": "uvx",
       "args": [
-        "rasmio-mcp@0.2.1"
+        "rasmio-mcp@0.2.2"
       ]
     }
   }

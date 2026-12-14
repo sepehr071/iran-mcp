@@ -1,7 +1,7 @@
 {
   "name": "iran-weather",
   "displayName": "Iran Weather",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Read-only Iran Meteorological Org (irimo.ir): city forecasts, observations, warnings.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "iran-weather": {
       "command": "uvx",
       "args": [
-        "iran-weather-mcp@0.1.1"
+        "iran-weather-mcp@0.1.2"
       ]
     }
   }

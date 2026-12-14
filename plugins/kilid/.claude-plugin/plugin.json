@@ -1,7 +1,7 @@
 {
   "name": "kilid",
   "displayName": "Kilid Real Estate",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Read-only Kilid (kilid.com) Iranian real estate: listings, districts, price per m2, agencies.",
   "author": {
     "name": "Sepehr Radmard",
@@ -20,7 +20,7 @@
     "kilid": {
       "command": "uvx",
       "args": [
-        "kilid-mcp@0.1.2"
+        "kilid-mcp@0.1.3"
       ]
     }
   }
