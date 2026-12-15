@@ -1,0 +1,27 @@
+{
+  "name": "roobera",
+  "displayName": "Roobera directory",
+  "version": "0.1.0",
+  "description": "Read-only Roobera search for doctors, specialties, clinics and practice locations in Iran.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/roobera-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "health",
+    "roobera.com"
+  ],
+  "mcpServers": {
+    "roobera": {
+      "command": "uvx",
+      "args": [
+        "roobera-mcp@0.1.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "honarticket",
+  "displayName": "Honarticket event listings",
+  "version": "0.1.0",
+  "description": "Read-only Honarticket concerts, stage events, public showtimes, venues and ticket price previews.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/honarticket-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "events",
+    "honarticket.com"
+  ],
+  "mcpServers": {
+    "honarticket": {
+      "command": "uvx",
+      "args": [
+        "honarticket-mcp@0.1.0"
+      ]
+    }
+  }
+}

@@ -27,20 +27,21 @@ BANNER = "https://raw.githubusercontent.com/sepehr071/iran-mcp/main/assets/autho
 # category -> what a user wants when they need it; used in skill and bundle descriptions, so for read-only
 # categories write a noun phrase that reads after both "wants ..." and "Everything for ..."
 USE = {
-    "food": "food or groceries delivered",
+    "food": "recipes, food, coffee or groceries",
     "shopping": "electronics, appliances or other goods",
     "beauty": "cosmetics, skin and hair care or perfume",
     "fashion": "clothes, shoes or bags",
     "classifieds": "classified ads for homes, cars, phones and more",
     "cars": "used or new car ads and prices",
-    "travel": "flights, trains, buses, hotels, villas or tours",
+    "travel": "flights, trains, buses, hotels, villas, tours or destination guides",
     "maps": "places, addresses, routes, travel times or road closures",
     "health": "doctors, clinics, labs, appointments or pharmacy products",
     "books": "ebooks, audiobooks or printed books",
+    "research": "academic papers, journal issues, conference records or citation metadata",
     "learning": "online courses, lessons or certificates",
     "jobs": "job ads, employers or salaries",
     "freelance": "freelance projects, freelancers or services",
-    "software": "Android apps or software and game download listings",
+    "software": "Android apps, WordPress themes and plugins, or software and game listings",
     "cloud": "the status, outages or prices of cloud providers",
     "prices": "live gold, coin, currency or crypto prices",
     "stocks": "stock exchange quotes, company filings, funds, bonds or commodity exchange trades",
@@ -48,8 +49,8 @@ USE = {
     "news": "news headlines or full news articles",
     "sports": "live scores, league tables, fixtures or sports news",
     "entertainment": "game and film news, reviews or release dates",
-    "video": "films and series to stream on Filimo or Namava, or where to watch a title",
-    "media": "online videos, TV channels and schedules or radio and audio archives",
+    "video": "films, series, documentaries, episode details or streaming availability",
+    "media": "online videos, TV schedules, podcasts, audiobooks or radio archives",
     "events": "cinema showtimes or theatre, concert and event tickets",
     "calendar": "Jalali, Gregorian or Hijri dates, holidays or prayer times",
     "quakes": "recent or past earthquake data",
@@ -137,6 +138,28 @@ NOTES = {
     "ganjoor-mcp": "Site: ganjoor.net. A couplet meaning that starts with «هوش مصنوعی:» is AI-written: say so when you "
     "quote it.",
     "ninisite-mcp": "Forum posts are users' own words, not medical advice: tell the user to ask a doctor.",
+    "19kala-mcp": "Check the product for current stock. Catalog totals precede the local availability filter.",
+    "gooshishop-mcp": "Compare cash prices for the same storage, color and warranty combination.",
+    "golsetan-mcp": "Confirm the selected arrangement and delivery window on Golsetan before relying on availability.",
+    "papion-mcp": "Keep ingredient quantities and serving counts as published. Give the recipe source.",
+    "jajiga-mcp": "Calendar dates are Gregorian. A search can include nearby towns. Confirm the location and rate.",
+    "iranhotelonline-mcp": "Dates are Jalali. Search prices cover the stay. Check the chosen dates before comparing.",
+    "lastsecond-mcp": "Keep the price components in their listed currencies. Check the exact room and departure date.",
+    "karnaval-mcp": "Opening hours and visit durations are editorial estimates. Confirm them before travel.",
+    "darmankade-mcp": "Report public directory information only. Do not infer appointment availability or give medical advice.",
+    "roobera-mcp": "Verify city and specialty on the profile. A listing does not establish appointment availability.",
+    "mosbatesabz-mcp": "Use product listings for price and package comparisons only. Do not recommend a treatment or dose.",
+    "ketabchi-mcp": "Keep the edition code distinct from the shared page code when comparing editions.",
+    "elmnet-mcp": "Search facets use Jalali years. Keep the publication year as shown and verify citations with the publisher.",
+    "ensani-mcp": "Use the public record for bibliographic details. Do not claim to have read the full paper.",
+    "noormags-mcp": "Distinguish article metadata and abstracts from full papers. Do not request restricted files.",
+    "evand-mcp": "A free ticket can appear alongside paid options. Check the specific ticket and event date.",
+    "honarticket-mcp": "Quoted prices can exclude taxes or fees. Verify the selected performance and venue.",
+    "bourseview-mcp": "The public feed has no market timestamp. State that quotes can be delayed.",
+    "arzdigital-mcp": "Confirm the asset name and slug because symbols can be ambiguous. Quotes can be delayed.",
+    "footballi-mcp": "Kickoff times use UTC+03:30. Historical daylight saving time can differ.",
+    "filmnet-mcp": "Report catalog and episode metadata only. Do not offer playback or downloads.",
+    "hashure-mcp": "Use public credits and catalog details only. Do not provide streaming or download links.",
 }
 
 # name -> (category, site url); order here is the order everywhere else
@@ -144,6 +167,9 @@ SERVERS = {
     "snapp-mcp": ("food", "https://snappfood.ir"),
     "okala-mcp": ("food", "https://okala.com"),
     "tapsifood-mcp": ("food", "https://tapsi.food"),
+    "barjil-mcp": ("food", "https://www.barjil.com"),
+    "bonmano-mcp": ("food", "https://www.bonmano.com"),
+    "papion-mcp": ("food", "https://sarashpazpapion.com"),
     "digikala-mcp": ("shopping", "https://www.digikala.com"),
     "technolife-mcp": ("shopping", "https://www.technolife.com"),
     "masterkala-mcp": ("shopping", "https://masterkala.com"),
@@ -154,11 +180,21 @@ SERVERS = {
     "mobile-ir-mcp": ("shopping", "https://www.mobile.ir"),
     "zoomit-mcp": ("shopping", "https://www.zoomit.ir"),
     "snappshop-mcp": ("shopping", "https://snappshop.ir"),
+    "19kala-mcp": ("shopping", "https://www.19kala.com"),
+    "gooshishop-mcp": ("shopping", "https://gooshishop.com"),
+    "lipak-mcp": ("shopping", "https://lipak.com"),
+    "technosun-mcp": ("shopping", "https://technosun.ir"),
+    "entekhabcenter-mcp": ("shopping", "https://www.entekhabcenter.com"),
+    "abzarmart-mcp": ("shopping", "https://abzarmart.com"),
+    "abzarreza-mcp": ("shopping", "https://abzarreza.com"),
+    "golsetan-mcp": ("shopping", "https://www.golsetan.com"),
     "khanoumi-mcp": ("beauty", "https://www.khanoumi.com"),
     "asalbanoo-mcp": ("beauty", "https://asalbanooshop.com"),
+    "rojashop-mcp": ("beauty", "https://rojashop.com"),
     "shopino-mcp": ("fashion", "https://shopino.app"),
     "banimode-mcp": ("fashion", "https://www.banimode.com"),
     "digistyle-mcp": ("fashion", "https://www.digistyle.com"),
+    "shixon-mcp": ("fashion", "https://www.shixon.com"),
     "divar-mcp": ("classifieds", "https://divar.ir"),
     "sheypoor-mcp": ("classifieds", "https://www.sheypoor.com"),
     "kilid-mcp": ("classifieds", "https://kilid.com"),
@@ -175,6 +211,12 @@ SERVERS = {
     "snapptrip-mcp": ("travel", "https://www.snapptrip.com"),
     "raja-mcp": ("travel", "https://www.raja.ir"),
     "iran-bus-mcp": ("travel", "https://safar724.com"),
+    "iranhotelonline-mcp": ("travel", "https://www.iranhotelonline.com"),
+    "jajiga-mcp": ("travel", "https://www.jajiga.com"),
+    "shab-mcp": ("travel", "https://www.shab.ir"),
+    "lastsecond-mcp": ("travel", "https://lastsecond.ir"),
+    "karnaval-mcp": ("travel", "https://www.karnaval.ir"),
+    "kojaro-mcp": ("travel", "https://www.kojaro.com"),
     "neshan-mcp": ("maps", "https://neshan.org"),
     "balad-mcp": ("maps", "https://balad.ir"),
     "iran-roads-mcp": ("maps", "https://141.ir"),
@@ -182,46 +224,77 @@ SERVERS = {
     "doctoreto-mcp": ("health", "https://doctoreto.com"),
     "exiryab-mcp": ("health", "https://exiryab.com"),
     "darukade-mcp": ("health", "https://darukade.com"),
+    "darmankade-mcp": ("health", "https://www.darmankade.com"),
+    "roobera-mcp": ("health", "https://roobera.com"),
+    "mosbatesabz-mcp": ("health", "https://mosbatesabz.com"),
     "taaghche-mcp": ("books", "https://taaghche.com"),
     "fidibo-mcp": ("books", "https://fidibo.com"),
     "30book-mcp": ("books", "https://www.30book.com"),
     "iranketab-mcp": ("books", "https://www.iranketab.ir"),
+    "ketab-mcp": ("books", "https://ketab.ir"),
+    "gisoom-mcp": ("books", "https://www.gisoom.com"),
+    "ketabchi-mcp": ("books", "https://ketabchi.com"),
+    "bookroom-mcp": ("books", "https://bookroom.ir"),
+    "ketabrah-mcp": ("books", "https://ketabrah.com"),
+    "elmnet-mcp": ("research", "https://elmnet.ir"),
+    "ensani-mcp": ("research", "https://ensani.ir"),
+    "noormags-mcp": ("research", "https://www.noormags.ir"),
     "maktabkhooneh-mcp": ("learning", "https://maktabkhooneh.org"),
     "faradars-mcp": ("learning", "https://faradars.org"),
+    "sabzlearn-mcp": ("learning", "https://sabzlearn.ir"),
+    "sokanacademy-mcp": ("learning", "https://sokanacademy.com"),
+    "daneshjooyar-mcp": ("learning", "https://www.daneshjooyar.com"),
+    "toplearn-mcp": ("learning", "https://toplearn.com"),
     "jobinja-mcp": ("jobs", "https://jobinja.ir"),
     "jobvision-mcp": ("jobs", "https://jobvision.ir"),
     "irantalent-mcp": ("jobs", "https://www.irantalent.com"),
     "quera-mcp": ("jobs", "https://quera.org"),
     "iran-jobs-mcp": ("jobs", "https://www.irantalent.com"),
+    "e-estekhdam-mcp": ("jobs", "https://www.e-estekhdam.com"),
+    "iranestekhdam-mcp": ("jobs", "https://iranestekhdam.ir"),
     "ponisha-mcp": ("freelance", "https://ponisha.ir"),
     "karlancer-mcp": ("freelance", "https://www.karlancer.com"),
     "iran-apps-mcp": ("software", "https://cafebazaar.ir"),
     "iran-downloads-mcp": ("software", "https://soft98.ir"),
+    "rtltheme-mcp": ("software", "https://www.rtl-theme.com"),
     "iran-cloud-status-mcp": ("cloud", "https://www.arvancloud.ir"),
     "tgju-mcp": ("prices", "https://www.tgju.org"),
     "iran-crypto-mcp": ("prices", "https://nobitex.ir"),
     "milligold-mcp": ("prices", "https://milli.gold"),
     "iran-gold-mcp": ("prices", "https://milli.gold"),
+    "arzdigital-mcp": ("prices", "https://arzdigital.com"),
     "tsetmc-mcp": ("stocks", "https://tsetmc.com"),
     "codal-mcp": ("stocks", "https://codal.ir"),
     "ifb-mcp": ("stocks", "https://www.ifb.ir"),
     "fipiran-mcp": ("stocks", "https://fipiran.ir"),
     "ime-mcp": ("stocks", "https://www.ime.co.ir"),
     "iran-brokers-mcp": ("stocks", "https://www.emofid.com"),
+    "bourseview-mcp": ("stocks", "https://www.bourseview.com"),
     "cbi-mcp": ("economy", "https://www.cbi.ir"),
     "amar-mcp": ("economy", "https://amar.org.ir"),
     "iran-news-mcp": ("news", "https://www.mehrnews.com"),
     "digiato-mcp": ("news", "https://digiato.com"),
     "varzesh3-mcp": ("sports", "https://www.varzesh3.com"),
+    "football360-mcp": ("sports", "https://football360.ir"),
+    "footballi-mcp": ("sports", "https://footballi.net"),
     "gamefa-mcp": ("entertainment", "https://gamefa.com"),
+    "vigiato-mcp": ("entertainment", "https://vigiato.net"),
+    "zoomg-mcp": ("entertainment", "https://www.zoomg.ir"),
     "iran-vod-mcp": ("video", "https://www.filimo.com"),
+    "filmnet-mcp": ("video", "https://filmnet.ir"),
+    "hashure-mcp": ("video", "https://hashure.com"),
     "aparat-mcp": ("media", "https://www.aparat.com"),
     "namasha-mcp": ("media", "https://www.namasha.com"),
     "telewebion-mcp": ("media", "https://telewebion.ir"),
     "iranseda-mcp": ("media", "https://www.iranseda.ir"),
+    "dalfak-mcp": ("media", "https://www.dalfak.com"),
+    "shenoto-mcp": ("media", "https://shenoto.com"),
     "cinematicket-mcp": ("events", "https://cinematicket.org"),
     "tiwall-mcp": ("events", "https://www.tiwall.com"),
+    "evand-mcp": ("events", "https://evand.com"),
+    "honarticket-mcp": ("events", "https://www.honarticket.com"),
     "time-ir-mcp": ("calendar", "https://www.time.ir"),
+    "bahesab-mcp": ("calendar", "https://www.bahesab.ir"),
     "iran-quake-mcp": ("quakes", "https://irsc.ut.ac.ir"),
     "iran-weather-mcp": ("weather", "https://www.irimo.ir"),
     "qavanin-mcp": ("law", "https://qavanin.ir"),
@@ -403,7 +476,7 @@ def skill(s: dict, key: str, entry: dict) -> str:
     intro, rules = "", ""
     if own.exists():
         text = own.read_text(encoding="utf-8")
-        title = re.search(r"^# .*$\n?", text, re.M)  # drop front matter and title
+        title = re.search(r"^# .*$\n?", text, re.MULTILINE)  # drop front matter and title
         if not title:
             raise SystemExit(f"{own}: no '# Title' line")
         body = text[title.end():]
@@ -435,7 +508,9 @@ def skill(s: dict, key: str, entry: dict) -> str:
     lines += ["## Rules", ""]
     if s["read_only"]:
         lines += [
-            "- Prices are Toman. Convert before comparing with a Rial figure from anywhere else.",
+            "- Keep the currency shown on each quote. Compare amounts in the same currency."
+            if s["name"] in {"arzdigital-mcp", "lastsecond-mcp"}
+            else "- Prices are Toman. Convert before comparing with a Rial figure from anywhere else.",
             "- Read-only: no login, basket, booking, order or payment. Give the user the link to finish on the site.",
             "- Keep request rates low. These are undocumented site APIs that can change or rate-limit.",
         ]
@@ -479,8 +554,10 @@ def install(s: dict, key: str, entry: dict) -> str:
     url = s["url"]
     # each client takes a remote server in its own shape
     lines = [
-        f"The tools below come from {s['title']}'s hosted MCP server at {url} (Streamable HTTP). If they are not "
-        "available, add it to the client:",
+        (
+            f"The tools below come from {s['title']}'s hosted MCP server at {url} (Streamable HTTP). If they are not "
+            "available, add it to the client:"
+        ),
         "",
         f"- Claude Code: `claude mcp add --transport http {key} {url}`",
         f"- Codex CLI: `codex mcp add {key} --url {url}`",
@@ -621,7 +698,7 @@ def sync_docs(catalog: list[dict], old_total: int, total: int) -> None:
             n = s["tool_count"]
             count = str(n).translate(fa) if doc == "README.fa.md" else str(n)
             # table row: | [name](repo) | site | <count> |
-            text = re.sub(rf"(^\| \[{s['name']}\]\([^)]*\) \| [^|]* \| )[^|]+( \|)", rf"\g<1>{count}\2", text, flags=re.M)
+            text = re.sub(rf"(^\| \[{s['name']}\]\([^)]*\) \| [^|]* \| )[^|]+( \|)", rf"\g<1>{count}\2", text, flags=re.MULTILINE)
         if old_total != total:
             # whole numbers only: a price or limit that merely contains the old total stays as it is
             for old, new in ((str(old_total), str(total)), (str(old_total).translate(fa), str(total).translate(fa))):

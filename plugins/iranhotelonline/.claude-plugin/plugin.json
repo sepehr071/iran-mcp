@@ -1,0 +1,27 @@
+{
+  "name": "iranhotelonline",
+  "displayName": "Iran Hotel Online",
+  "version": "0.1.0",
+  "description": "Read-only Iran Hotel Online search, stay prices, facilities, transit distances and reviews.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/iranhotelonline-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "travel",
+    "iranhotelonline.com"
+  ],
+  "mcpServers": {
+    "iranhotelonline": {
+      "command": "uvx",
+      "args": [
+        "iranhotelonline-mcp@0.1.0"
+      ]
+    }
+  }
+}

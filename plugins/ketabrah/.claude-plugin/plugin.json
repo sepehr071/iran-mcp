@@ -1,0 +1,27 @@
+{
+  "name": "ketabrah",
+  "displayName": "Ketabrah Books and Audiobooks",
+  "version": "0.1.0",
+  "description": "Search Persian e-books and audiobooks on Ketabrah, compare editions and explore authors.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/ketabrah-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "books",
+    "ketabrah.com"
+  ],
+  "mcpServers": {
+    "ketabrah": {
+      "command": "uvx",
+      "args": [
+        "ketabrah-mcp@0.1.0"
+      ]
+    }
+  }
+}

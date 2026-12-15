@@ -1,6 +1,6 @@
 ---
 name: telewebion
-description: "Read-only Telewebion (telewebion.ir) IRIB TV: channels, what aired, programs, episodes, live sports. Use when the user asks about Telewebion TV (telewebion.ir) or wants online videos, TV channels and schedules or radio and audio archives in Iran."
+description: "Read-only Telewebion (telewebion.ir) IRIB TV: channels, what aired, programs, episodes, live sports. Use when the user asks about Telewebion TV (telewebion.ir) or wants online videos, TV schedules, podcasts, audiobooks or radio archives in Iran."
 ---
 
 # Telewebion TV

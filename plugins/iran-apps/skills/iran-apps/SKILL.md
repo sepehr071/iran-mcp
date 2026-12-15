@@ -1,6 +1,6 @@
 ---
 name: iran-apps
-description: "Unofficial read-only Cafe Bazaar and Myket: search apps, compare versions and ratings, top lists. Use when the user asks about Iran Apps (cafebazaar.ir) or wants Android apps or software and game download listings in Iran."
+description: "Unofficial read-only Cafe Bazaar and Myket: search apps, compare versions and ratings, top lists. Use when the user asks about Iran Apps (cafebazaar.ir) or wants Android apps, WordPress themes and plugins, or software and game listings in Iran."
 ---
 
 # Iran Apps

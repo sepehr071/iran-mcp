@@ -1,0 +1,27 @@
+{
+  "name": "bookroom",
+  "displayName": "Bookroom Books and Literary News",
+  "version": "0.1.0",
+  "description": "Search Bookroom for Persian books, prices, related editions and literary news.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/bookroom-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "books",
+    "bookroom.ir"
+  ],
+  "mcpServers": {
+    "bookroom": {
+      "command": "uvx",
+      "args": [
+        "bookroom-mcp@0.1.0"
+      ]
+    }
+  }
+}

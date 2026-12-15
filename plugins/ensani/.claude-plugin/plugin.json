@@ -1,0 +1,27 @@
+{
+  "name": "ensani",
+  "displayName": "Ensani Humanities Research",
+  "version": "0.1.0",
+  "description": "Search Persian humanities papers on Ensani and explore authors, subjects and journal issues.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/ensani-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "research",
+    "ensani.ir"
+  ],
+  "mcpServers": {
+    "ensani": {
+      "command": "uvx",
+      "args": [
+        "ensani-mcp@0.1.0"
+      ]
+    }
+  }
+}

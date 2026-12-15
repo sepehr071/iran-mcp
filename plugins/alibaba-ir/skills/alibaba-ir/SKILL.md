@@ -1,6 +1,6 @@
 ---
 name: alibaba-ir
-description: "Read-only Alibaba (alibaba.ir) Iran travel: trains, buses, flights, hotels, villas and tours. Use when the user asks about Alibaba Travel (alibaba.ir) or wants flights, trains, buses, hotels, villas or tours in Iran."
+description: "Read-only Alibaba (alibaba.ir) Iran travel: trains, buses, flights, hotels, villas and tours. Use when the user asks about Alibaba Travel (alibaba.ir) or wants flights, trains, buses, hotels, villas, tours or destination guides in Iran."
 ---
 
 # Alibaba Travel

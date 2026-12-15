@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- 50 Persian website servers with 258 read-only tools across 19 categories. The catalog now covers 147 servers and 1,426 tools. All 50 work without a site login. The catalog pins Karnaval v0.1.1 for its updated guide, attraction and itinerary pages and v0.1.0 for the other 49 servers.
+- Five new Claude Code bundles bring the total to 29. Use `iran-research` for Elmnet, Ensani and Noormags, `iran-sports` for football coverage, `iran-entertainment` for gaming news, `iran-video` for streaming catalogs and `iran-calendar` for dates and conversions.
+- English and Persian server descriptions, example tool names for agents, and a complete [llms.txt](llms.txt) index.
+
+
 ## v2.6 (2026-12-11)
 
 Ganjoor adds 18 Persian poetry tools. The catalog also updates 38 audited server source pins with changes from 45 merged public PRs.

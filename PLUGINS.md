@@ -8,10 +8,10 @@ How the `iran-mcp` plugin marketplace is built, which agents can use it, and wha
 
 ```
 .claude-plugin/marketplace.json        the `iran-mcp` marketplace: one entry per plugin
-plugins/<name>/                        one plugin per server (97)
+plugins/<name>/                        one plugin per server (147)
   .claude-plugin/plugin.json           manifest: version + the MCP server, pinned to that version
   skills/<name>/SKILL.md               when to use the server, its tools, its rules
-plugins/iran-<bundle>/                 bundles (24): a manifest with `dependencies` and nothing else
+plugins/iran-<bundle>/                 bundles (29): a manifest with `dependencies` and nothing else
   .claude-plugin/plugin.json
 ```
 
@@ -23,7 +23,7 @@ plugins/iran-<bundle>/                 bundles (24): a manifest with `dependenci
   `iran-food`, `iran-shopping`, `iran-beauty`, `iran-fashion`, `iran-classifieds`, `iran-cars`, `iran-travel`, `iran-maps`,
   `iran-health`, `iran-books`, `iran-learning`, `iran-jobs-bundle`, `iran-freelance`, `iran-software`, `iran-prices`,
   `iran-stocks`, `iran-economy`, `iran-news-bundle`, `iran-media`, `iran-events`, `iran-law`, `iran-reference`,
-  `iran-community`. `payping`, `bale` and
+  `iran-community`, `iran-research`, `iran-sports`, `iran-entertainment`, `iran-video` and `iran-calendar`. `payping`, `bale` and
   `swapwallet` act on the user's own account, so no bundle includes them.
 - Bundles have no `version`. Claude Code then versions them by git commit, so a changed member list reaches users.
 - Skill text comes from `skill()`, `USE` and `NOTES` in `scripts/catalog.py`. Tool lists come from the server code,

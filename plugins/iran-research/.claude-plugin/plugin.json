@@ -1,0 +1,15 @@
+{
+  "name": "iran-research",
+  "description": "Everything for academic papers, journal issues, conference records or citation metadata in Iran: Elmnet Research, Ensani Humanities Research, Noormags Journals.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "dependencies": [
+    "elmnet",
+    "ensani",
+    "noormags"
+  ]
+}

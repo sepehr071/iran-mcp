@@ -1,0 +1,27 @@
+{
+  "name": "karnaval",
+  "displayName": "Karnaval travel guides",
+  "version": "0.1.1",
+  "description": "Read-only Karnaval destination guides, attractions, itineraries, hotels and vacation rentals.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/karnaval-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "travel",
+    "karnaval.ir"
+  ],
+  "mcpServers": {
+    "karnaval": {
+      "command": "uvx",
+      "args": [
+        "karnaval-mcp@0.1.1"
+      ]
+    }
+  }
+}

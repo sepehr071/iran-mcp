@@ -1,0 +1,27 @@
+{
+  "name": "arzdigital",
+  "displayName": "ArzDigital",
+  "version": "0.1.0",
+  "description": "Read-only ArzDigital coin rankings, Toman and USD prices, historical charts and market cap.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/arzdigital-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "prices",
+    "arzdigital.com"
+  ],
+  "mcpServers": {
+    "arzdigital": {
+      "command": "uvx",
+      "args": [
+        "arzdigital-mcp@0.1.0"
+      ]
+    }
+  }
+}

@@ -289,3 +289,153 @@
 [submodule "servers/ganjoor-mcp"]
 	path = servers/ganjoor-mcp
 	url = https://github.com/sepehr071/ganjoor-mcp.git
+[submodule "servers/19kala-mcp"]
+	path = servers/19kala-mcp
+	url = https://github.com/sepehr071/19kala-mcp.git
+[submodule "servers/abzarmart-mcp"]
+	path = servers/abzarmart-mcp
+	url = https://github.com/sepehr071/abzarmart-mcp.git
+[submodule "servers/abzarreza-mcp"]
+	path = servers/abzarreza-mcp
+	url = https://github.com/sepehr071/abzarreza-mcp.git
+[submodule "servers/arzdigital-mcp"]
+	path = servers/arzdigital-mcp
+	url = https://github.com/sepehr071/arzdigital-mcp.git
+[submodule "servers/bahesab-mcp"]
+	path = servers/bahesab-mcp
+	url = https://github.com/sepehr071/bahesab-mcp.git
+[submodule "servers/barjil-mcp"]
+	path = servers/barjil-mcp
+	url = https://github.com/sepehr071/barjil-mcp.git
+[submodule "servers/bonmano-mcp"]
+	path = servers/bonmano-mcp
+	url = https://github.com/sepehr071/bonmano-mcp.git
+[submodule "servers/bookroom-mcp"]
+	path = servers/bookroom-mcp
+	url = https://github.com/sepehr071/bookroom-mcp.git
+[submodule "servers/bourseview-mcp"]
+	path = servers/bourseview-mcp
+	url = https://github.com/sepehr071/bourseview-mcp.git
+[submodule "servers/dalfak-mcp"]
+	path = servers/dalfak-mcp
+	url = https://github.com/sepehr071/dalfak-mcp.git
+[submodule "servers/daneshjooyar-mcp"]
+	path = servers/daneshjooyar-mcp
+	url = https://github.com/sepehr071/daneshjooyar-mcp.git
+[submodule "servers/darmankade-mcp"]
+	path = servers/darmankade-mcp
+	url = https://github.com/sepehr071/darmankade-mcp.git
+[submodule "servers/e-estekhdam-mcp"]
+	path = servers/e-estekhdam-mcp
+	url = https://github.com/sepehr071/e-estekhdam-mcp.git
+[submodule "servers/elmnet-mcp"]
+	path = servers/elmnet-mcp
+	url = https://github.com/sepehr071/elmnet-mcp.git
+[submodule "servers/ensani-mcp"]
+	path = servers/ensani-mcp
+	url = https://github.com/sepehr071/ensani-mcp.git
+[submodule "servers/entekhabcenter-mcp"]
+	path = servers/entekhabcenter-mcp
+	url = https://github.com/sepehr071/entekhabcenter-mcp.git
+[submodule "servers/evand-mcp"]
+	path = servers/evand-mcp
+	url = https://github.com/sepehr071/evand-mcp.git
+[submodule "servers/filmnet-mcp"]
+	path = servers/filmnet-mcp
+	url = https://github.com/sepehr071/filmnet-mcp.git
+[submodule "servers/football360-mcp"]
+	path = servers/football360-mcp
+	url = https://github.com/sepehr071/football360-mcp.git
+[submodule "servers/footballi-mcp"]
+	path = servers/footballi-mcp
+	url = https://github.com/sepehr071/footballi-mcp.git
+[submodule "servers/gisoom-mcp"]
+	path = servers/gisoom-mcp
+	url = https://github.com/sepehr071/gisoom-mcp.git
+[submodule "servers/golsetan-mcp"]
+	path = servers/golsetan-mcp
+	url = https://github.com/sepehr071/golsetan-mcp.git
+[submodule "servers/gooshishop-mcp"]
+	path = servers/gooshishop-mcp
+	url = https://github.com/sepehr071/gooshishop-mcp.git
+[submodule "servers/hashure-mcp"]
+	path = servers/hashure-mcp
+	url = https://github.com/sepehr071/hashure-mcp.git
+[submodule "servers/honarticket-mcp"]
+	path = servers/honarticket-mcp
+	url = https://github.com/sepehr071/honarticket-mcp.git
+[submodule "servers/iranestekhdam-mcp"]
+	path = servers/iranestekhdam-mcp
+	url = https://github.com/sepehr071/iranestekhdam-mcp.git
+[submodule "servers/iranhotelonline-mcp"]
+	path = servers/iranhotelonline-mcp
+	url = https://github.com/sepehr071/iranhotelonline-mcp.git
+[submodule "servers/jajiga-mcp"]
+	path = servers/jajiga-mcp
+	url = https://github.com/sepehr071/jajiga-mcp.git
+[submodule "servers/karnaval-mcp"]
+	path = servers/karnaval-mcp
+	url = https://github.com/sepehr071/karnaval-mcp.git
+[submodule "servers/ketab-mcp"]
+	path = servers/ketab-mcp
+	url = https://github.com/sepehr071/ketab-mcp.git
+[submodule "servers/ketabchi-mcp"]
+	path = servers/ketabchi-mcp
+	url = https://github.com/sepehr071/ketabchi-mcp.git
+[submodule "servers/ketabrah-mcp"]
+	path = servers/ketabrah-mcp
+	url = https://github.com/sepehr071/ketabrah-mcp.git
+[submodule "servers/kojaro-mcp"]
+	path = servers/kojaro-mcp
+	url = https://github.com/sepehr071/kojaro-mcp.git
+[submodule "servers/lastsecond-mcp"]
+	path = servers/lastsecond-mcp
+	url = https://github.com/sepehr071/lastsecond-mcp.git
+[submodule "servers/lipak-mcp"]
+	path = servers/lipak-mcp
+	url = https://github.com/sepehr071/lipak-mcp.git
+[submodule "servers/mosbatesabz-mcp"]
+	path = servers/mosbatesabz-mcp
+	url = https://github.com/sepehr071/mosbatesabz-mcp.git
+[submodule "servers/noormags-mcp"]
+	path = servers/noormags-mcp
+	url = https://github.com/sepehr071/noormags-mcp.git
+[submodule "servers/papion-mcp"]
+	path = servers/papion-mcp
+	url = https://github.com/sepehr071/papion-mcp.git
+[submodule "servers/rojashop-mcp"]
+	path = servers/rojashop-mcp
+	url = https://github.com/sepehr071/rojashop-mcp.git
+[submodule "servers/roobera-mcp"]
+	path = servers/roobera-mcp
+	url = https://github.com/sepehr071/roobera-mcp.git
+[submodule "servers/rtltheme-mcp"]
+	path = servers/rtltheme-mcp
+	url = https://github.com/sepehr071/rtltheme-mcp.git
+[submodule "servers/sabzlearn-mcp"]
+	path = servers/sabzlearn-mcp
+	url = https://github.com/sepehr071/sabzlearn-mcp.git
+[submodule "servers/shab-mcp"]
+	path = servers/shab-mcp
+	url = https://github.com/sepehr071/shab-mcp.git
+[submodule "servers/shenoto-mcp"]
+	path = servers/shenoto-mcp
+	url = https://github.com/sepehr071/shenoto-mcp.git
+[submodule "servers/shixon-mcp"]
+	path = servers/shixon-mcp
+	url = https://github.com/sepehr071/shixon-mcp.git
+[submodule "servers/sokanacademy-mcp"]
+	path = servers/sokanacademy-mcp
+	url = https://github.com/sepehr071/sokanacademy-mcp.git
+[submodule "servers/technosun-mcp"]
+	path = servers/technosun-mcp
+	url = https://github.com/sepehr071/technosun-mcp.git
+[submodule "servers/toplearn-mcp"]
+	path = servers/toplearn-mcp
+	url = https://github.com/sepehr071/toplearn-mcp.git
+[submodule "servers/vigiato-mcp"]
+	path = servers/vigiato-mcp
+	url = https://github.com/sepehr071/vigiato-mcp.git
+[submodule "servers/zoomg-mcp"]
+	path = servers/zoomg-mcp
+	url = https://github.com/sepehr071/zoomg-mcp.git

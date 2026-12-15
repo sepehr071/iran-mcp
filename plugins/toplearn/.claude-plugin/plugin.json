@@ -1,0 +1,27 @@
+{
+  "name": "toplearn",
+  "displayName": "TopLearn Courses",
+  "version": "0.1.0",
+  "description": "Search Persian TopLearn courses, check prices and levels, and browse instructors and lessons.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/toplearn-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "learning",
+    "toplearn.com"
+  ],
+  "mcpServers": {
+    "toplearn": {
+      "command": "uvx",
+      "args": [
+        "toplearn-mcp@0.1.0"
+      ]
+    }
+  }
+}

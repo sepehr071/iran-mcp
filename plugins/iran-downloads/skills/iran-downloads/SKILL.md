@@ -1,6 +1,6 @@
 ---
 name: iran-downloads
-description: "Unofficial read-only metadata search of Soft98, P30Download, Downloadly and VGDL. Links only. Use when the user asks about Iran Software Downloads (soft98.ir) or wants Android apps or software and game download listings in Iran."
+description: "Unofficial read-only metadata search of Soft98, P30Download, Downloadly and VGDL. Links only. Use when the user asks about Iran Software Downloads (soft98.ir) or wants Android apps, WordPress themes and plugins, or software and game listings in Iran."
 ---
 
 # Iran Software Downloads

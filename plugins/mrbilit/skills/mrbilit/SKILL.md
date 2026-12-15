@@ -1,6 +1,6 @@
 ---
 name: mrbilit
-description: "Unofficial read-only MrBilit: Iranian flights, trains, buses, taxis and hotels, seats and prices. Use when the user asks about MrBilit (mrbilit.com) or wants flights, trains, buses, hotels, villas or tours in Iran."
+description: "Unofficial read-only MrBilit: Iranian flights, trains, buses, taxis and hotels, seats and prices. Use when the user asks about MrBilit (mrbilit.com) or wants flights, trains, buses, hotels, villas, tours or destination guides in Iran."
 ---
 
 # MrBilit

@@ -1,6 +1,6 @@
 {
   "name": "iran-shopping",
-  "description": "Everything for electronics, appliances or other goods in Iran: Digikala, Technolife, MasterKala, Baneh, Torob, Basalam, Emalls Price Comparison, Mobile.ir Phones, Zoomit Products, Snapp! Shop, Pasavard.",
+  "description": "Everything for electronics, appliances or other goods in Iran: Digikala, Technolife, MasterKala, Baneh, Torob, Basalam, Emalls Price Comparison, Mobile.ir Phones, Zoomit Products, Snapp! Shop, 19Kala, GooshiShop, Lipak, TechnoSun, Entekhab Center, AbzarMart, Abzar Reza, Golsetan, Pasavard.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -18,6 +18,14 @@
     "mobile-ir",
     "zoomit",
     "snappshop",
+    "19kala",
+    "gooshishop",
+    "lipak",
+    "technosun",
+    "entekhabcenter",
+    "abzarmart",
+    "abzarreza",
+    "golsetan",
     "pasavard"
   ]
 }

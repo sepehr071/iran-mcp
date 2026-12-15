@@ -1,6 +1,6 @@
 ---
 name: aparat
-description: "Read-only Aparat (aparat.com) Iranian video platform: search, videos, channels, trending, comments. Use when the user asks about Aparat Videos (aparat.com) or wants online videos, TV channels and schedules or radio and audio archives in Iran."
+description: "Read-only Aparat (aparat.com) Iranian video platform: search, videos, channels, trending, comments. Use when the user asks about Aparat Videos (aparat.com) or wants online videos, TV schedules, podcasts, audiobooks or radio archives in Iran."
 ---
 
 # Aparat Videos

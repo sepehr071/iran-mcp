@@ -1,0 +1,27 @@
+{
+  "name": "rojashop",
+  "displayName": "RojaShop",
+  "version": "0.1.0",
+  "description": "Unofficial read-only RojaShop beauty catalog with tax-inclusive prices, sizes and brands.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/rojashop-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "beauty",
+    "rojashop.com"
+  ],
+  "mcpServers": {
+    "rojashop": {
+      "command": "uvx",
+      "args": [
+        "rojashop-mcp@0.1.0"
+      ]
+    }
+  }
+}

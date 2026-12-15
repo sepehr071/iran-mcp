@@ -1,0 +1,27 @@
+{
+  "name": "daneshjooyar",
+  "displayName": "Daneshjooyar Courses",
+  "version": "0.1.0",
+  "description": "Find Daneshjooyar courses and compare prices, teachers, chapters and lesson outlines.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/daneshjooyar-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "learning",
+    "daneshjooyar.com"
+  ],
+  "mcpServers": {
+    "daneshjooyar": {
+      "command": "uvx",
+      "args": [
+        "daneshjooyar-mcp@0.1.0"
+      ]
+    }
+  }
+}

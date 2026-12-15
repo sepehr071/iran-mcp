@@ -1,0 +1,27 @@
+{
+  "name": "entekhabcenter",
+  "displayName": "Entekhab Center",
+  "version": "0.1.0",
+  "description": "Unofficial read-only Entekhab Center appliance catalog with prices and product specifications.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/entekhabcenter-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "shopping",
+    "entekhabcenter.com"
+  ],
+  "mcpServers": {
+    "entekhabcenter": {
+      "command": "uvx",
+      "args": [
+        "entekhabcenter-mcp@0.1.0"
+      ]
+    }
+  }
+}

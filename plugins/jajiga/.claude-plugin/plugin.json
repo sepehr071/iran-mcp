@@ -1,0 +1,27 @@
+{
+  "name": "jajiga",
+  "displayName": "Jajiga rentals",
+  "version": "0.1.0",
+  "description": "Read-only Jajiga tools for Iranian rental listings, calendars, rates and guest reviews.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/jajiga-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "travel",
+    "jajiga.com"
+  ],
+  "mcpServers": {
+    "jajiga": {
+      "command": "uvx",
+      "args": [
+        "jajiga-mcp@0.1.0"
+      ]
+    }
+  }
+}

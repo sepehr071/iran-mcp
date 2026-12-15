@@ -366,6 +366,156 @@
     ]
   },
   {
+    "name": "barjil-mcp",
+    "title": "Barjil",
+    "category": "food",
+    "site": "https://www.barjil.com",
+    "description": "Unofficial read-only Barjil catalog for nuts, dried fruit, sweets and gift packs.",
+    "version": "0.1.0",
+    "pypi": "barjil-mcp",
+    "repository": "https://github.com/sepehr071/barjil-mcp",
+    "registry_name": "io.github.sepehr071/barjil-mcp",
+    "run": "uvx barjil-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "BARJIL_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for www.barjil.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "bj_search",
+        "title": "Search Barjil",
+        "summary": "Search Barjil by keyword or category with optional stock, discount and price filters.",
+        "read_only": true
+      },
+      {
+        "name": "bj_categories",
+        "title": "Find Barjil categories",
+        "summary": "List matching categories and catalog counts for use in bj_search.",
+        "read_only": true
+      },
+      {
+        "name": "bj_product",
+        "title": "Barjil product details",
+        "summary": "Check gift options, packaging, individual prices and price per 100 g where the weight is clear.",
+        "read_only": true
+      },
+      {
+        "name": "bj_compare",
+        "title": "Compare Barjil products",
+        "summary": "Compare selected products in your order, including prices and attributes.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "bonmano-mcp",
+    "title": "Bonmano",
+    "category": "food",
+    "site": "https://www.bonmano.com",
+    "description": "Unofficial read-only Bonmano catalog with coffee profiles, brewing methods, stock and prices.",
+    "version": "0.1.0",
+    "pypi": "bonmano-mcp",
+    "repository": "https://github.com/sepehr071/bonmano-mcp",
+    "registry_name": "io.github.sepehr071/bonmano-mcp",
+    "run": "uvx bonmano-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "BONMANO_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for www.bonmano.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "bmn_filters",
+        "title": "Bonmano coffee filter choices",
+        "summary": "List term IDs to filter coffee by caffeine, brewing method, acidity or bean species.",
+        "read_only": true
+      },
+      {
+        "name": "bmn_search",
+        "title": "Search Bonmano",
+        "summary": "Search Bonmano by name, category, brewing method, caffeine, acidity or species.",
+        "read_only": true
+      },
+      {
+        "name": "bmn_categories",
+        "title": "Find Bonmano categories",
+        "summary": "List matching categories and catalog counts for use in bmn_search.",
+        "read_only": true
+      },
+      {
+        "name": "bmn_product",
+        "title": "Bonmano product details",
+        "summary": "Check stock, prices and bean varieties, brewing methods, tasting notes and package sizes for one product.",
+        "read_only": true
+      },
+      {
+        "name": "bmn_compare",
+        "title": "Compare Bonmano products",
+        "summary": "Compare selected products in your order, including prices and attributes.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "papion-mcp",
+    "title": "Sarashpaz Papion",
+    "category": "food",
+    "site": "https://sarashpazpapion.com",
+    "description": "Read-only Papion Persian recipe search, ingredients, instructions, times and categories.",
+    "version": "0.1.0",
+    "pypi": "papion-mcp",
+    "repository": "https://github.com/sepehr071/papion-mcp",
+    "registry_name": "io.github.sepehr071/papion-mcp",
+    "run": "uvx papion-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "PAPION_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the Sarashpaz Papion requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "pp_search",
+        "title": "Search Persian recipes",
+        "summary": "Search the Papion website for up to twelve recipes and return keys for pp_recipe.",
+        "read_only": true
+      },
+      {
+        "name": "pp_categories",
+        "title": "Recipe categories",
+        "summary": "List Papion recipe sections with category keys for pp_browse.",
+        "read_only": true
+      },
+      {
+        "name": "pp_browse",
+        "title": "Browse a recipe section",
+        "summary": "Browse one category page and discover subcategories and recipe keys.",
+        "read_only": true
+      },
+      {
+        "name": "pp_recipe",
+        "title": "Ingredients and cooking steps",
+        "summary": "Get ingredients, original servings, cooking times, rating and ordered instructions.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "digikala-mcp",
     "title": "Digikala",
     "category": "shopping",
@@ -1494,6 +1644,432 @@
     ]
   },
   {
+    "name": "19kala-mcp",
+    "title": "19Kala",
+    "category": "shopping",
+    "site": "https://www.19kala.com",
+    "description": "Unofficial read-only 19Kala device catalog with prices, availability and specifications.",
+    "version": "0.1.0",
+    "pypi": "19kala-mcp",
+    "repository": "https://github.com/sepehr071/19kala-mcp",
+    "registry_name": "io.github.sepehr071/19kala-mcp",
+    "run": "uvx 19kala-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "KALA19_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for www.19kala.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "k19_search",
+        "title": "Search 19Kala devices",
+        "summary": "Search with the storefront’s paging and sorting.",
+        "read_only": true
+      },
+      {
+        "name": "k19_suggest",
+        "title": "19Kala search suggestions",
+        "summary": "Autocomplete a short name using the store’s search box and current offer labels.",
+        "read_only": true
+      },
+      {
+        "name": "k19_categories",
+        "title": "Find 19Kala category IDs",
+        "summary": "Look up category names in the search page’s selector.",
+        "read_only": true
+      },
+      {
+        "name": "k19_product",
+        "title": "19Kala device price and stock",
+        "summary": "Check the default product price against a separate stock request.",
+        "read_only": true
+      },
+      {
+        "name": "k19_specs",
+        "title": "19Kala technical specifications",
+        "summary": "Read the product’s grouped specification table.",
+        "read_only": true
+      },
+      {
+        "name": "k19_related",
+        "title": "Products related to a 19Kala device",
+        "summary": "List related cards from the product page, if provided by the store.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "gooshishop-mcp",
+    "title": "GooshiShop",
+    "category": "shopping",
+    "site": "https://gooshishop.com",
+    "description": "Unofficial read-only GooshiShop catalog with phone prices, specifications and available variants.",
+    "version": "0.1.0",
+    "pypi": "gooshishop-mcp",
+    "repository": "https://github.com/sepehr071/gooshishop-mcp",
+    "registry_name": "io.github.sepehr071/gooshishop-mcp",
+    "run": "uvx gooshishop-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "GOOSHISHOP_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for gooshishop.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "gsh_search",
+        "title": "Search GooshiShop products",
+        "summary": "Search devices by name and optionally storage and budget.",
+        "read_only": true
+      },
+      {
+        "name": "gsh_filters",
+        "title": "GooshiShop filters and storage IDs",
+        "summary": "List storage codes, category counts and Toman price range for a keyword.",
+        "read_only": true
+      },
+      {
+        "name": "gsh_product",
+        "title": "GooshiShop cash price and selected options",
+        "summary": "Read the catalog's preselected offer, or supply both IDs from gsh_variants for an exact cash quote in Toman.",
+        "read_only": true
+      },
+      {
+        "name": "gsh_specs",
+        "title": "GooshiShop technical specifications",
+        "summary": "Filter hardware specifications by label, group or value.",
+        "read_only": true
+      },
+      {
+        "name": "gsh_variants",
+        "title": "GooshiShop available variants",
+        "summary": "List available combinations.",
+        "read_only": true
+      },
+      {
+        "name": "gsh_related",
+        "title": "GooshiShop related products",
+        "summary": "Find alternatives from the product’s recommendation shelf.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "lipak-mcp",
+    "title": "Lipak",
+    "category": "shopping",
+    "site": "https://lipak.com",
+    "description": "Unofficial read-only Lipak catalog with electronics prices, variants, specs and alternatives.",
+    "version": "0.1.0",
+    "pypi": "lipak-mcp",
+    "repository": "https://github.com/sepehr071/lipak-mcp",
+    "registry_name": "io.github.sepehr071/lipak-mcp",
+    "run": "uvx lipak-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "LIPAK_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for lipak.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "lp_search",
+        "title": "Search Lipak",
+        "summary": "Search the full Lipak catalog with optional budget, category and availability filters.",
+        "read_only": true
+      },
+      {
+        "name": "lp_product",
+        "title": "Lipak product and variant prices",
+        "summary": "Check one product’s brand, highlights, colors, guarantees and cash offers.",
+        "read_only": true
+      },
+      {
+        "name": "lp_specs",
+        "title": "Lipak product specifications",
+        "summary": "Read up to 40 technical specifications at a time, optionally filtered by keyword.",
+        "read_only": true
+      },
+      {
+        "name": "lp_similar",
+        "title": "Lipak alternatives",
+        "summary": "Find products recommended by Lipak for one slug, with prices and links.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "technosun-mcp",
+    "title": "TechnoSun",
+    "category": "shopping",
+    "site": "https://technosun.ir",
+    "description": "Unofficial read-only TechnoSun catalog with retail prices, specifications and comparisons.",
+    "version": "0.1.0",
+    "pypi": "technosun-mcp",
+    "repository": "https://github.com/sepehr071/technosun-mcp",
+    "registry_name": "io.github.sepehr071/technosun-mcp",
+    "run": "uvx technosun-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "TECHNOSUN_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for api.technosun.ir. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "tsn_search",
+        "title": "Search TechnoSun retail products",
+        "summary": "Search the retail catalog.",
+        "read_only": true
+      },
+      {
+        "name": "tsn_filters",
+        "title": "TechnoSun filters and price range",
+        "summary": "Find IDs and match counts to narrow a keyword search.",
+        "read_only": true
+      },
+      {
+        "name": "tsn_suggest",
+        "title": "TechnoSun keyword suggestions",
+        "summary": "Return up to limit matches per group.",
+        "read_only": true
+      },
+      {
+        "name": "tsn_product",
+        "title": "TechnoSun product and retail variants",
+        "summary": "Read up to 80 grouped specifications and retail variants with seller, warranty and quantity limits.",
+        "read_only": true
+      },
+      {
+        "name": "tsn_related",
+        "title": "Related TechnoSun products",
+        "summary": "Find related product IDs and prices from the detail page.",
+        "read_only": true
+      },
+      {
+        "name": "tsn_compare",
+        "title": "Compare TechnoSun specifications",
+        "summary": "Compare prices and up to 80 technical fields in input order.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "entekhabcenter-mcp",
+    "title": "Entekhab Center",
+    "category": "shopping",
+    "site": "https://www.entekhabcenter.com",
+    "description": "Unofficial read-only Entekhab Center appliance catalog with prices and product specifications.",
+    "version": "0.1.0",
+    "pypi": "entekhabcenter-mcp",
+    "repository": "https://github.com/sepehr071/entekhabcenter-mcp",
+    "registry_name": "io.github.sepehr071/entekhabcenter-mcp",
+    "run": "uvx entekhabcenter-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "ENTEKHABCENTER_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for www.entekhabcenter.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "enc_search",
+        "title": "Search Entekhab Center appliances",
+        "summary": "Search a page of appliances and check current cash prices.",
+        "read_only": true
+      },
+      {
+        "name": "enc_suggest",
+        "title": "Entekhab Center search suggestions",
+        "summary": "Find matching brands, categories and quick product suggestions, including unavailable models.",
+        "read_only": true
+      },
+      {
+        "name": "enc_product",
+        "title": "Entekhab Center product details",
+        "summary": "Read the default product offer, model, warranty and colors.",
+        "read_only": true
+      },
+      {
+        "name": "enc_specs",
+        "title": "Entekhab Center appliance specifications",
+        "summary": "Read the grouped specifications.",
+        "read_only": true
+      },
+      {
+        "name": "enc_related",
+        "title": "Entekhab Center related appliances",
+        "summary": "Choose same-brand or same-category recommendations for a product.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "abzarmart-mcp",
+    "title": "AbzarMart",
+    "category": "shopping",
+    "site": "https://abzarmart.com",
+    "description": "Unofficial read-only AbzarMart catalog for power tools, hardware, models and prices.",
+    "version": "0.1.0",
+    "pypi": "abzarmart-mcp",
+    "repository": "https://github.com/sepehr071/abzarmart-mcp",
+    "registry_name": "io.github.sepehr071/abzarmart-mcp",
+    "run": "uvx abzarmart-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "ABZARMART_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for abzarmart.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "amr_search",
+        "title": "Search AbzarMart",
+        "summary": "Search AbzarMart by keyword or category with optional stock, discount and price filters.",
+        "read_only": true
+      },
+      {
+        "name": "amr_categories",
+        "title": "Find AbzarMart categories",
+        "summary": "List matching categories and catalog counts for use in amr_search.",
+        "read_only": true
+      },
+      {
+        "name": "amr_product",
+        "title": "AbzarMart product details",
+        "summary": "Check stock, prices and battery count, voltage, motor type and included accessories for one product.",
+        "read_only": true
+      },
+      {
+        "name": "amr_compare",
+        "title": "Compare AbzarMart products",
+        "summary": "Compare selected products in your order, including prices and attributes.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "abzarreza-mcp",
+    "title": "Abzar Reza",
+    "category": "shopping",
+    "site": "https://abzarreza.com",
+    "description": "Unofficial read-only Abzar Reza catalog for hardware, tools, stock and price comparisons.",
+    "version": "0.1.0",
+    "pypi": "abzarreza-mcp",
+    "repository": "https://github.com/sepehr071/abzarreza-mcp",
+    "registry_name": "io.github.sepehr071/abzarreza-mcp",
+    "run": "uvx abzarreza-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "ABZARREZA_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for abzarreza.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "azr_search",
+        "title": "Search Abzar Reza",
+        "summary": "Search Abzar Reza by keyword or category with optional stock, discount and price filters.",
+        "read_only": true
+      },
+      {
+        "name": "azr_categories",
+        "title": "Find Abzar Reza categories",
+        "summary": "List matching categories and catalog counts for use in azr_search.",
+        "read_only": true
+      },
+      {
+        "name": "azr_product",
+        "title": "Abzar Reza product details",
+        "summary": "Check stock, prices and power source, voltage, chuck size and warranty for one product.",
+        "read_only": true
+      },
+      {
+        "name": "azr_compare",
+        "title": "Compare Abzar Reza products",
+        "summary": "Compare selected products in your order, including prices and attributes.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "golsetan-mcp",
+    "title": "Golsetan",
+    "category": "shopping",
+    "site": "https://www.golsetan.com",
+    "description": "Unofficial read-only Golsetan catalog for flowers, gifts, prices and delivery windows.",
+    "version": "0.1.0",
+    "pypi": "golsetan-mcp",
+    "repository": "https://github.com/sepehr071/golsetan-mcp",
+    "registry_name": "io.github.sepehr071/golsetan-mcp",
+    "run": "uvx golsetan-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "GOLSETAN_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for www.golsetan.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "gsn_categories",
+        "title": "Find Golsetan categories",
+        "summary": "List matching categories and catalog counts for use in gsn_search.",
+        "read_only": true
+      },
+      {
+        "name": "gsn_search",
+        "title": "Search Golsetan",
+        "summary": "Search arrangements and check the current price and shop status for each result.",
+        "read_only": true
+      },
+      {
+        "name": "gsn_product",
+        "title": "Golsetan arrangement details",
+        "summary": "Inspect seller status and options.",
+        "read_only": true
+      },
+      {
+        "name": "gsn_delivery",
+        "title": "Golsetan delivery windows",
+        "summary": "List potential delivery days and active local hours for the public storefront location.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "khanoumi-mcp",
     "title": "Khanoumi",
     "category": "beauty",
@@ -1681,6 +2257,72 @@
         "name": "ab_reviews",
         "title": "Product reviews",
         "summary": "Read customers' reviews and questions about a product (newest first) with the shop's answers.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "rojashop-mcp",
+    "title": "RojaShop",
+    "category": "beauty",
+    "site": "https://rojashop.com",
+    "description": "Unofficial read-only RojaShop beauty catalog with tax-inclusive prices, sizes and brands.",
+    "version": "0.1.0",
+    "pypi": "rojashop-mcp",
+    "repository": "https://github.com/sepehr071/rojashop-mcp",
+    "registry_name": "io.github.sepehr071/rojashop-mcp",
+    "run": "uvx rojashop-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "ROJASHOP_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for rojashop.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 7,
+    "tools": [
+      {
+        "name": "rjs_search",
+        "title": "Search RojaShop beauty products",
+        "summary": "Search the public catalog with stock and sale filters.",
+        "read_only": true
+      },
+      {
+        "name": "rjs_categories",
+        "title": "Find RojaShop categories",
+        "summary": "Find category and subcategory slugs in the public navigation menu.",
+        "read_only": true
+      },
+      {
+        "name": "rjs_category",
+        "title": "Browse a RojaShop category",
+        "summary": "Browse a public department or subcategory with availability, sale and order filters.",
+        "read_only": true
+      },
+      {
+        "name": "rjs_brands",
+        "title": "Find RojaShop brand names",
+        "summary": "Search the bilingual brand directory locally.",
+        "read_only": true
+      },
+      {
+        "name": "rjs_brand",
+        "title": "Browse a RojaShop brand",
+        "summary": "Browse a brand’s product cards, including sold-out items.",
+        "read_only": true
+      },
+      {
+        "name": "rjs_product",
+        "title": "RojaShop product and tax-inclusive price",
+        "summary": "Check the selected product’s cash offer, size, packaging and barcode.",
+        "read_only": true
+      },
+      {
+        "name": "rjs_compare",
+        "title": "Compare RojaShop prices and packages",
+        "summary": "Compare the default offers and package details in input order.",
         "read_only": true
       }
     ]
@@ -1915,6 +2557,60 @@
         "name": "ds_deals",
         "title": "Discounted products",
         "summary": "Find discounted Digistyle products, biggest discount first, from a category, brand or campaign.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "shixon-mcp",
+    "title": "Shixon",
+    "category": "fashion",
+    "site": "https://www.shixon.com",
+    "description": "Unofficial read-only Shixon fashion catalog with prices, sizes, colors and similar styles.",
+    "version": "0.1.0",
+    "pypi": "shixon-mcp",
+    "repository": "https://github.com/sepehr071/shixon-mcp",
+    "registry_name": "io.github.sepehr071/shixon-mcp",
+    "run": "uvx shixon-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "SHIXON_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for api.shixon.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "shi_search",
+        "title": "Search Shixon clothing and accessories",
+        "summary": "Search by keyword or browse one category with optional price and fashion filters.",
+        "read_only": true
+      },
+      {
+        "name": "shi_categories",
+        "title": "Look up Shixon categories",
+        "summary": "Find category names and slugs for shi_search.",
+        "read_only": true
+      },
+      {
+        "name": "shi_filters",
+        "title": "Look up Shixon filter IDs",
+        "summary": "Find option IDs for a keyword or category.",
+        "read_only": true
+      },
+      {
+        "name": "shi_product",
+        "title": "Shixon product, sizes and colors",
+        "summary": "Inspect one product, current offer, size availability and alternate color codes.",
+        "read_only": true
+      },
+      {
+        "name": "shi_similar",
+        "title": "Similar Shixon styles",
+        "summary": "List related product codes and prices.",
         "read_only": true
       }
     ]
@@ -3666,6 +4362,360 @@
     ]
   },
   {
+    "name": "iranhotelonline-mcp",
+    "title": "Iran Hotel Online",
+    "category": "travel",
+    "site": "https://www.iranhotelonline.com",
+    "description": "Read-only Iran Hotel Online search, stay prices, facilities, transit distances and reviews.",
+    "version": "0.1.0",
+    "pypi": "iranhotelonline-mcp",
+    "repository": "https://github.com/sepehr071/iranhotelonline-mcp",
+    "registry_name": "io.github.sepehr071/iranhotelonline-mcp",
+    "run": "uvx iranhotelonline-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "IRANHOTELONLINE_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Iran Hotel Online. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "iho_cities",
+        "title": "Cities with hotels",
+        "summary": "Find city slugs and directory counts by city or province.",
+        "read_only": true
+      },
+      {
+        "name": "iho_suggest",
+        "title": "Hotel name lookup",
+        "summary": "Look up a hotel ID and city to pass to iho_search.",
+        "read_only": true
+      },
+      {
+        "name": "iho_search",
+        "title": "Search hotels and stay prices",
+        "summary": "Compare total stay prices in Toman for a city or look up a named hotel.",
+        "read_only": true
+      },
+      {
+        "name": "iho_hotel",
+        "title": "Hotel amenities and rules",
+        "summary": "Read hotel facilities, check-in hours, public address, stars and guest rating.",
+        "read_only": true
+      },
+      {
+        "name": "iho_distances",
+        "title": "Nearby transport and streets",
+        "summary": "Check distances to airports, stations, metro stops and nearby streets.",
+        "read_only": true
+      },
+      {
+        "name": "iho_reviews",
+        "title": "Guest review preview",
+        "summary": "Read up to five posted guest ratings and excerpts without guest names.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "jajiga-mcp",
+    "title": "Jajiga rentals",
+    "category": "travel",
+    "site": "https://www.jajiga.com",
+    "description": "Read-only Jajiga tools for Iranian rental listings, calendars, rates and guest reviews.",
+    "version": "0.1.0",
+    "pypi": "jajiga-mcp",
+    "repository": "https://github.com/sepehr071/jajiga-mcp",
+    "registry_name": "io.github.sepehr071/jajiga-mcp",
+    "run": "uvx jajiga-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "JAJIGA_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Jajiga. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "jjg_places",
+        "title": "Find rental destinations",
+        "summary": "Find Jajiga location IDs, names and approximate rental counts.",
+        "read_only": true
+      },
+      {
+        "name": "jjg_search",
+        "title": "Search vacation rentals",
+        "summary": "List rentals in and near one location with prices, maximum guests and ratings.",
+        "read_only": true
+      },
+      {
+        "name": "jjg_room",
+        "title": "Rental amenities and terms",
+        "summary": "Read capacity, amenities, policies, rates and rating details for a rental.",
+        "read_only": true
+      },
+      {
+        "name": "jjg_calendar",
+        "title": "Nightly rates and blocked dates",
+        "summary": "Read posted dates, nightly prices, minimum stays and blocks without reserving.",
+        "read_only": true
+      },
+      {
+        "name": "jjg_reviews",
+        "title": "Rental review excerpts",
+        "summary": "Read a page of guest ratings and short excerpts without author information.",
+        "read_only": true
+      },
+      {
+        "name": "jjg_similar",
+        "title": "Similar rentals",
+        "summary": "Find alternative rentals recommended by Jajiga for one listing.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "shab-mcp",
+    "title": "Shab villa rentals",
+    "category": "travel",
+    "site": "https://www.shab.ir",
+    "description": "Read-only Shab tools for Iranian villa and apartment listings, rates, rules and reviews.",
+    "version": "0.1.0",
+    "pypi": "shab-mcp",
+    "repository": "https://github.com/sepehr071/shab-mcp",
+    "registry_name": "io.github.sepehr071/shab-mcp",
+    "run": "uvx shab-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "SHAB_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Shab. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "shb_places",
+        "title": "Find cities and provinces",
+        "summary": "Find Shab city and province names and counts, including nearby destinations.",
+        "read_only": true
+      },
+      {
+        "name": "shb_search",
+        "title": "Browse rental listings",
+        "summary": "List Shab houses for a destination with optional pool, coastal or forest filter.",
+        "read_only": true
+      },
+      {
+        "name": "shb_house",
+        "title": "Rental rules and facilities",
+        "summary": "Read rules, check-in hours, capacity, facilities, displayed price and guest rating.",
+        "read_only": true
+      },
+      {
+        "name": "shb_reviews",
+        "title": "Preview Shab guest reviews",
+        "summary": "Show up to six public reviews previewed on the property page.",
+        "read_only": true
+      },
+      {
+        "name": "shb_calendar",
+        "title": "Monthly booking calendar",
+        "summary": "Show the published nightly prices and availability for one Jalali month.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "lastsecond-mcp",
+    "title": "Lastsecond tours",
+    "category": "travel",
+    "site": "https://lastsecond.ir",
+    "description": "Read-only Lastsecond tours, destinations, departure dates, hotel packages and guest ratings.",
+    "version": "0.1.0",
+    "pypi": "lastsecond-mcp",
+    "repository": "https://github.com/sepehr071/lastsecond-mcp",
+    "registry_name": "io.github.sepehr071/lastsecond-mcp",
+    "run": "uvx lastsecond-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "LASTSECOND_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Lastsecond. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "ls_places",
+        "title": "Find departure cities and destinations",
+        "summary": "Find location IDs for a destination or departure city.",
+        "read_only": true
+      },
+      {
+        "name": "ls_search",
+        "title": "Find domestic and international tours",
+        "summary": "Search tours with minimum price components and the first three departures.",
+        "read_only": true
+      },
+      {
+        "name": "ls_tour",
+        "title": "Tour itinerary and dates",
+        "summary": "Read the displayed tour itinerary and up to 30 Jalali departure and return labels.",
+        "read_only": true
+      },
+      {
+        "name": "ls_packages",
+        "title": "Compare tour hotel packages",
+        "summary": "Read hotel bundles and room-type rates for the default departure shown on a tour page.",
+        "read_only": true
+      },
+      {
+        "name": "ls_hotel",
+        "title": "Hotel profile",
+        "summary": "Read a hotel's address, stars, guest rating and advertised amenities.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "karnaval-mcp",
+    "title": "Karnaval travel guides",
+    "category": "travel",
+    "site": "https://www.karnaval.ir",
+    "description": "Read-only Karnaval destination guides, attractions, itineraries, hotels and vacation rentals.",
+    "version": "0.1.1",
+    "pypi": "karnaval-mcp",
+    "repository": "https://github.com/sepehr071/karnaval-mcp",
+    "registry_name": "io.github.sepehr071/karnaval-mcp",
+    "run": "uvx karnaval-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "KARNAVAL_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Karnaval. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 7,
+    "tools": [
+      {
+        "name": "kv_search",
+        "title": "Find destinations and travel listings",
+        "summary": "Search Karnaval's public index or list domestic and international suggestions.",
+        "read_only": true
+      },
+      {
+        "name": "kv_guide",
+        "title": "Get a destination guide",
+        "summary": "Get destination counts, selected attractions and available trip plans.",
+        "read_only": true
+      },
+      {
+        "name": "kv_attraction",
+        "title": "Get attraction details and hours",
+        "summary": "Read an attraction's published weekday hours, suggested visit duration and location.",
+        "read_only": true
+      },
+      {
+        "name": "kv_plan",
+        "title": "Read a day-by-day trip plan",
+        "summary": "Read the ordered stops and suggested durations in a Karnaval itinerary.",
+        "read_only": true
+      },
+      {
+        "name": "kv_hotels",
+        "title": "Find domestic hotels",
+        "summary": "Find domestic hotel suggestions by name or city, with slugs for kv_hotel.",
+        "read_only": true
+      },
+      {
+        "name": "kv_hotel",
+        "title": "Read hotel details",
+        "summary": "Read a hotel's address, amenities, star class, guest rating and arrival times.",
+        "read_only": true
+      },
+      {
+        "name": "kv_house",
+        "title": "Read a vacation rental",
+        "summary": "Read a rental's room and bed counts, amenities, arrival times and minimum stay.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "kojaro-mcp",
+    "title": "Kojaro travel directory",
+    "category": "travel",
+    "site": "https://www.kojaro.com",
+    "description": "Read-only Kojaro search for Persian destination guides, sights, travel tips and visit details.",
+    "version": "0.1.0",
+    "pypi": "kojaro-mcp",
+    "repository": "https://github.com/sepehr071/kojaro-mcp",
+    "registry_name": "io.github.sepehr071/kojaro-mcp",
+    "run": "uvx kojaro-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "KOJARO_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Kojaro. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "kj_search",
+        "title": "Search Persian destination guides",
+        "summary": "Find guides by place or keyword, sorted by relevance or recency.",
+        "read_only": true
+      },
+      {
+        "name": "kj_browse",
+        "title": "Browse travel categories",
+        "summary": "Browse the newest attractions, regional guides, trip ideas, tips or accommodation features.",
+        "read_only": true
+      },
+      {
+        "name": "kj_discussed",
+        "title": "Find the week's most discussed travel guides",
+        "summary": "Read Kojaro's weekly travel discussion ranking.",
+        "read_only": true
+      },
+      {
+        "name": "kj_guide",
+        "title": "Read a guide's publication details",
+        "summary": "Read the title, topics and publication dates of a Kojaro travel guide.",
+        "read_only": true
+      },
+      {
+        "name": "kj_sections",
+        "title": "Find places and practical details in a guide",
+        "summary": "Find sections, links and published visit details.",
+        "read_only": true
+      },
+      {
+        "name": "kj_related",
+        "title": "Find linked travel guides",
+        "summary": "Find distinct internal guide links on a Kojaro article page.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "neshan-mcp",
     "title": "Neshan Maps",
     "category": "maps",
@@ -4254,6 +5304,180 @@
     ]
   },
   {
+    "name": "darmankade-mcp",
+    "title": "Darmankade directory",
+    "category": "health",
+    "site": "https://www.darmankade.com",
+    "description": "Read-only Darmankade city, specialty, physician and clinic directory for Iran.",
+    "version": "0.1.0",
+    "pypi": "darmankade-mcp",
+    "repository": "https://github.com/sepehr071/darmankade-mcp",
+    "registry_name": "io.github.sepehr071/darmankade-mcp",
+    "run": "uvx darmankade-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "DARMANKADE_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Darmankade. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "dm_cities",
+        "title": "Find active Darmankade cities",
+        "summary": "Find a city name and its case-sensitive URL slug.",
+        "read_only": true
+      },
+      {
+        "name": "dm_specialties",
+        "title": "Find specialties in a city",
+        "summary": "List a city's specialties or filter by Persian name or Latin slug.",
+        "read_only": true
+      },
+      {
+        "name": "dm_neighborhoods",
+        "title": "Find neighborhoods by specialty",
+        "summary": "Find supported neighborhood filters for a specialty in a city.",
+        "read_only": true
+      },
+      {
+        "name": "dm_doctors",
+        "title": "Browse doctors by city and specialty",
+        "summary": "Browse public doctor cards in the site's order, with advertised status and first reported time.",
+        "read_only": true
+      },
+      {
+        "name": "dm_doctor",
+        "title": "Get a public doctor profile",
+        "summary": "Read a physician profile and aggregate star histogram without patient comments.",
+        "read_only": true
+      },
+      {
+        "name": "dm_centers",
+        "title": "List a doctor's practices",
+        "summary": "Find office locations and listed weekdays.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "roobera-mcp",
+    "title": "Roobera directory",
+    "category": "health",
+    "site": "https://roobera.com",
+    "description": "Read-only Roobera search for doctors, specialties, clinics and practice locations in Iran.",
+    "version": "0.1.0",
+    "pypi": "roobera-mcp",
+    "repository": "https://github.com/sepehr071/roobera-mcp",
+    "registry_name": "io.github.sepehr071/roobera-mcp",
+    "run": "uvx roobera-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "ROOBERA_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Roobera. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 7,
+    "tools": [
+      {
+        "name": "rb_cities",
+        "title": "Find cities on Roobera",
+        "summary": "Search Roobera's city picker for slugs and province names.",
+        "read_only": true
+      },
+      {
+        "name": "rb_specialties",
+        "title": "Look up specialty slugs",
+        "summary": "Find a Roobera specialty by its Persian name or Latin slug.",
+        "read_only": true
+      },
+      {
+        "name": "rb_browse",
+        "title": "Browse doctors by specialty and city",
+        "summary": "List doctors by specialty and optional city, preserving directory order.",
+        "read_only": true
+      },
+      {
+        "name": "rb_doctors",
+        "title": "Search doctors by keyword",
+        "summary": "Search doctors by keyword.",
+        "read_only": true
+      },
+      {
+        "name": "rb_clinics",
+        "title": "Search medical centers",
+        "summary": "Find clinics and hospitals by keyword, with their listed addresses.",
+        "read_only": true
+      },
+      {
+        "name": "rb_clinic",
+        "title": "Get a clinic and associated doctors",
+        "summary": "Read a clinic's public address, specialties and attached doctors.",
+        "read_only": true
+      },
+      {
+        "name": "rb_doctor",
+        "title": "Get a public physician profile",
+        "summary": "Read a physician's public profile, practice address and aggregate ratings.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "mosbatesabz-mcp",
+    "title": "Mosbat-e Sabz",
+    "category": "health",
+    "site": "https://mosbatesabz.com",
+    "description": "Unofficial read-only Mosbat-e Sabz product catalog with brands, package sizes and prices.",
+    "version": "0.1.0",
+    "pypi": "mosbatesabz-mcp",
+    "repository": "https://github.com/sepehr071/mosbatesabz-mcp",
+    "registry_name": "io.github.sepehr071/mosbatesabz-mcp",
+    "run": "uvx mosbatesabz-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "MOSBATESABZ_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for mosbatesabz.com. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "msz_search",
+        "title": "Search Mosbat-e Sabz",
+        "summary": "Search Mosbat-e Sabz by keyword or category with optional stock, discount and price filters.",
+        "read_only": true
+      },
+      {
+        "name": "msz_categories",
+        "title": "Find Mosbat-e Sabz categories",
+        "summary": "List matching categories and catalog counts for use in msz_search.",
+        "read_only": true
+      },
+      {
+        "name": "msz_product",
+        "title": "Mosbat-e Sabz product details",
+        "summary": "Check stock, prices and brand, package size, container and manufacturer for one product.",
+        "read_only": true
+      },
+      {
+        "name": "msz_compare",
+        "title": "Compare Mosbat-e Sabz products",
+        "summary": "Compare selected products in your order, including prices and attributes.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "taaghche-mcp",
     "title": "Taaghche",
     "category": "books",
@@ -4650,6 +5874,456 @@
     ]
   },
   {
+    "name": "ketab-mcp",
+    "title": "Ketab.ir National Book Catalogue",
+    "category": "books",
+    "site": "https://ketab.ir",
+    "description": "Search Iran’s book bibliography, editions, contributors and publishers on Ketab.ir.",
+    "version": "0.1.0",
+    "pypi": "ketab-mcp",
+    "repository": "https://github.com/sepehr071/ketab-mcp",
+    "registry_name": "io.github.sepehr071/ketab-mcp",
+    "run": "uvx ketab-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "KETAB_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Ketab.ir. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "kib_search",
+        "title": "Search Iran’s book catalogue",
+        "summary": "Search Ketab.ir for editions, publisher names and printing years.",
+        "read_only": true
+      },
+      {
+        "name": "kib_book",
+        "title": "Read a bibliographic record",
+        "summary": "Read an edition's credits, publisher UUID, subject headings and Dewey code.",
+        "read_only": true
+      },
+      {
+        "name": "kib_author",
+        "title": "Browse a contributor’s editions",
+        "summary": "Find Ketab.ir editions credited to a contributor, including translations.",
+        "read_only": true
+      },
+      {
+        "name": "kib_publisher",
+        "title": "Read publisher information",
+        "summary": "Read a publishing house's catalogue name, ISBN prefixes and licence information.",
+        "read_only": true
+      },
+      {
+        "name": "kib_publisher_books",
+        "title": "Browse a publisher’s editions",
+        "summary": "Find books attributed to the publisher using its exact catalogue name.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "gisoom-mcp",
+    "title": "Gisoom Book Catalogue",
+    "category": "books",
+    "site": "https://www.gisoom.com",
+    "description": "Find Persian books, national bibliographic records, related authors and publishers on Gisoom.",
+    "version": "0.1.0",
+    "pypi": "gisoom-mcp",
+    "repository": "https://github.com/sepehr071/gisoom-mcp",
+    "registry_name": "io.github.sepehr071/gisoom-mcp",
+    "run": "uvx gisoom-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "GISOOM_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Gisoom. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "gis_search",
+        "title": "Find Gisoom book titles",
+        "summary": "Get title suggestions and book IDs from Gisoom's quick search widget.",
+        "read_only": true
+      },
+      {
+        "name": "gis_lookup",
+        "title": "Find Gisoom catalogue entries",
+        "summary": "Find contributor, publisher or subject names and keys for gis_browse.",
+        "read_only": true
+      },
+      {
+        "name": "gis_browse",
+        "title": "Browse books in a Gisoom catalogue entry",
+        "summary": "List books by contributor, publisher or subject with Iranian calendar years and prices in Toman.",
+        "read_only": true
+      },
+      {
+        "name": "gis_book",
+        "title": "Read a Gisoom edition",
+        "summary": "Get title, ISBNs, credit roles, language, year and page count.",
+        "read_only": true
+      },
+      {
+        "name": "gis_record",
+        "title": "Read the Gisoom bibliographic card",
+        "summary": "Get the national bibliography number, publication statement, notes and subjects when available.",
+        "read_only": true
+      },
+      {
+        "name": "gis_related",
+        "title": "Find related Gisoom books",
+        "summary": "List other works, translations, publisher titles or similar subjects.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "ketabchi-mcp",
+    "title": "Ketabchi Books",
+    "category": "books",
+    "site": "https://ketabchi.com",
+    "description": "Search Ketabchi for Persian books and compare editions, contributors and current prices in Toman.",
+    "version": "0.1.0",
+    "pypi": "ketabchi-mcp",
+    "repository": "https://github.com/sepehr071/ketabchi-mcp",
+    "registry_name": "io.github.sepehr071/ketabchi-mcp",
+    "run": "uvx ketabchi-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "KETABCHI_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Ketabchi. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "kch_search",
+        "title": "Search Ketabchi books and products",
+        "summary": "Search by keyword, person or publisher.",
+        "read_only": true
+      },
+      {
+        "name": "kch_people",
+        "title": "Find Ketabchi authors and contributors",
+        "summary": "Look up contributor names and person codes for kch_search.",
+        "read_only": true
+      },
+      {
+        "name": "kch_publishers",
+        "title": "Find Ketabchi publishers",
+        "summary": "Find publisher names and codes for kch_search.",
+        "read_only": true
+      },
+      {
+        "name": "kch_product",
+        "title": "Get a Ketabchi edition",
+        "summary": "Read one exact edition's publisher, ISBN, credits, availability and offer.",
+        "read_only": true
+      },
+      {
+        "name": "kch_editions",
+        "title": "Compare Ketabchi editions",
+        "summary": "Compare publishers, translators, ISBNs, prices and stock for editions sharing a product page.",
+        "read_only": true
+      },
+      {
+        "name": "kch_related",
+        "title": "Find related Ketabchi products",
+        "summary": "Read related product suggestions for a Ketabchi product code.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "bookroom-mcp",
+    "title": "Bookroom Books and Literary News",
+    "category": "books",
+    "site": "https://bookroom.ir",
+    "description": "Search Bookroom for Persian books, prices, related editions and literary news.",
+    "version": "0.1.0",
+    "pypi": "bookroom-mcp",
+    "repository": "https://github.com/sepehr071/bookroom-mcp",
+    "registry_name": "io.github.sepehr071/bookroom-mcp",
+    "run": "uvx bookroom-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "BOOKROOM_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Bookroom. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "brm_search",
+        "title": "Search Bookroom for books",
+        "summary": "Search the public Bookroom suggestion list and return book matches with prices in Toman.",
+        "read_only": true
+      },
+      {
+        "name": "brm_book",
+        "title": "Read a Bookroom edition",
+        "summary": "Get title, publisher, author, translator, Iranian publication year, ISBN and prices in Toman.",
+        "read_only": true
+      },
+      {
+        "name": "brm_related",
+        "title": "Browse related Bookroom books",
+        "summary": "Read Bookroom’s recommendations for this edition, excluding the current book.",
+        "read_only": true
+      },
+      {
+        "name": "brm_news",
+        "title": "Find Bookroom literary news",
+        "summary": "Find articles Bookroom associates with a book or its publisher.",
+        "read_only": true
+      },
+      {
+        "name": "brm_article",
+        "title": "Read Bookroom news metadata",
+        "summary": "Read the headline, byline, publication date and brief description for a Bookroom news article.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "ketabrah-mcp",
+    "title": "Ketabrah Books and Audiobooks",
+    "category": "books",
+    "site": "https://ketabrah.com",
+    "description": "Search Persian e-books and audiobooks on Ketabrah, compare editions and explore authors.",
+    "version": "0.1.0",
+    "pypi": "ketabrah-mcp",
+    "repository": "https://github.com/sepehr071/ketabrah-mcp",
+    "registry_name": "io.github.sepehr071/ketabrah-mcp",
+    "run": "uvx ketabrah-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "KETABRAH_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Ketabrah. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "kr_search",
+        "title": "Search Ketabrah books",
+        "summary": "Find Ketabrah e-books and audiobooks, with prices in Toman and ratings out of five.",
+        "read_only": true
+      },
+      {
+        "name": "kr_book",
+        "title": "Read a Ketabrah edition",
+        "summary": "Get edition credits, publication year, pages or duration, rating and price in Toman.",
+        "read_only": true
+      },
+      {
+        "name": "kr_author",
+        "title": "Browse a Ketabrah contributor",
+        "summary": "List books linked to a writer, translator or narrator on Ketabrah.",
+        "read_only": true
+      },
+      {
+        "name": "kr_related",
+        "title": "Find similar Ketabrah books",
+        "summary": "Show Ketabrah’s similar editions with contributor links and prices in Toman.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "elmnet-mcp",
+    "title": "Elmnet Research",
+    "category": "research",
+    "site": "https://elmnet.ir",
+    "description": "Search Persian research on Elmnet and check bibliographic records, related works and citations.",
+    "version": "0.1.0",
+    "pypi": "elmnet-mcp",
+    "repository": "https://github.com/sepehr071/elmnet-mcp",
+    "registry_name": "io.github.sepehr071/elmnet-mcp",
+    "run": "uvx elmnet-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "ELMNET_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Elmnet. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "elm_search",
+        "title": "Search Elmnet research",
+        "summary": "Search Persian scholarly documents. lower_bound means there are more results than total.",
+        "read_only": true
+      },
+      {
+        "name": "elm_topics",
+        "title": "Find Elmnet terms and filters",
+        "summary": "Return available year and document type counts, plus related and co-occurring keywords for a Persian query.",
+        "read_only": true
+      },
+      {
+        "name": "elm_record",
+        "title": "Get an Elmnet bibliographic record",
+        "summary": "Get title, credited authors and publication metadata.",
+        "read_only": true
+      },
+      {
+        "name": "elm_related",
+        "title": "Find related Elmnet research",
+        "summary": "Find related records from the general recommendations for an Elmnet document.",
+        "read_only": true
+      },
+      {
+        "name": "elm_citation",
+        "title": "Read an Elmnet citation",
+        "summary": "Get Elmnet's preformatted bibliographic reference when supplied.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "ensani-mcp",
+    "title": "Ensani Humanities Research",
+    "category": "research",
+    "site": "https://ensani.ir",
+    "description": "Search Persian humanities papers on Ensani and explore authors, subjects and journal issues.",
+    "version": "0.1.0",
+    "pypi": "ensani-mcp",
+    "repository": "https://github.com/sepehr071/ensani-mcp",
+    "registry_name": "io.github.sepehr071/ensani-mcp",
+    "run": "uvx ensani-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "ENSANI_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Ensani. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "ens_search",
+        "title": "Search Ensani humanities articles",
+        "summary": "Search Persian humanities article titles and return IDs, authors, journal issues and subject tags.",
+        "read_only": true
+      },
+      {
+        "name": "ens_article",
+        "title": "Read an Ensani article record",
+        "summary": "Read article metadata, DOI, subject tags and the beginning of a public abstract.",
+        "read_only": true
+      },
+      {
+        "name": "ens_author",
+        "title": "Browse an Ensani author",
+        "summary": "List Ensani publications for one author, by date or view count.",
+        "read_only": true
+      },
+      {
+        "name": "ens_tag",
+        "title": "Browse an Ensani subject",
+        "summary": "Find articles linked to a subject tag returned by ens_article or ens_search.",
+        "read_only": true
+      },
+      {
+        "name": "ens_issue",
+        "title": "Browse an Ensani issue",
+        "summary": "List the articles in an Ensani journal issue and return its journal ID.",
+        "read_only": true
+      },
+      {
+        "name": "ens_journal",
+        "title": "Explore an Ensani journal",
+        "summary": "Read publication details and issue IDs for an Ensani journal.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "noormags-mcp",
+    "title": "Noormags Journals",
+    "category": "research",
+    "site": "https://www.noormags.ir",
+    "description": "Search Persian scholarship on Noormags and browse article, author, journal and issue metadata.",
+    "version": "0.1.0",
+    "pypi": "noormags-mcp",
+    "repository": "https://github.com/sepehr071/noormags-mcp",
+    "registry_name": "io.github.sepehr071/noormags-mcp",
+    "run": "uvx noormags-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "NOORMAGS_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Noormags. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "nmg_suggest",
+        "title": "Suggest Noormags queries",
+        "summary": "Get matching Persian search suggestions for Noormags.",
+        "read_only": true
+      },
+      {
+        "name": "nmg_search",
+        "title": "Search Noormags",
+        "summary": "Search the Noormags index and return articles with author, issue and journal IDs.",
+        "read_only": true
+      },
+      {
+        "name": "nmg_article",
+        "title": "Read Noormags article metadata",
+        "summary": "Get a Noormags article's authors, journal, page range and Jalali and Gregorian citation dates.",
+        "read_only": true
+      },
+      {
+        "name": "nmg_author",
+        "title": "Browse a Noormags author",
+        "summary": "List articles displayed on a public Noormags author page.",
+        "read_only": true
+      },
+      {
+        "name": "nmg_journal",
+        "title": "Browse a Noormags journal",
+        "summary": "Read journal details, print and electronic ISSNs and an archive of issue IDs.",
+        "read_only": true
+      },
+      {
+        "name": "nmg_issue",
+        "title": "Browse a Noormags journal issue",
+        "summary": "List public article entries in one Noormags issue, including front matter when indexed.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "maktabkhooneh-mcp",
     "title": "Maktabkhooneh",
     "category": "learning",
@@ -4861,6 +6535,222 @@
         "name": "fr_article_topics",
         "title": "Magazine topics",
         "summary": "List Faradars Magazine categories or tags with their article counts, biggest first.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "sabzlearn-mcp",
+    "title": "Sabzlearn Courses",
+    "category": "learning",
+    "site": "https://sabzlearn.ir",
+    "description": "Find Sabzlearn courses and explore current prices, prerequisites, chapters and lesson outlines.",
+    "version": "0.1.0",
+    "pypi": "sabzlearn-mcp",
+    "repository": "https://github.com/sepehr071/sabzlearn-mcp",
+    "registry_name": "io.github.sepehr071/sabzlearn-mcp",
+    "run": "uvx sabzlearn-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "SABZLEARN_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Sabzlearn. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "sl_categories",
+        "title": "Browse Sabzlearn subjects",
+        "summary": "List Sabzlearn subjects with category IDs, course counts and teaching hours.",
+        "read_only": true
+      },
+      {
+        "name": "sl_search",
+        "title": "Search Sabzlearn courses",
+        "summary": "Browse courses or filter by title, subject and price, with ratings and Toman prices.",
+        "read_only": true
+      },
+      {
+        "name": "sl_course",
+        "title": "Read a Sabzlearn course",
+        "summary": "Get prerequisites, teacher, current price, duration, delivery and completion status.",
+        "read_only": true
+      },
+      {
+        "name": "sl_chapters",
+        "title": "Browse Sabzlearn chapters",
+        "summary": "Read the chapter titles, IDs, durations and lesson counts for a Sabzlearn course.",
+        "read_only": true
+      },
+      {
+        "name": "sl_lessons",
+        "title": "Browse Sabzlearn lessons",
+        "summary": "List lesson titles and durations in one Sabzlearn chapter, without media links.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "sokanacademy-mcp",
+    "title": "Sokan Academy",
+    "category": "learning",
+    "site": "https://sokanacademy.com",
+    "description": "Search Sokan Academy and inspect public course details, chapters and lesson outlines.",
+    "version": "0.1.0",
+    "pypi": "sokanacademy-mcp",
+    "repository": "https://github.com/sepehr071/sokanacademy-mcp",
+    "registry_name": "io.github.sepehr071/sokanacademy-mcp",
+    "run": "uvx sokanacademy-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "SOKANACADEMY_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Sokan Academy. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "sok_search",
+        "title": "Search Sokan Academy",
+        "summary": "Get matching Sokan Academy suggestions, including courses and career paths.",
+        "read_only": true
+      },
+      {
+        "name": "sok_roadmap",
+        "title": "Explore a Sokan Academy career path",
+        "summary": "Read an ordered Sokan Academy study path with milestones, electives and course slugs.",
+        "read_only": true
+      },
+      {
+        "name": "sok_course",
+        "title": "Read a Sokan Academy course",
+        "summary": "Get a Sokan Academy course’s level, teachers, duration, archive state and successor.",
+        "read_only": true
+      },
+      {
+        "name": "sok_chapters",
+        "title": "List Sokan Academy chapters",
+        "summary": "List chapters in syllabus order with duration, lesson count and chapter ID.",
+        "read_only": true
+      },
+      {
+        "name": "sok_lessons",
+        "title": "List Sokan Academy lessons",
+        "summary": "List public lesson metadata in a chapter, including locks seen by signed-out visitors.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "daneshjooyar-mcp",
+    "title": "Daneshjooyar Courses",
+    "category": "learning",
+    "site": "https://www.daneshjooyar.com",
+    "description": "Find Daneshjooyar courses and compare prices, teachers, chapters and lesson outlines.",
+    "version": "0.1.0",
+    "pypi": "daneshjooyar-mcp",
+    "repository": "https://github.com/sepehr071/daneshjooyar-mcp",
+    "registry_name": "io.github.sepehr071/daneshjooyar-mcp",
+    "run": "uvx daneshjooyar-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "DANESHJOOYAR_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for Daneshjooyar. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "dj_search",
+        "title": "Search Daneshjooyar courses",
+        "summary": "Search Daneshjooyar suggestions for teachers, duration and catalogue price in Toman.",
+        "read_only": true
+      },
+      {
+        "name": "dj_course",
+        "title": "Inspect a Daneshjooyar course",
+        "summary": "Read the displayed course price in Toman, rating, duration, instructor and certificate availability.",
+        "read_only": true
+      },
+      {
+        "name": "dj_chapters",
+        "title": "List Daneshjooyar chapters",
+        "summary": "List course chapters in order with time, lesson count and ID for dj_lessons.",
+        "read_only": true
+      },
+      {
+        "name": "dj_lessons",
+        "title": "Browse Daneshjooyar lesson titles",
+        "summary": "Read the public titles and durations of lessons in one chapter.",
+        "read_only": true
+      },
+      {
+        "name": "dj_teacher",
+        "title": "Browse a Daneshjooyar instructor",
+        "summary": "Find courses shown on an instructor’s public Daneshjooyar profile.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "toplearn-mcp",
+    "title": "TopLearn Courses",
+    "category": "learning",
+    "site": "https://toplearn.com",
+    "description": "Search Persian TopLearn courses, check prices and levels, and browse instructors and lessons.",
+    "version": "0.1.0",
+    "pypi": "toplearn-mcp",
+    "repository": "https://github.com/sepehr071/toplearn-mcp",
+    "registry_name": "io.github.sepehr071/toplearn-mcp",
+    "run": "uvx toplearn-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "TOPLEARN_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for TopLearn. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "top_suggest",
+        "title": "Suggest TopLearn topics",
+        "summary": "Get matching TopLearn course titles and categories for a short keyword.",
+        "read_only": true
+      },
+      {
+        "name": "top_search",
+        "title": "Search TopLearn courses",
+        "summary": "Find TopLearn courses with teacher, duration, current Toman price and discount.",
+        "read_only": true
+      },
+      {
+        "name": "top_course",
+        "title": "Read a TopLearn course",
+        "summary": "Inspect course price in Toman, teacher, publication status, duration, level and lesson count.",
+        "read_only": true
+      },
+      {
+        "name": "top_lessons",
+        "title": "List TopLearn lessons",
+        "summary": "List public episode numbers, names and durations for a TopLearn course.",
+        "read_only": true
+      },
+      {
+        "name": "top_teacher",
+        "title": "Browse a TopLearn instructor",
+        "summary": "Browse courses shown on a public TopLearn instructor profile.",
         "read_only": true
       }
     ]
@@ -5502,6 +7392,120 @@
     ]
   },
   {
+    "name": "e-estekhdam-mcp",
+    "title": "E-Estekhdam jobs",
+    "category": "jobs",
+    "site": "https://www.e-estekhdam.com",
+    "description": "Read-only E-Estekhdam job search, requirements, benefits and public hiring announcements.",
+    "version": "0.1.0",
+    "pypi": "e-estekhdam-mcp",
+    "repository": "https://github.com/sepehr071/e-estekhdam-mcp",
+    "registry_name": "io.github.sepehr071/e-estekhdam-mcp",
+    "run": "uvx e-estekhdam-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "E_ESTEKHDAM_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for E-Estekhdam. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "ee_filters",
+        "title": "Job locations and contract types",
+        "summary": "Get supported location and contract codes for ee_search.",
+        "read_only": true
+      },
+      {
+        "name": "ee_search",
+        "title": "Search vacancies",
+        "summary": "Search vacancies by title, employer, region and contract type.",
+        "read_only": true
+      },
+      {
+        "name": "ee_job",
+        "title": "Read vacancy requirements",
+        "summary": "Read one vacancy's dates, requirements, benefits and published salary.",
+        "read_only": true
+      },
+      {
+        "name": "ee_similar",
+        "title": "Related vacancies",
+        "summary": "Find up to five related job ads shown on a vacancy page.",
+        "read_only": true
+      },
+      {
+        "name": "ee_government",
+        "title": "Featured government hiring",
+        "summary": "List featured public hiring announcements with the site's status tags.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "iranestekhdam-mcp",
+    "title": "Iran Estekhdam jobs",
+    "category": "jobs",
+    "site": "https://iranestekhdam.ir",
+    "description": "Read-only Iran Estekhdam job search, role and city filters, vacancy details and employer profiles.",
+    "version": "0.1.0",
+    "pypi": "iranestekhdam-mcp",
+    "repository": "https://github.com/sepehr071/iranestekhdam-mcp",
+    "registry_name": "io.github.sepehr071/iranestekhdam-mcp",
+    "run": "uvx iranestekhdam-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "IRANESTEKHDAM_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Iran Estekhdam. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "ie_roles",
+        "title": "Find job role IDs",
+        "summary": "Find roles by Persian name or job family for use in ie_search.",
+        "read_only": true
+      },
+      {
+        "name": "ie_cities",
+        "title": "Find job locations",
+        "summary": "Find city IDs by city or province name.",
+        "read_only": true
+      },
+      {
+        "name": "ie_search",
+        "title": "Search public vacancies",
+        "summary": "Find vacancies by role, city and work arrangement in the site's result order.",
+        "read_only": true
+      },
+      {
+        "name": "ie_job",
+        "title": "Get a public vacancy",
+        "summary": "Read listed employment terms and the employer link for a vacancy.",
+        "read_only": true
+      },
+      {
+        "name": "ie_companies",
+        "title": "Look up employers",
+        "summary": "Find employers by name with location, size and displayed vacancy count.",
+        "read_only": true
+      },
+      {
+        "name": "ie_company",
+        "title": "Read an employer profile",
+        "summary": "Get employer details, sector and vacancy links published on the company profile.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "ponisha-mcp",
     "title": "Ponisha Freelance",
     "category": "freelance",
@@ -5821,6 +7825,54 @@
         "name": "dl_item",
         "title": "Download item details",
         "summary": "Return the details of one download item: name, version, size, category, date, description and system requirements.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "rtltheme-mcp",
+    "title": "RTL-Theme",
+    "category": "software",
+    "site": "https://www.rtl-theme.com",
+    "description": "Read-only RTL-Theme Persian WordPress product search, prices, ratings, FAQs and release notes.",
+    "version": "0.1.0",
+    "pypi": "rtltheme-mcp",
+    "repository": "https://github.com/sepehr071/rtltheme-mcp",
+    "registry_name": "io.github.sepehr071/rtltheme-mcp",
+    "run": "uvx rtltheme-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "RTLTHEME_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the RTL-Theme requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "rtl_search",
+        "title": "Search themes and plugins",
+        "summary": "Find RTL-Theme products with Toman prices and slugs, sorted using the site's controls.",
+        "read_only": true
+      },
+      {
+        "name": "rtl_product",
+        "title": "Product version, price and ratings",
+        "summary": "Read the current WordPress product description, Toman price, version and customer rating.",
+        "read_only": true
+      },
+      {
+        "name": "rtl_faq",
+        "title": "Product questions and answers",
+        "summary": "Read the seller's published product FAQ where available.",
+        "read_only": true
+      },
+      {
+        "name": "rtl_changes",
+        "title": "Recent product release notes",
+        "summary": "Read up to eight listed changes per recent theme or plugin version.",
         "read_only": true
       }
     ]
@@ -6175,6 +8227,60 @@
         "name": "gold_milli_stats",
         "title": "Milli.gold platform statistics",
         "summary": "Get Milli.gold's headline numbers: users, trades, gold traded, gold held and branches.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "arzdigital-mcp",
+    "title": "ArzDigital",
+    "category": "prices",
+    "site": "https://arzdigital.com",
+    "description": "Read-only ArzDigital coin rankings, Toman and USD prices, historical charts and market cap.",
+    "version": "0.1.0",
+    "pypi": "arzdigital-mcp",
+    "repository": "https://github.com/sepehr071/arzdigital-mcp",
+    "registry_name": "io.github.sepehr071/arzdigital-mcp",
+    "run": "uvx arzdigital-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "ARZDIGITAL_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the ArzDigital requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "azd_lookup",
+        "title": "Exact coin lookup across ArzDigital",
+        "summary": "Look up an exact ticker or slug across all ranks.",
+        "read_only": true
+      },
+      {
+        "name": "azd_market",
+        "title": "ArzDigital ranked coins and prices",
+        "summary": "Browse one rank page or find a coin within it, including USD and Toman prices and signed returns.",
+        "read_only": true
+      },
+      {
+        "name": "azd_movers",
+        "title": "Largest price changes on a rank page",
+        "summary": "Rank gainers or losers within one page using only changes reported in the requested currency.",
+        "read_only": true
+      },
+      {
+        "name": "azd_history",
+        "title": "Historical coin prices in USD",
+        "summary": "Sample a coin's USD price chart, with high and low over all returned observations.",
+        "read_only": true
+      },
+      {
+        "name": "azd_market_cap",
+        "title": "Total cryptocurrency market capitalization",
+        "summary": "Read the reported total market cap in USD and a sampled one-month chart.",
         "read_only": true
       }
     ]
@@ -6773,6 +8879,54 @@
     ]
   },
   {
+    "name": "bourseview-mcp",
+    "title": "BourseView",
+    "category": "stocks",
+    "site": "https://www.bourseview.com",
+    "description": "Read-only BourseView Iranian market map, sector breadth, ticker comparison and daily movers.",
+    "version": "0.1.0",
+    "pypi": "bourseview-mcp",
+    "repository": "https://github.com/sepehr071/bourseview-mcp",
+    "registry_name": "io.github.sepehr071/bourseview-mcp",
+    "run": "uvx bourseview-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "BOURSEVIEW_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the BourseView requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "bv_search",
+        "title": "Find Iranian tickers and industries",
+        "summary": "Search the BourseView catalog, ranking exact ticker matches first.",
+        "read_only": true
+      },
+      {
+        "name": "bv_compare",
+        "title": "Compare last prices and daily changes",
+        "summary": "Compare exact tickers in input order with prices and traded values in Toman.",
+        "read_only": true
+      },
+      {
+        "name": "bv_sectors",
+        "title": "Sector and industry breadth",
+        "summary": "Count rising, falling, unchanged and missing daily changes in each market group.",
+        "read_only": true
+      },
+      {
+        "name": "bv_movers",
+        "title": "Daily gainers, losers and traded value",
+        "summary": "Rank symbols with a reported last price by daily return or traded value, optionally within one industry.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "cbi-mcp",
     "title": "Central Bank of Iran",
     "category": "economy",
@@ -7223,6 +9377,132 @@
     ]
   },
   {
+    "name": "football360-mcp",
+    "title": "Football 360",
+    "category": "sports",
+    "site": "https://football360.ir",
+    "description": "Read-only Football 360 competitions, tables, fixtures, results and Persian news.",
+    "version": "0.1.0",
+    "pypi": "football360-mcp",
+    "repository": "https://github.com/sepehr071/football360-mcp",
+    "registry_name": "io.github.sepehr071/football360-mcp",
+    "run": "uvx football360-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "FOOTBALL360_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the Football 360 requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "f360_competitions",
+        "title": "Find competitions and current season IDs",
+        "summary": "Find Football 360 competitions with current season IDs for fixtures and tables.",
+        "read_only": true
+      },
+      {
+        "name": "f360_season",
+        "title": "Check season dates and coverage",
+        "summary": "Check season dates, competition format and whether a standings table is available.",
+        "read_only": true
+      },
+      {
+        "name": "f360_standings",
+        "title": "League standings and recent form",
+        "summary": "Read each stage's standings, points, goal difference and recent form in source order.",
+        "read_only": true
+      },
+      {
+        "name": "f360_matches",
+        "title": "Season fixtures and results by team",
+        "summary": "List Tehran kickoffs, newest first for finished games and earliest first otherwise.",
+        "read_only": true
+      },
+      {
+        "name": "f360_news",
+        "title": "Latest Persian football headlines",
+        "summary": "Get recent Football 360 headlines with publication times and article links.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "footballi-mcp",
+    "title": "Footballi",
+    "category": "sports",
+    "site": "https://footballi.net",
+    "description": "Read-only Footballi team search, squads, matches, transfers, league tables and football news.",
+    "version": "0.1.0",
+    "pypi": "footballi-mcp",
+    "repository": "https://github.com/sepehr071/footballi-mcp",
+    "registry_name": "io.github.sepehr071/footballi-mcp",
+    "run": "uvx footballi-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "FOOTBALLI_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the Footballi requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 8,
+    "tools": [
+      {
+        "name": "fti_search",
+        "title": "Find football teams, players and news",
+        "summary": "Search Footballi across teams, players, competitions, headlines and videos, limited per group.",
+        "read_only": true
+      },
+      {
+        "name": "fti_team",
+        "title": "Club or national team profile",
+        "summary": "Look up a team's stadium, foundation year and competitions.",
+        "read_only": true
+      },
+      {
+        "name": "fti_squad",
+        "title": "Team squad and player positions",
+        "summary": "List the current squad with positions, nationalities and reported goals and assists.",
+        "read_only": true
+      },
+      {
+        "name": "fti_transfers",
+        "title": "Recent team transfers",
+        "summary": "List recent player moves with clubs and the status reported by Footballi.",
+        "read_only": true
+      },
+      {
+        "name": "fti_fixtures",
+        "title": "Team results and upcoming games",
+        "summary": "Get +03:30 ISO kickoffs with undated games last.",
+        "read_only": true
+      },
+      {
+        "name": "fti_table",
+        "title": "Competition standings",
+        "summary": "Get standings by competition and group, with team IDs, goals and points.",
+        "read_only": true
+      },
+      {
+        "name": "fti_news",
+        "title": "Latest football articles and videos",
+        "summary": "Get a page of Footballi headlines and video metadata, optionally for one team.",
+        "read_only": true
+      },
+      {
+        "name": "fti_story",
+        "title": "Footballi article excerpt and related coverage",
+        "summary": "Read an article excerpt or video summary with related headlines, without media files.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "gamefa-mcp",
     "title": "Gamefa",
     "category": "entertainment",
@@ -7325,6 +9605,108 @@
     ]
   },
   {
+    "name": "vigiato-mcp",
+    "title": "Vigiato",
+    "category": "entertainment",
+    "site": "https://vigiato.net",
+    "description": "Read-only Vigiato Persian game reviews, scores, gaming news, cinema, guides and hardware.",
+    "version": "0.1.0",
+    "pypi": "vigiato-mcp",
+    "repository": "https://github.com/sepehr071/vigiato-mcp",
+    "registry_name": "io.github.sepehr071/vigiato-mcp",
+    "run": "uvx vigiato-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "VIGIATO_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the Vigiato requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "vgt_sections",
+        "title": "Browse Vigiato sections",
+        "summary": "List editorial sections and IDs for filtering vgt_search by topic.",
+        "read_only": true
+      },
+      {
+        "name": "vgt_tags",
+        "title": "Find Vigiato tags",
+        "summary": "Find Vigiato tag IDs by game, franchise or topic name.",
+        "read_only": true
+      },
+      {
+        "name": "vgt_search",
+        "title": "Search Vigiato articles",
+        "summary": "Find recent Vigiato articles by keyword, section or tag with IDs for vgt_article.",
+        "read_only": true
+      },
+      {
+        "name": "vgt_reviews",
+        "title": "Game reviews and verdicts",
+        "summary": "List game reviews with editorial ratings out of five and verdicts where available.",
+        "read_only": true
+      },
+      {
+        "name": "vgt_article",
+        "title": "Article excerpt and review score",
+        "summary": "Read an article excerpt, publication details and optional game review score by post ID.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "zoomg-mcp",
+    "title": "Zoomg",
+    "category": "entertainment",
+    "site": "https://www.zoomg.ir",
+    "description": "Read-only Zoomg gaming, technology and cinema articles, reviews and discussion counts.",
+    "version": "0.1.0",
+    "pypi": "zoomg-mcp",
+    "repository": "https://github.com/sepehr071/zoomg-mcp",
+    "registry_name": "io.github.sepehr071/zoomg-mcp",
+    "run": "uvx zoomg-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "ZOOMG_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the Zoomg requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "zg_search",
+        "title": "Search Zoomg stories",
+        "summary": "Search Zoomg by keyword with article paths, author, summary and reading time.",
+        "read_only": true
+      },
+      {
+        "name": "zg_latest",
+        "title": "Latest articles by section",
+        "summary": "Browse the latest gaming, review, cinema, mobile or hardware articles by section.",
+        "read_only": true
+      },
+      {
+        "name": "zg_article",
+        "title": "Article excerpt and review verdict",
+        "summary": "Read an article excerpt, authors, dates and optional review verdict and score.",
+        "read_only": true
+      },
+      {
+        "name": "zg_activity",
+        "title": "Article engagement counts",
+        "summary": "Get public counts of comments, likes, questions and answers for a Zoomg article.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "iran-vod-mcp",
     "title": "Filimo and Namava",
     "category": "video",
@@ -7422,6 +9804,108 @@
         "name": "vod_plans",
         "title": "Subscription plans",
         "summary": "Show Namava's public subscription plans and prices (Filimo's prices are not available in its JSON API).",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "filmnet-mcp",
+    "title": "Filmnet",
+    "category": "video",
+    "site": "https://filmnet.ir",
+    "description": "Read-only Filmnet movie and series search, genres, cast, episodes and related titles.",
+    "version": "0.1.0",
+    "pypi": "filmnet-mcp",
+    "repository": "https://github.com/sepehr071/filmnet-mcp",
+    "registry_name": "io.github.sepehr071/filmnet-mcp",
+    "run": "uvx filmnet-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "FILMNET_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the Filmnet requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "fn_genres",
+        "title": "List Filmnet genres",
+        "summary": "Get Persian genre names and genre IDs to filter fn_search.",
+        "read_only": true
+      },
+      {
+        "name": "fn_search",
+        "title": "Search movies and series",
+        "summary": "Search Filmnet by title or browse recent films and series by genre.",
+        "read_only": true
+      },
+      {
+        "name": "fn_title",
+        "title": "Title synopsis, cast and seasons",
+        "summary": "Get a Filmnet synopsis, age restriction, credits, ratings and season counts.",
+        "read_only": true
+      },
+      {
+        "name": "fn_episodes",
+        "title": "Episodes of one season",
+        "summary": "List episode numbers, names, durations and links for a season from fn_title.",
+        "read_only": true
+      },
+      {
+        "name": "fn_similar",
+        "title": "Related Filmnet titles",
+        "summary": "Find related titles recommended on a Filmnet title page.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "hashure-mcp",
+    "title": "Hashure",
+    "category": "video",
+    "site": "https://hashure.com",
+    "description": "Read-only Hashure Persian documentary and short film search, credits, genres and collections.",
+    "version": "0.1.0",
+    "pypi": "hashure-mcp",
+    "repository": "https://github.com/sepehr071/hashure-mcp",
+    "registry_name": "io.github.sepehr071/hashure-mcp",
+    "run": "uvx hashure-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "HASHURE_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the Hashure requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "hsh_search",
+        "title": "Find films by title, story or crew",
+        "summary": "Search Hashure for films grouped by title, synopsis or credits, with a limit per group.",
+        "read_only": true
+      },
+      {
+        "name": "hsh_collection",
+        "title": "Documentaries and short films",
+        "summary": "Browse documentaries or short films.",
+        "read_only": true
+      },
+      {
+        "name": "hsh_genre",
+        "title": "Browse films by genre",
+        "summary": "Find films in one Hashure genre with paged results.",
+        "read_only": true
+      },
+      {
+        "name": "hsh_movie",
+        "title": "Film details and credits",
+        "summary": "Get the synopsis, year, duration in minutes, genres, language and credits for a movie.",
         "read_only": true
       }
     ]
@@ -7721,6 +10205,114 @@
     ]
   },
   {
+    "name": "dalfak-mcp",
+    "title": "Dalfak",
+    "category": "media",
+    "site": "https://www.dalfak.com",
+    "description": "Read-only Dalfak Persian video search, channels, topic lists and publication metadata.",
+    "version": "0.1.0",
+    "pypi": "dalfak-mcp",
+    "repository": "https://github.com/sepehr071/dalfak-mcp",
+    "registry_name": "io.github.sepehr071/dalfak-mcp",
+    "run": "uvx dalfak-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "DALFAK_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the Dalfak requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "df_search",
+        "title": "Search Dalfak videos",
+        "summary": "Find public Dalfak videos by keyword, with IDs for df_video and channel names for df_channel.",
+        "read_only": true
+      },
+      {
+        "name": "df_topic",
+        "title": "Browse videos by topic",
+        "summary": "Browse public Dalfak topics including training, sport, comedy and science.",
+        "read_only": true
+      },
+      {
+        "name": "df_channel",
+        "title": "Channel video list",
+        "summary": "List videos on a public Dalfak channel by handle.",
+        "read_only": true
+      },
+      {
+        "name": "df_video",
+        "title": "Video publication details",
+        "summary": "Get title, publisher, upload time, duration, views and description without media links.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "shenoto-mcp",
+    "title": "Shenoto",
+    "category": "media",
+    "site": "https://shenoto.com",
+    "description": "Read-only Shenoto Persian podcast channels, episodes, audiobooks and categories.",
+    "version": "0.1.0",
+    "pypi": "shenoto-mcp",
+    "repository": "https://github.com/sepehr071/shenoto-mcp",
+    "registry_name": "io.github.sepehr071/shenoto-mcp",
+    "run": "uvx shenoto-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "SHENOTO_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the Shenoto requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 6,
+    "tools": [
+      {
+        "name": "shn_search",
+        "title": "Search Persian podcasts and audiobooks",
+        "summary": "Search one Shenoto catalog for channels, episodes or audiobooks by keyword.",
+        "read_only": true
+      },
+      {
+        "name": "shn_categories",
+        "title": "List podcast categories",
+        "summary": "Find podcast categories and subcategories with IDs for shn_browse.",
+        "read_only": true
+      },
+      {
+        "name": "shn_browse",
+        "title": "Discover shows by category",
+        "summary": "List podcast channels for one Shenoto category.",
+        "read_only": true
+      },
+      {
+        "name": "shn_channel",
+        "title": "Podcast profile and audience",
+        "summary": "Return a podcast description, categories, subscribers and listen count.",
+        "read_only": true
+      },
+      {
+        "name": "shn_episodes",
+        "title": "Podcast episode list",
+        "summary": "List a podcast's episodes with IDs for shn_album.",
+        "read_only": true
+      },
+      {
+        "name": "shn_album",
+        "title": "Episode or audiobook details",
+        "summary": "Read an episode or audiobook description, duration and contributor credits.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "cinematicket-mcp",
     "title": "Cinematicket Tickets",
     "category": "events",
@@ -7883,6 +10475,114 @@
     ]
   },
   {
+    "name": "evand-mcp",
+    "title": "Evand events",
+    "category": "events",
+    "site": "https://evand.com",
+    "description": "Read-only Evand event search, city filters, schedules, ticket prices and organizer listings.",
+    "version": "0.1.0",
+    "pypi": "evand-mcp",
+    "repository": "https://github.com/sepehr071/evand-mcp",
+    "registry_name": "io.github.sepehr071/evand-mcp",
+    "run": "uvx evand-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "EVAND_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Evand. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "ev_cities",
+        "title": "Cities with events",
+        "summary": "Find city IDs for event searches, ranked by the site's event counts.",
+        "read_only": true
+      },
+      {
+        "name": "ev_search",
+        "title": "Find public events",
+        "summary": "Find events by topic, city, attendance format and ticket budget.",
+        "read_only": true
+      },
+      {
+        "name": "ev_event",
+        "title": "Event details and ticket tiers",
+        "summary": "Read the public schedule, organizer, venue, ticket prices and tier availability.",
+        "read_only": true
+      },
+      {
+        "name": "ev_organizer",
+        "title": "Organizer and recent events",
+        "summary": "Read an organizer profile and up to ten events, including past events.",
+        "read_only": true
+      },
+      {
+        "name": "ev_similar",
+        "title": "Similar events",
+        "summary": "See events recommended on the selected Evand event page.",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "honarticket-mcp",
+    "title": "Honarticket event listings",
+    "category": "events",
+    "site": "https://www.honarticket.com",
+    "description": "Read-only Honarticket concerts, stage events, public showtimes, venues and ticket price previews.",
+    "version": "0.1.0",
+    "pypi": "honarticket-mcp",
+    "repository": "https://github.com/sepehr071/honarticket-mcp",
+    "registry_name": "io.github.sepehr071/honarticket-mcp",
+    "run": "uvx honarticket-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "HONARTICKET_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL or comma-separated list for Honarticket. Requests go directly to the site by default. System proxy settings are ignored."
+      }
+    ],
+    "tool_count": 5,
+    "tools": [
+      {
+        "name": "ht_cities",
+        "title": "List cities and venues",
+        "summary": "List cities, venues and event counts in the current Honarticket index.",
+        "read_only": true
+      },
+      {
+        "name": "ht_search",
+        "title": "Find concerts and stage events",
+        "summary": "Search the current event index.",
+        "read_only": true
+      },
+      {
+        "name": "ht_event",
+        "title": "Get event and venue details",
+        "summary": "Get the event heading, date, venue address and displayed performance duration.",
+        "read_only": true
+      },
+      {
+        "name": "ht_sessions",
+        "title": "Get public performance times",
+        "summary": "Read performance dates, times and reported stock labels without selecting seats.",
+        "read_only": true
+      },
+      {
+        "name": "ht_prices",
+        "title": "Read public ticket price bands",
+        "summary": "Read complete Toman price rows in the site's preview and flag clipped tables.",
+        "read_only": true
+      }
+    ]
+  },
+  {
     "name": "time-ir-mcp",
     "title": "Time.ir Calendar",
     "category": "calendar",
@@ -7980,6 +10680,54 @@
         "name": "ti_long_weekends",
         "title": "Long weekends",
         "summary": "Find runs of consecutive days off in a Jalali year: official holidays joined with Fridays (optionally Thursdays).",
+        "read_only": true
+      }
+    ]
+  },
+  {
+    "name": "bahesab-mcp",
+    "title": "Bahesab",
+    "category": "calendar",
+    "site": "https://www.bahesab.ir",
+    "description": "Read-only Bahesab Iranian calendar, month events, holidays, date lookup and Tehran prayer times.",
+    "version": "0.1.0",
+    "pypi": "bahesab-mcp",
+    "repository": "https://github.com/sepehr071/bahesab-mcp",
+    "registry_name": "io.github.sepehr071/bahesab-mcp",
+    "run": "uvx bahesab-mcp",
+    "read_only": true,
+    "env": [
+      {
+        "name": "BAHESAB_MCP_PROXY",
+        "isRequired": false,
+        "isSecret": false,
+        "description": "Optional HTTP proxy URL for the Bahesab requests; system proxy settings are ignored. Also accepts a comma-separated list: one is used until it gets blocked or fails to connect, then the next."
+      }
+    ],
+    "tool_count": 4,
+    "tools": [
+      {
+        "name": "bh_today",
+        "title": "Current dates in Iran",
+        "summary": "Read today's Jalali, Gregorian and Hijri dates as YYYY-MM-DD from Bahesab.",
+        "read_only": true
+      },
+      {
+        "name": "bh_month",
+        "title": "Iranian calendar events and holidays",
+        "summary": "Read a Jalali month, separating official holidays from regular Fridays.",
+        "read_only": true
+      },
+      {
+        "name": "bh_day",
+        "title": "Look up a Jalali date",
+        "summary": "Get the Gregorian equivalent, weekday, events and holiday flag of one Jalali date.",
+        "read_only": true
+      },
+      {
+        "name": "bh_tehran",
+        "title": "Tehran prayer and solar times",
+        "summary": "Get the currently published prayer times, sunrise and sunset for Tehran in local time.",
         "read_only": true
       }
     ]

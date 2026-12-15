@@ -1,0 +1,27 @@
+{
+  "name": "iranestekhdam",
+  "displayName": "Iran Estekhdam jobs",
+  "version": "0.1.0",
+  "description": "Read-only Iran Estekhdam job search, role and city filters, vacancy details and employer profiles.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/iranestekhdam-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "jobs",
+    "iranestekhdam.ir"
+  ],
+  "mcpServers": {
+    "iranestekhdam": {
+      "command": "uvx",
+      "args": [
+        "iranestekhdam-mcp@0.1.0"
+      ]
+    }
+  }
+}

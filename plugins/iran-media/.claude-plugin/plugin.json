@@ -1,6 +1,6 @@
 {
   "name": "iran-media",
-  "description": "Everything for online videos, TV channels and schedules or radio and audio archives in Iran: Aparat Videos, Namasha Videos, Telewebion TV, Iranseda Radio Archive.",
+  "description": "Everything for online videos, TV schedules, podcasts, audiobooks or radio archives in Iran: Aparat Videos, Namasha Videos, Telewebion TV, Iranseda Radio Archive, Dalfak, Shenoto.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -11,6 +11,8 @@
     "aparat",
     "namasha",
     "telewebion",
-    "iranseda"
+    "iranseda",
+    "dalfak",
+    "shenoto"
   ]
 }

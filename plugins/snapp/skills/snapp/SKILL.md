@@ -1,6 +1,6 @@
 ---
 name: snapp
-description: "Unofficial read-only Snappfood & SnappMarket: search food and groceries, compare prices, deals. Use when the user asks about Snappfood & SnappMarket (snappfood.ir) or wants food or groceries delivered in Iran."
+description: "Unofficial read-only Snappfood & SnappMarket: search food and groceries, compare prices, deals. Use when the user asks about Snappfood & SnappMarket (snappfood.ir) or wants recipes, food, coffee or groceries in Iran."
 ---
 
 # Snappfood & SnappMarket

@@ -1,7 +1,7 @@
 # AGENTS.md
 
-Guide for AI agents using or working on **iran-mcp**: 97 MCP servers for Iranian websites, 1168 tools in
-total. 95 are Python packages on PyPI, run as stdio servers with `uvx <package>`; all of them are unofficial except
+**iran-mcp** gives AI agents access to 147 MCP servers for Iranian websites and 1426 tools in
+total. Run the 145 Python packages on PyPI as stdio servers with `uvx <package>`. All are unofficial except
 `exiryab-mcp`, ExirYab's own server on its public API. Two are hosted by their sites:
 `pasavard-mcp` (`https://pasavard.ir/api/mcp`, no sign-in) and `swapwallet-mcp` (`https://swapwallet.app/mcp`, OAuth
 sign-in).
@@ -12,6 +12,14 @@ sign-in).
 |---|---|---|
 | Buy electronics, appliances, almost anything | `digikala-mcp` | `dk_find_cheapest`, `dk_best_for_budget`, then `dk_product`, `dk_price_history` |
 | Snapp! Shop products, every seller's offer, flash sales | `snappshop-mcp` | `ss_search`, then `ss_product`, `ss_reviews`; `ss_promotions` |
+| Check phone prices, stock and technical specifications on 19Kala | `19kala-mcp` | `k19_search`, `k19_product`, `k19_specs` |
+| Price a particular phone color and warranty combination | `gooshishop-mcp` | `gsh_search`, `gsh_variants`, `gsh_product` |
+| Compare electronics prices and alternatives on Lipak | `lipak-mcp` | `lp_search`, `lp_product`, `lp_similar` |
+| Compare cable specifications and retail prices on TechnoSun | `technosun-mcp` | `tsn_filters`, `tsn_search`, `tsn_compare` |
+| Compare appliance prices and warranties within a budget | `entekhabcenter-mcp` | `enc_search`, `enc_product`, `enc_specs` |
+| Compare cordless drills and their included accessories | `abzarmart-mcp` | `amr_search`, `amr_product`, `amr_compare` |
+| Compare drill chuck sizes, power sources and warranties | `abzarreza-mcp` | `azr_search`, `azr_product`, `azr_compare` |
+| Find flowers for an occasion and check delivery windows | `golsetan-mcp` | `gsn_search`, `gsn_product`, `gsn_delivery` |
 | Every Iranian shop's price for one product, price history, whether now is a good time to buy | `torob-mcp` | `tb_cheapest`, `tb_sellers`, `tb_deal_check` |
 | A product's offers across Iranian shops on Emalls, with price history | `emalls-ir-mcp` | `em_search`, `em_offers`, `em_price_history` |
 | Phone specs, shop prices, used phones, SIM numbers; phone, laptop or GPU specs and prices | `mobile-ir-mcp`, `zoomit-mcp` | `mi_search`, `mi_phone`, `mi_shop_prices`; `zm_search`, `zm_product`, `zm_prices` |
@@ -26,7 +34,9 @@ sign-in).
 | Home appliances, TVs, tools | `baneh-mcp` | `bn_find_cheapest`, `bn_product` |
 | Clothes, shoes, bags | `shopino-mcp`, `banimode-mcp` | `sh_find_cheapest`, `sh_product`; `bm_search`, `bm_deals` |
 | Digistyle fashion: search with filters, brands, deals | `digistyle-mcp` | `ds_search`, `ds_filters`, then `ds_product`; `ds_deals` |
+| Find clothing in stock by size and color | `shixon-mcp` | `shi_search`, `shi_filters`, `shi_product` |
 | Cosmetics, skin and hair care, perfume | `khanoumi-mcp`, `asalbanoo-mcp` | `kh_find_cheapest`, `ab_find_cheapest` |
+| Compare cosmetics by brand, size and final price | `rojashop-mcp` | `rjs_brands`, `rjs_brand`, `rjs_compare` |
 | Cheapest food delivered to an address (Snappfood) | `snapp-mcp` | `find_location`, then `food_find_cheapest`, `food_party_deals` |
 | Groceries delivered to an address (SnappMarket, Okala) | `snapp-mcp`, `okala-mcp` | `market_find_cheapest`; `ok_locate`, `ok_stores`, `ok_compare` |
 | Flights, trains, buses, taxis | `mrbilit-mcp`, `flytoday-mcp` | `mb_search_flights`, `mb_flight_price_calendar`; `ft_search_flights` |
@@ -39,6 +49,12 @@ sign-in).
 | Hotels and domestic flights on SnappTrip, hotel price calendar | `snapptrip-mcp` | `st_hotel_search`, `st_hotel_rooms`, `st_hotel_calendar`; `st_flight_search` |
 | Train tickets on Raja: prices, free seats, stops | `raja-mcp` | `rj_stations`, then `rj_search_trains`, `rj_train_stops` |
 | Bus tickets (Safar724): trips, free seats, the cheapest ticket | `iran-bus-mcp` | `bus_cities`, then `bus_cheapest`, `bus_search` |
+| Compare hotel stay prices and distances to transport links | `iranhotelonline-mcp` | `iho_search`, `iho_hotel`, `iho_distances` |
+| Check nightly rental rates and minimum stays on Jajiga | `jajiga-mcp` | `jjg_places`, `jjg_search`, `jjg_calendar` |
+| Check villa availability and nightly rates for a Jalali month | `shab-mcp` | `shb_places`, `shb_search`, `shb_calendar` |
+| Compare tour departures, hotels and room prices | `lastsecond-mcp` | `ls_places`, `ls_search`, `ls_packages` |
+| Plan sightseeing stops from a published itinerary | `karnaval-mcp` | `kv_guide`, `kv_plan`, `kv_attraction` |
+| Find visiting hours and addresses in travel guides | `kojaro-mcp` | `kj_search`, `kj_guide`, `kj_sections` |
 | A place or address, places nearby, directions and travel time, air quality | `neshan-mcp`, `balad-mcp` | `ns_search`, `ns_route`, `ns_transit_route`; `bl_search`, `bl_nearby`, `bl_route` |
 | Road closures, traffic restrictions, road works and road weather (141.ir) | `iran-roads-mcp` | `rd_bulletin`, `rd_closures`, `rd_restrictions`, `rd_weather` |
 | Weather forecast, live observations, weather warnings (IRIMO) | `iran-weather-mcp` | `wx_cities`, then `wx_weather`; `wx_warnings`, `wx_observations` |
@@ -46,26 +62,49 @@ sign-in).
 | A doctor by name, or a doctor's clinic address, phone, hours and map | `exiryab-mcp` | `ey_search_doctors`; `ey_cities`, `ey_specialties` for exact names |
 | Clinics, labs, medical offers | `doctoreto-mcp` | `dt_search_centers`, `dt_search_offers` |
 | Medicines, supplements and care products in an online pharmacy | `darukade-mcp` | `dr_search`, `dr_cheapest`, `dr_product` |
+| Find doctors by neighborhood and check their practice locations | `darmankade-mcp` | `dm_specialties`, `dm_doctors`, `dm_centers` |
+| Find a clinic and look up its doctors | `roobera-mcp` | `rb_clinics`, `rb_clinic`, `rb_doctor` |
+| Compare pharmacy product sizes, prices and manufacturers | `mosbatesabz-mcp` | `msz_search`, `msz_product`, `msz_compare` |
 | Ebooks and audiobooks | `taaghche-mcp`, `fidibo-mcp` | `tg_search`, `tg_free_books`; `fd_search`, `fd_free` |
 | Printed books | `30book-mcp` | `sb_search`, `sb_book`, `sb_deals` |
 | A book's translations and editions compared, ratings, reviews | `iranketab-mcp` | `ik_search`, `ik_book`, `ik_editions` |
+| Check Iran’s national book catalog for printings and translator credits | `ketab-mcp` | `kib_search`, `kib_book`, `kib_author` |
+| Check a book’s ISBN and find titles from the same publisher | `gisoom-mcp` | `gis_search`, `gis_book`, `gis_browse` |
+| Compare prices and translators across editions on Ketabchi | `ketabchi-mcp` | `kch_search`, `kch_editions`, `kch_product` |
+| Find a book in stock and related publishing news | `bookroom-mcp` | `brm_search`, `brm_book`, `brm_news` |
+| Find an audiobook and check its narrator and runtime | `ketabrah-mcp` | `kr_search`, `kr_book`, `kr_author` |
+| Find conference papers by year and check bibliographic citations | `elmnet-mcp` | `elm_search`, `elm_record`, `elm_citation` |
+| Find humanities papers and browse an author’s other publications | `ensani-mcp` | `ens_search`, `ens_article`, `ens_author` |
+| Check journal citation details and browse an issue | `noormags-mcp` | `nmg_search`, `nmg_article`, `nmg_issue` |
 | Persian online courses, free courses | `maktabkhooneh-mcp` | `mkh_search`, `mkh_free_courses`, `mkh_cheapest`, `mkh_course` |
 | Faradars courses, learning paths, instructors | `faradars-mcp` | `fr_search_courses`, `fr_course`, `fr_learning_paths` |
+| Compare programming course prerequisites and chapter outlines | `sabzlearn-mcp` | `sl_search`, `sl_course`, `sl_chapters` |
+| Find programming career paths and optional courses | `sokanacademy-mcp` | `sok_search`, `sok_roadmap`, `sok_course` |
+| Find a course and estimate study time by chapter | `daneshjooyar-mcp` | `dj_search`, `dj_course`, `dj_chapters` |
+| Find free courses and check individual lesson lengths | `toplearn-mcp` | `top_search`, `top_course`, `top_lessons` |
 | Jobs in Iran, employers, advertised salaries, tech jobs and contests | `jobinja-mcp`, `jobvision-mcp`, `irantalent-mcp`, `quera-mcp` | `jj_search_jobs`, `jv_search`, `it_search_jobs`, `qr_jobs`; `jj_salary_stats`, `jv_pay_stats`, `it_salary` |
 | Jobs, employers and pay on IranTalent, Jobinja and Jobvision in one call | `iran-jobs-mcp` | `job_search`, `job_companies`, `job_top_companies`, `job_salary` |
+| Find jobs by contract type and check application deadlines | `e-estekhdam-mcp` | `ee_filters`, `ee_search`, `ee_job` |
+| Find openings by job title and check employment terms | `iranestekhdam-mcp` | `ie_roles`, `ie_search`, `ie_job` |
 | Freelance projects, freelancers, market rates | `ponisha-mcp`, `karlancer-mcp` | `pn_search_projects`, `pn_market`; `kl_projects`, `kl_market_rate` |
 | Android apps on Cafe Bazaar and Myket | `iran-apps-mcp` | `ap_search`, `ap_compare`, `ap_top` |
 | Find software or a game on Soft98, P30Download, Downloadly and VGDL (metadata and item page only, no download links) | `iran-downloads-mcp` | `dl_search`, `dl_latest`, `dl_item` |
+| Check a WordPress plugin’s version, price and recent changes | `rtltheme-mcp` | `rtl_search`, `rtl_product`, `rtl_changes` |
 | Whether ArvanCloud, Hamravesh or Chabokan is down, past incidents, Liara or Hamravesh prices | `iran-cloud-status-mcp` | `cs_status`, `cs_incidents`, `cs_compare_prices` |
 | Goods from thousands of small Iranian shops (handmade, local products) | `basalam-mcp` | `bs_find_cheapest`, `bs_search`, then `bs_product` |
 | Food near an address on Tapsi Food, flash deals | `tapsifood-mcp` | `tf_find_location`, then `tf_search_dishes`, `tf_deals` |
+| Compare pistachio prices by weight and pack size | `barjil-mcp` | `bj_search`, `bj_product`, `bj_compare` |
+| Find coffee for a brewing method and compare blends | `bonmano-mcp` | `bmn_filters`, `bmn_search`, `bmn_compare` |
+| Find a Persian recipe with quantities and cooking steps | `papion-mcp` | `pp_search`, `pp_recipe` |
 | Live gold, coin, dollar or crypto prices, price history | `tgju-mcp` | `tj_get_prices`, `tj_market_summary`, `tj_price_history` |
 | A coin's price on every Iranian crypto exchange (Nobitex, Wallex, Bitpin, Ramzinex, Tabdeal, OMPFinex, Exir), order books, candles | `iran-crypto-mcp` | `ic_compare_price`, then `ic_get_orderbook`, `ic_candles` |
 | The live Milli.gold 18k gold price, its history, fees and the cost of a trade, Milli news and help | `milligold-mcp` | `mg_get_price`, `mg_price_history`, `mg_trade_quote`, `mg_latest_posts` |
 | The live 18k gold price on Milli.gold, Wallgold, Melligold, Daric and Taline side by side, the cheapest place to buy | `iran-gold-mcp` | `gold_prices`, then `gold_milli_history` |
+| Check a coin’s Toman price and USD history | `arzdigital-mcp` | `azd_lookup`, `azd_market`, `azd_history` |
 | Tehran Stock Exchange and Fara Bourse quotes, top movers, order book, indices, real versus legal trading | `tsetmc-mcp` | `ts_search_symbols`, then `ts_get_quote`, `ts_market_movers`, `ts_indices` |
 | A listed company's filings: financial statements, EPS, monthly activity reports | `codal-mcp` | `cd_search_letters`, then `cd_letter` |
 | Stocks, ETFs, options, bonds, gold and screeners through brokers Mofid and Agah | `iran-brokers-mcp` | `br_search`, then `br_stock`, `br_history`; `br_market`, `br_screener` |
+| Compare Iranian stocks and check how each sector performed | `bourseview-mcp` | `bv_search`, `bv_compare`, `bv_sectors` |
 | Bond, sukuk and treasury-bill yields, IPOs, Fara Bourse announcements | `ifb-mcp` | `ifb_yields`, `ifb_yield_curve`, `ifb_ipos` |
 | Mutual funds and ETFs: NAV, returns, size | `fipiran-mcp` | `fp_search_funds`, `fp_fund`, `fp_compare` |
 | Iran Mercantile Exchange trades, supply offers, commodity prices | `ime-mcp` | `ime_trades`, `ime_supply`, `ime_price_history` |
@@ -74,14 +113,25 @@ sign-in).
 | Latest Iranian news (Mehr, Khabaronline, Hamshahri, Tabnak, Entekhab, Asriran, Zoomit, Digiato, Varzesh3, Khabarvarzeshi), a topic in the news, a full article | `iran-news-mcp` | `nw_latest_all`, `nw_search`, then `nw_article` |
 | Digiato tech news, reviews, a full article | `digiato-mcp` | `dgt_latest`, `dgt_search`, then `dgt_article`; `dgt_reviews` |
 | Live scores, league tables, fixtures, transfers | `varzesh3-mcp` | `v3_scores`, `v3_standings`, `v3_league_matches` |
+| Check league standings, upcoming matches and results | `football360-mcp` | `f360_competitions`, `f360_standings`, `f360_matches` |
+| Check a football club’s squad and recent transfers | `footballi-mcp` | `fti_search`, `fti_squad`, `fti_transfers` |
 | Game and film news, reviews and release dates | `gamefa-mcp` | `gf_latest_articles`, `gf_reviews`, `gf_upcoming_games` |
+| Read game review verdicts and check editorial scores | `vigiato-mcp` | `vgt_reviews`, `vgt_article` |
+| Find game reviews and compare reader engagement | `zoomg-mcp` | `zg_search`, `zg_article`, `zg_activity` |
 | A film or series on Filimo or Namava: where to watch, details, episodes, new releases | `iran-vod-mcp` | `vod_search`, `vod_where`, then `vod_title`, `vod_episodes` |
+| Look up a Filmnet series, its cast and episode list | `filmnet-mcp` | `fn_search`, `fn_title`, `fn_episodes` |
+| Find documentaries by filmmaker and check credits | `hashure-mcp` | `hsh_search`, `hsh_movie` |
 | Videos and channels on Aparat or Namasha | `aparat-mcp`, `namasha-mcp` | `apr_search`, `apr_video`, `apr_trending`; `nm_search`, `nm_video` |
 | What's on IRIB TV now, channel schedules, programs, live sports (Telewebion) | `telewebion-mcp` | `tv_live_now`, `tv_channel_schedule`, `tv_search`, `tv_live_events` |
 | Radio channels, live streams, audiobooks, music and Quran (Iranseda) | `iranseda-mcp` | `sd_live_now`, `sd_schedule`; `sd_library_search` |
+| Find a Dalfak video and its channel’s other uploads | `dalfak-mcp` | `df_search`, `df_video`, `df_channel` |
+| Browse a podcast’s episodes and check durations | `shenoto-mcp` | `shn_search`, `shn_episodes`, `shn_album` |
 | Films now showing, cinema showtimes and ticket prices, box office | `cinematicket-mcp` | `ct_now_showing`, `ct_showtimes`, `ct_box_office` |
 | Theatre, concert and event tickets on Tiwall | `tiwall-mcp` | `tw_events`, `tw_search`, then `tw_sessions` |
+| Find affordable events and check schedules and ticket tiers | `evand-mcp` | `ev_search`, `ev_event`, `ev_organizer` |
+| Check concert showtimes and ticket prices by venue | `honarticket-mcp` | `ht_search`, `ht_sessions`, `ht_prices` |
 | Today's Jalali, Gregorian and Hijri date, date conversion, holidays, prayer times | `time-ir-mcp` | `ti_today`, `ti_convert_date`, `ti_holidays`, `ti_prayer_times` |
+| Check Iranian calendar dates, holidays and Tehran prayer times | `bahesab-mcp` | `bh_today`, `bh_month`, `bh_tehran` |
 | Recent or strong earthquakes in Iran (IRSC, USGS, EMSC) | `iran-quake-mcp` | `eq_latest`, `eq_significant`, `eq_detail` |
 | An Iranian law, regulation or court vote, one article, its amendments | `qavanin-mcp` | `qv_search`, then `qv_law`, `qv_amendments` |
 | A law, regulation or ruling in the Official Gazette (rrk.ir) | `rrk-mcp` | `rk_search_laws`, `rk_latest_laws`, then `rk_law_text` |
@@ -127,11 +177,11 @@ claude plugin install iran-all --marketplace sepehr071/iran-mcp     # all read-o
 Bundles: `iran-all`, `iran-food`, `iran-shopping`, `iran-beauty`, `iran-fashion`, `iran-classifieds`, `iran-cars`,
 `iran-travel`, `iran-maps`, `iran-health`, `iran-books`, `iran-learning`, `iran-jobs-bundle`, `iran-freelance`, `iran-software`,
 `iran-prices`, `iran-stocks`, `iran-economy`, `iran-news-bundle`, `iran-media`, `iran-events`, `iran-law`,
-`iran-reference`, `iran-community`.
+`iran-reference`, `iran-community`, `iran-research`, `iran-sports`, `iran-entertainment`, `iran-video` and `iran-calendar`.
 Skills only, for any agent: `npx skills add sepehr071/iran-mcp`.
 
-The server key in config is the package name without `-mcp`. [`.mcp.json`](.mcp.json) holds all 97.
-Requires [uv](https://docs.astral.sh/uv/) (`pasavard-mcp` and `swapwallet-mcp` don't). Add only the servers the task needs: each one adds 3 to 31 tools.
+The server key in config is the package name without `-mcp`. [`.mcp.json`](.mcp.json) holds all 147.
+Requires [uv](https://docs.astral.sh/uv/) (`pasavard-mcp` and `swapwallet-mcp` don't). Each server adds 3 to 37 tools, so enable only the ones the task needs.
 
 ## Rules every server follows
 
@@ -139,6 +189,7 @@ Requires [uv](https://docs.astral.sh/uv/) (`pasavard-mcp` and `swapwallet-mcp` d
   `ifb-mcp`, `ime-mcp` and `cbi-mcp` quote **Rial**; `codal-mcp` reports amounts as published, usually million Rial;
   `fipiran-mcp` gives NAV in Rial per unit and fund sizes in billion Toman; `milligold-mcp` gives Rial per milligram,
   Rial per gram and Toman per gram.
+  `arzdigital-mcp` reports Toman and USD. For `lastsecond-mcp`, keep the currency on each quote and compare like units.
 - Site servers are **read-only**: no login, basket, booking, order or payment. Hand the user the link to buy.
 - `okala-mcp` has an optional OTP login (`ok_login`), read-only, only for text search. Ask the user first.
 - `pasavard-mcp` store links are affiliate links: say so when you share one. `cashback_url` returns part of the
@@ -168,7 +219,7 @@ scripts/catalog.py    rebuilds servers.json, TOOLS.md, .mcp.json, plugins/ and .
 plugins/              one Claude Code plugin per server (MCP server + skill) and bundle plugins (generated)
 .claude-plugin/       marketplace.json for the `iran-mcp` plugin marketplace (generated)
 PLUGINS.md            plugin layout, agent compatibility, and how a server release reaches users
-scripts/banner.py     redraws the banners, social.svg and the release-<version> banners from servers.json
+scripts/banner.py     reads live totals from servers.json and keeps release banner totals fixed in RELEASE_TOTALS
 assets/               banners (generated)
 README.md / README.fa.md   English (default) and Persian docs; keep both in sync
 ```
@@ -186,7 +237,7 @@ README.md / README.fa.md   English (default) and Persian docs; keep both in sync
   ships its own `skills/<key>/SKILL.md`, which come from that file. Check with `claude plugin validate .`.
 - Add a server: `git submodule add https://github.com/sepehr071/<name>-mcp servers/<name>-mcp`, add it to
   `SERVERS` in `scripts/catalog.py` (and to `GROUPS` in `scripts/banner.py` if its category is new), run both scripts, add a row to both
-  READMEs and the table above. Update the server count (97) written in the docs; `catalog.py` updates the tool counts.
+  READMEs and the table above. Update the server count (147) written in the docs; `catalog.py` updates the tool counts.
 - Add a hosted server: `git submodule add <its repo> servers/<name>-mcp` and an entry in `REMOTE` in
   `scripts/catalog.py`, then the same `GROUPS`, README, table and count steps. Its repo needs an MCP Registry
   `server.json` with `remotes` (name, version, description, repository), and the server must publish a server card

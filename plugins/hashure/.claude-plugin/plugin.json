@@ -1,0 +1,27 @@
+{
+  "name": "hashure",
+  "displayName": "Hashure",
+  "version": "0.1.0",
+  "description": "Read-only Hashure Persian documentary and short film search, credits, genres and collections.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/hashure-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "video",
+    "hashure.com"
+  ],
+  "mcpServers": {
+    "hashure": {
+      "command": "uvx",
+      "args": [
+        "hashure-mcp@0.1.0"
+      ]
+    }
+  }
+}

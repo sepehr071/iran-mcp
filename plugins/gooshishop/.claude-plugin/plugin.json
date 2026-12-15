@@ -1,0 +1,27 @@
+{
+  "name": "gooshishop",
+  "displayName": "GooshiShop",
+  "version": "0.1.0",
+  "description": "Unofficial read-only GooshiShop catalog with phone prices, specifications and available variants.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/gooshishop-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "shopping",
+    "gooshishop.com"
+  ],
+  "mcpServers": {
+    "gooshishop": {
+      "command": "uvx",
+      "args": [
+        "gooshishop-mcp@0.1.0"
+      ]
+    }
+  }
+}

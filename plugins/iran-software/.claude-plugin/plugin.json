@@ -1,6 +1,6 @@
 {
   "name": "iran-software",
-  "description": "Everything for Android apps or software and game download listings in Iran: Iran Apps, Iran Software Downloads.",
+  "description": "Everything for Android apps, WordPress themes and plugins, or software and game listings in Iran: Iran Apps, Iran Software Downloads, RTL-Theme.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -9,6 +9,7 @@
   "homepage": "https://github.com/sepehr071/iran-mcp",
   "dependencies": [
     "iran-apps",
-    "iran-downloads"
+    "iran-downloads",
+    "rtltheme"
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "name": "technosun",
+  "displayName": "TechnoSun",
+  "version": "0.1.0",
+  "description": "Unofficial read-only TechnoSun catalog with retail prices, specifications and comparisons.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/technosun-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "shopping",
+    "technosun.ir"
+  ],
+  "mcpServers": {
+    "technosun": {
+      "command": "uvx",
+      "args": [
+        "technosun-mcp@0.1.0"
+      ]
+    }
+  }
+}

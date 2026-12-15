@@ -1,6 +1,6 @@
 ---
 name: raja
-description: "Read-only Raja (raja.ir) Iranian trains: stations, search with prices and seats, timetables, news. Use when the user asks about Raja Train Tickets (raja.ir) or wants flights, trains, buses, hotels, villas or tours in Iran."
+description: "Read-only Raja (raja.ir) Iranian trains: stations, search with prices and seats, timetables, news. Use when the user asks about Raja Train Tickets (raja.ir) or wants flights, trains, buses, hotels, villas, tours or destination guides in Iran."
 ---
 
 # Raja Train Tickets

@@ -1,6 +1,6 @@
 ---
 name: jabama
-description: "Unofficial read-only Jabama: villas and stays with exact prices, group tours, events and theater. Use when the user asks about Jabama (jabama.com) or wants flights, trains, buses, hotels, villas or tours in Iran."
+description: "Unofficial read-only Jabama: villas and stays with exact prices, group tours, events and theater. Use when the user asks about Jabama (jabama.com) or wants flights, trains, buses, hotels, villas, tours or destination guides in Iran."
 ---
 
 # Jabama

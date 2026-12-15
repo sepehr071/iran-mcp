@@ -1,0 +1,14 @@
+{
+  "name": "iran-calendar",
+  "description": "Everything for Jalali, Gregorian or Hijri dates, holidays or prayer times in Iran: Time.ir Calendar, Bahesab.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "dependencies": [
+    "time-ir",
+    "bahesab"
+  ]
+}

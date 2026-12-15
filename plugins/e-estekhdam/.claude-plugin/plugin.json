@@ -1,0 +1,27 @@
+{
+  "name": "e-estekhdam",
+  "displayName": "E-Estekhdam jobs",
+  "version": "0.1.0",
+  "description": "Read-only E-Estekhdam job search, requirements, benefits and public hiring announcements.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/e-estekhdam-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "jobs",
+    "e-estekhdam.com"
+  ],
+  "mcpServers": {
+    "e-estekhdam": {
+      "command": "uvx",
+      "args": [
+        "e-estekhdam-mcp@0.1.0"
+      ]
+    }
+  }
+}

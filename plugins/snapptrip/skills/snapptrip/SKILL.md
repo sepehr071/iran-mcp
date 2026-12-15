@@ -1,6 +1,6 @@
 ---
 name: snapptrip
-description: "Read-only SnappTrip: Iranian hotel search, rooms, reviews, calendar prices and domestic flights. Use when the user asks about SnappTrip Hotels and Flights (snapptrip.com) or wants flights, trains, buses, hotels, villas or tours in Iran."
+description: "Read-only SnappTrip: Iranian hotel search, rooms, reviews, calendar prices and domestic flights. Use when the user asks about SnappTrip Hotels and Flights (snapptrip.com) or wants flights, trains, buses, hotels, villas, tours or destination guides in Iran."
 ---
 
 # SnappTrip Hotels and Flights

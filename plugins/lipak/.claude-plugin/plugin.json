@@ -1,0 +1,27 @@
+{
+  "name": "lipak",
+  "displayName": "Lipak",
+  "version": "0.1.0",
+  "description": "Unofficial read-only Lipak catalog with electronics prices, variants, specs and alternatives.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/lipak-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "shopping",
+    "lipak.com"
+  ],
+  "mcpServers": {
+    "lipak": {
+      "command": "uvx",
+      "args": [
+        "lipak-mcp@0.1.0"
+      ]
+    }
+  }
+}

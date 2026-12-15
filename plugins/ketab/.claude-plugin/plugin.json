@@ -1,0 +1,27 @@
+{
+  "name": "ketab",
+  "displayName": "Ketab.ir National Book Catalogue",
+  "version": "0.1.0",
+  "description": "Search Iran\u2019s book bibliography, editions, contributors and publishers on Ketab.ir.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/ketab-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "books",
+    "ketab.ir"
+  ],
+  "mcpServers": {
+    "ketab": {
+      "command": "uvx",
+      "args": [
+        "ketab-mcp@0.1.0"
+      ]
+    }
+  }
+}
