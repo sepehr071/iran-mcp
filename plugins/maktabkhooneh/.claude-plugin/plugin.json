@@ -1,8 +1,8 @@
 {
   "name": "maktabkhooneh",
   "displayName": "Maktabkhooneh",
-  "version": "0.2.3",
-  "description": "Unofficial read-only Maktabkhooneh: search Persian online courses, compare prices, find free ones.",
+  "version": "0.2.3+skill.deb0af757a",
+  "description": "Unofficial read-only Maktabkhooneh: search Persian online courses, compare prices, find free ones. (maktabkhooneh.org) مکتب\u200cخونه — دوره\u200cهای آنلاین فارسی: ارزان\u200cترین و رایگان\u200cها، تخفیف\u200cها، سرفصل، مدرس\u200cها، نظرها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

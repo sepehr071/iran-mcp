@@ -1,8 +1,8 @@
 {
   "name": "ketab",
   "displayName": "Ketab.ir National Book Catalogue",
-  "version": "0.1.0",
-  "description": "Search Iran\u2019s book bibliography, editions, contributors and publishers on Ketab.ir.",
+  "version": "0.1.0+skill.60739d76c8",
+  "description": "Search Iran’s book bibliography, editions, contributors and publishers on Ketab.ir. (ketab.ir) خانه کتاب — بررسی چاپ\u200cهای مختلف کتاب، نقش پدیدآورندگان و آثار دیگر یک مترجم یا ناشر",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

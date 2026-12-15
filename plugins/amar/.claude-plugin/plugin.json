@@ -1,8 +1,8 @@
 {
   "name": "amar",
   "displayName": "Statistical Centre of Iran",
-  "version": "0.2.4",
-  "description": "Read-only Statistical Centre of Iran (amar.org.ir): CPI inflation, unemployment, census, any table.",
+  "version": "0.2.4+skill.15cf18daca",
+  "description": "Read-only Statistical Centre of Iran (amar.org.ir): CPI inflation, unemployment, census, any table. (amar.org.ir) مرکز آمار ایران — تورم، بیکاری، جمعیت، تولید ناخالص داخلی، شاخص قیمت تولیدکننده، جدول\u200cها و تقویم انتشار",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

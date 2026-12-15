@@ -1,8 +1,8 @@
 {
   "name": "ketabchi",
   "displayName": "Ketabchi Books",
-  "version": "0.1.0",
-  "description": "Search Ketabchi for Persian books and compare editions, contributors and current prices in Toman.",
+  "version": "0.1.0+skill.f826627222",
+  "description": "Search Ketabchi for Persian books and compare editions, contributors and current prices in Toman. (ketabchi.com) کتابچی — مقایسهٔ مترجم، ناشر، شابک، قیمت و موجودی نسخه\u200cهای مختلف یک کتاب",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

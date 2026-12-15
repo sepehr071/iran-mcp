@@ -1,8 +1,8 @@
 {
   "name": "zoomit",
   "displayName": "Zoomit Products",
-  "version": "0.2.3",
-  "description": "Read-only Zoomit (zoobin) product database: specs, shop prices in Toman, price history, comparisons.",
+  "version": "0.2.3+skill.d9c17e8eb7",
+  "description": "Read-only Zoomit (zoobin) product database: specs, shop prices in Toman, price history, comparisons. (zoomit.ir) زومیت — مشخصات گوشی، لپ\u200cتاپ و کارت گرافیک، قیمت فروشگاه\u200cها، تاریخچهٔ قیمت، مقایسه، نقد و بررسی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

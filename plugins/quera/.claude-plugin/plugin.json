@@ -1,8 +1,8 @@
 {
   "name": "quera",
   "displayName": "Quera",
-  "version": "0.2.2",
-  "description": "Read-only Quera (quera.org): Iranian tech jobs, companies, contests, problems, courses and blog.",
+  "version": "0.2.2+skill.3107ad17e1",
+  "description": "Read-only Quera (quera.org): Iranian tech jobs, companies, contests, problems, courses and blog. (quera.org) کوئرا — شغل\u200cهای فنی، شرکت\u200cها، حقوق، مسابقه، سؤال\u200cهای برنامه\u200cنویسی، دوره و بوت\u200cکمپ",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

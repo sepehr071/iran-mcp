@@ -1,8 +1,8 @@
 {
   "name": "banimode",
   "displayName": "Banimode",
-  "version": "0.2.3",
-  "description": "Unofficial read-only Banimode: search fashion, compare prices, sizes, stock and flash deals.",
+  "version": "0.2.3+skill.0b2ea04aec",
+  "description": "Unofficial read-only Banimode: search fashion, compare prices, sizes, stock and flash deals. (banimode.com) بانی\u200cمد — پوشاک: قیمت، سایز، موجودی، برندها، تخفیف\u200cها، نظرها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

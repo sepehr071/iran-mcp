@@ -1,8 +1,8 @@
 {
   "name": "khodro45",
   "displayName": "Khodro45 Used Cars",
-  "version": "0.1.2",
-  "description": "Read-only Khodro45 (khodro45.com) Iran used cars: listings, inspection reports, price estimate.",
+  "version": "0.1.2+skill.26d8643875",
+  "description": "Read-only Khodro45 (khodro45.com) Iran used cars: listings, inspection reports, price estimate. (khodro45.com) خودرو۴۵ — خودروی کارکرده با گزارش کارشناسی، تخمین قیمت، پیشنهادها، قیمت خودروی صفر",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

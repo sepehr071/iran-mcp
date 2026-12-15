@@ -1,8 +1,8 @@
 {
   "name": "iran-news",
   "displayName": "Iran News RSS",
-  "version": "0.3.3",
-  "description": "Unofficial read-only Persian news RSS: Mehr, Tabnak, Entekhab, Zoomit, Varzesh3, more.",
+  "version": "0.3.3+skill.aac5e12116",
+  "description": "Unofficial read-only Persian news RSS: Mehr, Tabnak, Entekhab, Zoomit, Varzesh3, more. (mehrnews.com) مهر، خبرآنلاین، همشهری، تابناک، انتخاب، عصر ایران، زومیت، دیجیاتو، ورزش۳، خبرورزشی — تازه\u200cترین خبرها بر اساس منبع و دسته، جست\u200cوجوی کلیدواژه، متن کامل خبر",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "okala",
   "displayName": "Okala",
-  "version": "0.4.3",
-  "description": "Unofficial read-only Okala: grocery stores that deliver to you, compare prices across stores.",
+  "version": "0.4.3+skill.3f30630951",
+  "description": "Unofficial read-only Okala: grocery stores that deliver to you, compare prices across stores. (okala.com) اکالا — فروشگاه\u200cهایی که به آدرس شما ارسال دارند، مقایسهٔ قیمت بین فروشگاه\u200cها، تخفیف\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

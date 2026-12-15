@@ -1,8 +1,8 @@
 {
   "name": "daneshjooyar",
   "displayName": "Daneshjooyar Courses",
-  "version": "0.1.0",
-  "description": "Find Daneshjooyar courses and compare prices, teachers, chapters and lesson outlines.",
+  "version": "0.1.0+skill.f1df01c4bd",
+  "description": "Find Daneshjooyar courses and compare prices, teachers, chapters and lesson outlines. (daneshjooyar.com) دانشجویار — جست\u200cوجوی دوره، بررسی قیمت و مشخصات مدرس و مقایسهٔ مدت فصل\u200cها و درس\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

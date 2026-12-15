@@ -1,8 +1,8 @@
 {
   "name": "shopino",
   "displayName": "Shopino",
-  "version": "0.5.3",
-  "description": "Unofficial read-only Shopino: search fashion across Iranian shops, compare prices, sizes, stock.",
+  "version": "0.5.3+skill.74ba1be815",
+  "description": "Unofficial read-only Shopino: search fashion across Iranian shops, compare prices, sizes, stock. (shopino.app) شاپینو — پوشاک از هزاران فروشگاه: قیمت، سایز، موجودی، امتیاز فروشگاه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

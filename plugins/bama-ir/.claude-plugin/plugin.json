@@ -1,8 +1,8 @@
 {
   "name": "bama-ir",
   "displayName": "Bama Cars",
-  "version": "0.2.2",
-  "description": "Read-only Bama (bama.ir) Iran car marketplace: ad search, ad details, market prices, new-car prices.",
+  "version": "0.2.2+skill.0d55926a1c",
+  "description": "Read-only Bama (bama.ir) Iran car marketplace: ad search, ad details, market prices, new-car prices. (bama.ir) باما — آگهی خودرو، قیمت بازار، فهرست قیمت خودروی صفر، نمایشگاه\u200cها، مشخصات فنی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

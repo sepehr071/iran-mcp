@@ -1,8 +1,8 @@
 {
   "name": "cinematicket",
   "displayName": "Cinematicket Tickets",
-  "version": "0.1.3",
-  "description": "Read-only Cinematicket (cinematicket.org): cinemas, films, showtimes, prices, theatre, box office.",
+  "version": "0.1.3+skill.f290d6f6cc",
+  "description": "Read-only Cinematicket (cinematicket.org): cinemas, films, showtimes, prices, theatre, box office. (cinematicket.org) سینماتیکت — فیلم\u200cهای روی پرده، سینماها، سانس و قیمت بلیت، اکران\u200cهای آینده، تئاتر، فروش گیشه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

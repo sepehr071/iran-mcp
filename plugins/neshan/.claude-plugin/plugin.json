@@ -1,8 +1,8 @@
 {
   "name": "neshan",
   "displayName": "Neshan Maps",
-  "version": "0.2.3",
-  "description": "Read-only Neshan map of Iran: places, reviews, photos, routes, travel times, zones, air quality.",
+  "version": "0.2.3+skill.5a1ee3c6d9",
+  "description": "Read-only Neshan map of Iran: places, reviews, photos, routes, travel times, zones, air quality. (neshan.org) نشان — جست\u200cوجوی مکان، نظرها، مکان\u200cهای نزدیک، نشانی از مختصات، کیفیت هوا، مسیر خودرو، دوچرخه، پیاده و مترو و اتوبوس، بررسی طرح ترافیک",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

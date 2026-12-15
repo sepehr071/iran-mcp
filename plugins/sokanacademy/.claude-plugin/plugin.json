@@ -1,8 +1,8 @@
 {
   "name": "sokanacademy",
   "displayName": "Sokan Academy",
-  "version": "0.1.0",
-  "description": "Search Sokan Academy and inspect public course details, chapters and lesson outlines.",
+  "version": "0.1.0+skill.0e967ed6dc",
+  "description": "Search Sokan Academy and inspect public course details, chapters and lesson outlines. (sokanacademy.com) سکان آکادمی — مرور مسیر یادگیری به ترتیب، تشخیص مراحل اختیاری و یافتن جایگزین پیشنهادی دوره\u200cهای بایگانی\u200cشده",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

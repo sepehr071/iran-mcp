@@ -1,8 +1,8 @@
 {
   "name": "iranestekhdam",
   "displayName": "Iran Estekhdam jobs",
-  "version": "0.1.0",
-  "description": "Read-only Iran Estekhdam job search, role and city filters, vacancy details and employer profiles.",
+  "version": "0.1.0+skill.47a2c4883f",
+  "description": "Read-only Iran Estekhdam job search, role and city filters, vacancy details and employer profiles. (iranestekhdam.ir) ایران استخدام — جست\u200cوجوی آگهی بر اساس شغل و شهر، بررسی شرایط همکاری و فرصت\u200cهای دیگر همان شرکت",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

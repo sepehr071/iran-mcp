@@ -1,8 +1,8 @@
 {
   "name": "varzesh3",
   "displayName": "Varzesh3 Sports",
-  "version": "0.2.3",
-  "description": "Read-only Varzesh3 (varzesh3.com) Iranian sports: live scores, tables, fixtures, teams, news.",
+  "version": "0.2.3+skill.bf2056fc64",
+  "description": "Read-only Varzesh3 (varzesh3.com) Iranian sports: live scores, tables, fixtures, teams, news. (varzesh3.com) ورزش۳ — نتایج زنده، جدول لیگ، برنامهٔ بازی\u200cها، تیم\u200cها، بازیکنان، گلزنان، نقل\u200cوانتقالات، پخش تلویزیونی، خبر",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

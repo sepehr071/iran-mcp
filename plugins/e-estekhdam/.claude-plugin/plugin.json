@@ -1,8 +1,8 @@
 {
   "name": "e-estekhdam",
   "displayName": "E-Estekhdam jobs",
-  "version": "0.1.0",
-  "description": "Read-only E-Estekhdam job search, requirements, benefits and public hiring announcements.",
+  "version": "0.1.0+skill.5fa5b24089",
+  "description": "Read-only E-Estekhdam job search, requirements, benefits and public hiring announcements. (e-estekhdam.com) ای استخدام — جست\u200cوجوی شغل بر اساس شهر و نوع قرارداد، بررسی شرایط، مزایا و مهلت درخواست",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "aparat",
   "displayName": "Aparat Videos",
-  "version": "0.1.3",
-  "description": "Read-only Aparat (aparat.com) Iranian video platform: search, videos, channels, trending, comments.",
+  "version": "0.1.3+skill.04c67aa85d",
+  "description": "Read-only Aparat (aparat.com) Iranian video platform: search, videos, channels, trending, comments. (aparat.com) آپارات — جست\u200cوجوی ویدیو، جزئیات و نظرها، ویدیوهای مرتبط، کانال\u200cها، دسته\u200cها، پربازدیدها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

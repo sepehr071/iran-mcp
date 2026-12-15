@@ -1,8 +1,8 @@
 {
   "name": "ninisite",
   "displayName": "Ninisite Parenting",
-  "version": "0.1.1",
-  "description": "Read-only Ninisite (ninisite.com) parenting forum topics, articles and pregnancy weeks.",
+  "version": "0.1.1+skill.fb85768600",
+  "description": "Read-only Ninisite (ninisite.com) parenting forum topics, articles and pregnancy weeks. (ninisite.com) نی\u200cنی\u200cسایت — تاپیک\u200cهای انجمن والدین، بحث\u200cهای داغ، مقاله\u200cها، بارداری هفته به هفته",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

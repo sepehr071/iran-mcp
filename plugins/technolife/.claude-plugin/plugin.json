@@ -1,8 +1,8 @@
 {
   "name": "technolife",
   "displayName": "Technolife",
-  "version": "0.5.4",
-  "description": "Unofficial read-only Technolife: search electronics, compare sellers and installment prices, deals.",
+  "version": "0.5.4+skill.cfcce03e55",
+  "description": "Unofficial read-only Technolife: search electronics, compare sellers and installment prices, deals. (technolife.com) تکنولایف — کالای دیجیتال: قیمت نقد و اقساط هر فروشنده، مشخصات، نظرها، تخفیف\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

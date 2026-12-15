@@ -1,8 +1,8 @@
 {
   "name": "iran-insurance",
   "displayName": "Iran Insurance (BimeBazar + Azki)",
-  "version": "0.2.2",
-  "description": "Read-only Iran insurance: BimeBazar and Azki side by side. Quotes, ratings, travel prices, guides.",
+  "version": "0.2.2+skill.b820df3a6f",
+  "description": "Read-only Iran insurance: BimeBazar and Azki side by side. Quotes, ratings, travel prices, guides. (bimebazar.com) بیمه\u200cبازار، ازکی — بیمه\u200cگرها و رتبه\u200cشان، استعلام بیمهٔ مسافرتی، شخص ثالث، بدنه، موتور، آتش\u200cسوزی و درمان کنار هم",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

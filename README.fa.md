@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.fa.svg" alt="iran-mcp: ۱۴۷ سرور MCP و ۱۴۲۶ ابزار برای فروشگاه‌ها، خودرو، غذا، سفر، نقشه، سلامت، کتاب، کار، قیمت، بورس، بیمه، ثبت شرکت‌ها، اقتصاد، خبر، ویدیو، رادیو، سینما، هواشناسی، فرهنگ لغت، ورزش، قانون، مالیات و صرافی رمزارز ایرانی، برای Claude، Cursor و Copilot" width="100%">
+<img src="assets/banner.fa.svg" alt="۱۴۷ سرور MCP، ۱۴۲۶ ابزار و ۱۴۷ اسکیل با توضیحات فارسی و انگلیسی برای سایت‌های ایرانی" width="100%">
 
 [English](README.md) · **فارسی**
 
@@ -8,31 +8,32 @@
 
 <div dir="rtl">
 
-# سرور MCP برای سایت‌های ایرانی: iran-mcp
+# iran-mcp · سرورهای MCP برای سایت‌های ایرانی
 
 <p align="center">
-<b>وب ایران را به ایجنت هوش مصنوعی‌تان بدهید.</b><br>
-۱۴۴ سرور MCP غیررسمی برای ایران و سایت‌های فارسی: دیجی‌کالا، ترب، دیوار، اسنپ‌فود، جاباما، مستربلیط، علی‌بابا، نشان، بلد، پذیرش۲۴، طاقچه، جابینجا، باما، آپارات، رجا، اسنپ‌تریپ، کلید، ویکی‌پدیای فارسی، بورس تهران، کدال، بانک مرکزی، صرافی رمزارز ایرانی، سازمان امور مالیاتی، سامانهٔ قوانین و بقیه، به‌اضافهٔ سرورهای رسمی اکسیریاب، پس‌آورد و سواپ‌ولت.<br>
-جست‌وجو، مقایسهٔ قیمت به تومان، پیدا کردن نوبت خالی و تخفیف‌های امروز، از داخل Claude، Cursor، GitHub Copilot در VS Code یا هر کلاینت MCP.<br>
-به‌صورت پلاگین Claude Code همراه با اسکیل نصب کنید، یا به‌صورت Agent Skills برای Codex، Cursor، Antigravity و Grok Build.
+<b>۱۴۷ سرور MCP، ۱۴۲۶ ابزار و ۲۹ بسته برای Claude Code</b><br>
+قیمت گوشی را در دیجی‌کالا و ترب مقایسه کنید، در دیوار آگهی پیدا کنید، در جاجیگا دنبال اقامتگاه بگردید یا مقاله‌های علمی فارسی را در نورمگز جست‌وجو کنید.<br>
+هر سرور یک اسکیل با توضیحات فارسی و انگلیسی دارد. در Claude Code پلاگین نصب کنید یا در Codex، Cursor و کلاینت‌های دیگر، اسکیل و تنظیمات MCP را کنار هم به کار ببرید.
 </p>
 
 <p align="center">نسخهٔ وب این فهرست، در بازارچهٔ MCP فارسی: <a href="https://mcpfarsi.ir/">mcpfarsi.ir</a></p>
 
 <p align="center">
-<a href="#۵۰-سرور-جدید">تازه‌ها</a> · <a href="#سرورها">سرورها</a> · <a href="#شروع-سریع">شروع سریع</a> · <a href="#برای-ایجنت‌ها">برای ایجنت‌ها</a> · <a href="TOOLS.md">همهٔ ابزارها</a> · <a href="#پرسش‌های-رایج">پرسش‌های رایج</a>
+<a href="#تازه‌های-نسخه-۲۷">تازه‌ها</a> · <a href="#سرورها">سرورها</a> · <a href="#شروع-سریع">شروع سریع</a> · <a href="#برای-ایجنت‌ها">برای ایجنت‌ها</a> · <a href="TOOLS.md">همهٔ ابزارها</a> · <a href="#پرسش‌های-رایج">پرسش‌های رایج</a>
 </p>
 
 ---
 
-## ۵۰ سرور جدید
+## تازه‌های نسخه ۲٫۷
 
-با اضافه شدن **۲۵۸ ابزار فقط‌خواندنی** در ۱۹ دسته، حالا می‌توانید مشخصات گوشی‌ها را در
-[۱۹کالا](https://github.com/sepehr071/19kala-mcp) مقایسه کنید، در [جاجیگا](https://github.com/sepehr071/jajiga-mcp)
-ویلا پیدا کنید یا در [نورمگز](https://github.com/sepehr071/noormags-mcp) دنبال مقاله بگردید. هیچ‌کدام از این ۵۰ سرور به ورود به حساب کاربری نیاز ندارند.
+[![۵۰ سرور و ۲۵۸ ابزار جدید، همراه با ۱۴۷ اسکیل با توضیحات فارسی و انگلیسی](assets/release-v2.7.fa.svg)](https://github.com/sepehr071/iran-mcp/releases/tag/v2.7)
 
-برای اجرای یک سرور از دستور `uvx 19kala-mcp@0.1.0` استفاده کنید یا یکی از [بسته‌های Claude Code](PLUGINS.md) را نصب کنید.
-پنج بستهٔ جدید عبارت‌اند از `iran-research`، `iran-sports`، `iran-entertainment`، `iran-video` و `iran-calendar`.
+**۵۰ سرور جدید** با **۲۵۸ ابزار فقط‌خواندنی** در ۱۹ دسته اضافه شده‌اند. هیچ‌کدام به ورود به حساب کاربری نیاز ندارند.
+مشخصات گوشی‌ها را در [۱۹کالا](https://github.com/sepehr071/19kala-mcp) مقایسه کنید، با [کارناوال](https://github.com/sepehr071/karnaval-mcp)
+برای سفر برنامه بریزید یا در [نورمگز](https://github.com/sepehr071/noormags-mcp) مقاله پیدا کنید. [فهرست هر ۵۰ سرور](https://github.com/sepehr071/iran-mcp/pull/27)
+
+**هر ۱۴۷ اسکیل** حالا توضیح فارسی و انگلیسی، پیشنهاد ابزارهای فقط‌خواندنی برای شروع و راهنمای نصب همان سرور را دارد.
+برای نصب گروهی، یکی از پنج [بستهٔ جدید](PLUGINS.md) را انتخاب کنید. `iran-research` برای پژوهش، `iran-sports` برای ورزش، `iran-entertainment` برای سرگرمی، `iran-video` برای ویدیو و `iran-calendar` برای تقویم است.
 
 
 ## تازه‌های نسخهٔ ۲٫۶
@@ -153,7 +154,7 @@ uvx --from ./servers/digikala-mcp digikala-mcp
 
 ## چرا؟
 
-سایت‌های ایرانی برای ایجنت‌ها ساخته نشده‌اند. بیشترشان API عمومی ندارند، یک صفحه قیمت را ریال نشان می‌دهد و صفحهٔ بعد تومان، و هر سایت بهترین تخفیف‌هایش را پشت یک منوی متفاوت پنهان کرده است. هر سرور پایتونی این مجموعه API واقعی (و مستندنشدهٔ) یک سایت را نقشه‌برداری و تست کرده و آن را به شکل ابزارهای تمیز MCP با قیمت **تومان** در اختیار ایجنت می‌گذارد. `exiryab-mcp`، `pasavard-mcp` و `swapwallet-mcp` سرورهای خود اکسیریاب، پس‌آورد و سواپ‌ولت‌اند و روی API مستند خودشان ساخته شده‌اند.
+ممکن است فروشگاه قیمت را به تومان نشان دهد و سامانهٔ بورس به ریال. اسکیل هر سرور توضیح می‌دهد کدام ابزار را به کار ببرید و نتیجه را چطور بخوانید. این فهرست ۱۴۴ سرور غیررسمی و سه سرور رسمی از اکسیریاب، پس‌آورد و سواپ‌ولت دارد.
 
 چند سرور را کنار هم بگذارید تا یک جمله کار یک روز گشتن بین تب‌ها را انجام دهد (مثال نمایشی):
 
@@ -169,7 +170,7 @@ uvx --from ./servers/digikala-mcp digikala-mcp
 
 ## شروع سریع
 
-هر سرور یک پکیج کوچک پایتون روی PyPI است که با [`uvx`](https://docs.astral.sh/uv/) اجرا می‌شود، جز `pasavard-mcp` و `swapwallet-mcp` که خود سایت‌ها میزبانی‌شان می‌کنند: با آدرس اضافه‌شان می‌کنید و برای سواپ‌ولت یک بار با OAuth وارد حساب می‌شوید. سرورهای سایت‌ها نه حساب می‌خواهند و نه کلید API. `payping-mcp` و `bale-mcp` با توکن شما روی حساب خودتان کار می‌کنند و `swapwallet-mcp` با ورود شما به سواپ‌ولت.
+۱۴۵ بستهٔ پایتون را با [`uvx`](https://docs.astral.sh/uv/) اجرا کنید. برای پس‌آورد و سواپ‌ولت آدرس سرور را اضافه کنید. **۱۴۴ سرور بدون ورود به حساب کار می‌کنند.** پی‌پینگ و بله توکن می‌خواهند و سواپ‌ولت از OAuth استفاده می‌کند. در اُکالا می‌توانید در حالت مهمان جست‌وجو کنید یا با پیامک وارد شوید.
 
 **پلاگین‌های Claude Code** (سرور + اسکیل، هر کدام را که خواستید): یک بار مارکت‌پلیس را اضافه کنید، بعد سرورها را در تب Discover دستور `/plugin` انتخاب کنید یا با نام نصب کنید.
 
@@ -178,20 +179,32 @@ uvx --from ./servers/digikala-mcp digikala-mcp
 ```bash
 claude plugin marketplace add sepehr071/iran-mcp
 claude plugin install digikala@iran-mcp            # one server
-claude plugin install iran-travel@iran-mcp         # a bundle: food, shopping, cars, travel, maps, jobs, ...
-claude plugin install iran-all@iran-mcp            # every read-only site server
+claude plugin install iran-travel@iran-mcp         # stays, flights, trains and buses
+claude plugin install iran-all@iran-mcp            # 144 servers without required credentials
 ```
 
 <div dir="rtl">
 
 دستور `claude plugin install <name> --marketplace sepehr071/iran-mcp` هر دو مرحله را با یک دستور انجام می‌دهد. `payping`، `bale` و `swapwallet` روی حساب خودتان کار می‌کنند، برای همین در هیچ بسته‌ای نیستند؛ آن‌ها را با نام نصب کنید. سواپ‌ولت همین سرور را با همین قوانین به‌صورت پلاگین خودش هم منتشر کرده است (`swapwallet@swapwallet` از [SwapWallet/swapwallet-mcp](https://github.com/SwapWallet/swapwallet-mcp)). فقط یکی از این دو را نصب کنید، وگرنه سرور دو بار اضافه می‌شود.
 
-**اسکیل برای ایجنت‌های دیگر** (Codex، Cursor، Gemini CLI و ...): اسکیل‌های لازم را انتخاب کنید و بعد هر سرور را با کانفیگ پایین اضافه کنید.
+**اگر قبلاً پلاگین نصب کرده‌اید،** اول بازارچه و بعد پلاگین موردنظر را به‌روز کنید. سپس یک نشست تازه باز کنید.
 
 </div>
 
 ```bash
-npx skills add sepehr071/iran-mcp
+claude plugin marketplace update iran-mcp
+claude plugin update digikala@iran-mcp
+```
+
+<div dir="rtl">
+
+**برای ایجنت‌های دیگر** مثل Codex، Cursor و Gemini CLI ابتدا فهرست اسکیل‌ها را ببینید و اسکیل موردنظر را نصب کنید. سپس سرور مربوط به آن را از [تنظیمات MCP](.mcp.json) به کلاینت اضافه کنید.
+
+</div>
+
+```bash
+npx skills add sepehr071/iran-mcp --list
+npx skills add sepehr071/iran-mcp --skill digikala
 ```
 
 <div dir="rtl">
@@ -203,7 +216,7 @@ npx skills add sepehr071/iran-mcp
 </div>
 
 ```bash
-claude mcp add digikala -- uvx digikala-mcp
+claude mcp add digikala -- uvx digikala-mcp@0.6.4
 claude mcp add --transport http swapwallet https://swapwallet.app/mcp   # hosted; then sign in from /mcp
 claude mcp add --transport http pasavard https://pasavard.ir/api/mcp      # hosted, no sign-in
 ```
@@ -217,8 +230,8 @@ claude mcp add --transport http pasavard https://pasavard.ir/api/mcp      # host
 ```json
 {
   "mcpServers": {
-    "digikala": { "command": "uvx", "args": ["digikala-mcp"] },
-    "jabama":   { "command": "uvx", "args": ["jabama-mcp"] }
+    "digikala": { "command": "uvx", "args": ["digikala-mcp@0.6.4"] },
+    "jabama":   { "command": "uvx", "args": ["jabama-mcp@0.5.3"] }
   }
 }
 ```
@@ -426,9 +439,9 @@ cd iran-mcp && claude
 | سرور | سایت | ابزار | نسخه | آخرین تغییر | ایجنت چه می‌تواند بکند |
 |---|---|---:|:---:|:---:|---|
 | [tgju-mcp](https://github.com/sepehr071/tgju-mcp) | [تی‌جی‌یو](https://www.tgju.org) | ۶ | [![PyPI](https://img.shields.io/pypi/v/tgju-mcp?label=&color=2fe0cf)](https://pypi.org/project/tgju-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/tgju-mcp?label=&color=ffc23d)](https://github.com/sepehr071/tgju-mcp/commits/main) | قیمت لحظه‌ای طلا، سکه، دلار، یورو و رمزارز، جدول بازارها، تاریخچهٔ روزانه |
-| [iran-crypto-mcp](https://github.com/sepehr071/iran-crypto-mcp) | [نوبیتکس](https://nobitex.ir)، [والکس](https://wallex.ir)، [بیت‌پین](https://bitpin.ir)، [رمزینکس](https://ramzinex.com)، [تبدیل](https://tabdeal.org)، [او‌ام‌پی‌فینکس](https://ompfinex.com)، [اکسیر](https://exir.io) | ۱۲ | [![PyPI](https://img.shields.io/pypi/v/iran-crypto-mcp?label=&color=2fe0cf)](https://pypi.org/project/iran-crypto-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/iran-crypto-mcp?label=&color=ffc23d)](https://github.com/sepehr071/iran-crypto-mcp/commits/main) | مقایسهٔ قیمت یک ارز در ۷ صرافی به تومان، دفتر سفارش، معاملات، کندل و بیشترین تغییر |
+| [iran-crypto-mcp](https://github.com/sepehr071/iran-crypto-mcp) | [نوبیتکس](https://nobitex.ir)، [والکس](https://wallex.ir)، [بیت‌پین](https://bitpin.ir)، [رمزینکس](https://ramzinex.com)، [تبدیل](https://tabdeal.org)، [او‌ام‌پی‌فینکس](https://ompfinex.com)، [اکسیر](https://exir.io)، [بیت ۲۴](https://bit24.cash)، [بالینکس](https://balinex.com)، [آبان تتر](https://abantether.ir)، [کیف پول من](https://kifpool.me)، [اوکی اکسچنج](https://ok-ex.io)، [تترلند](https://tetherland.ir) | ۱۲ | [![PyPI](https://img.shields.io/pypi/v/iran-crypto-mcp?label=&color=2fe0cf)](https://pypi.org/project/iran-crypto-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/iran-crypto-mcp?label=&color=ffc23d)](https://github.com/sepehr071/iran-crypto-mcp/commits/main) | مقایسهٔ قیمت ارز در ۱۳ صرافی و کارگزاری و بررسی دفتر سفارش، معاملات و کندل در صورت دسترسی |
 | [milligold-mcp](https://github.com/sepehr071/milligold-mcp) | [میلی](https://milli.gold) | ۸ | [![PyPI](https://img.shields.io/pypi/v/milligold-mcp?label=&color=2fe0cf)](https://pypi.org/project/milligold-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/milligold-mcp?label=&color=ffc23d)](https://github.com/sepehr071/milligold-mcp/commits/main) | قیمت لحظه‌ای طلای ۱۸ عیار به گرم، تاریخچه، کارمزدها و محاسبهٔ هزینهٔ معامله، تازه‌ترین اخبار و راهنما، آمار پلتفرم |
-| [iran-gold-mcp](https://github.com/sepehr071/iran-gold-mcp) | [میلی](https://milli.gold)، [وال‌گلد](https://wallgold.ir)، [ملی‌گلد](https://melligold.com)، [داریک](https://daric.gold)، [طلاین](https://taline.ir) | ۳ | [![PyPI](https://img.shields.io/pypi/v/iran-gold-mcp?label=&color=2fe0cf)](https://pypi.org/project/iran-gold-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/iran-gold-mcp?label=&color=ffc23d)](https://github.com/sepehr071/iran-gold-mcp/commits/main) | مقایسهٔ قیمت خرید و فروش هر گرم طلای ۱۸ عیار در ۵ پلتفرم به تومان، ارزان‌ترین جا برای خرید و بهترین جا برای فروش، تاریخچهٔ قیمت میلی |
+| [iran-gold-mcp](https://github.com/sepehr071/iran-gold-mcp) | [میلی](https://milli.gold)، [وال‌گلد](https://wallgold.ir)، [ملی‌گلد](https://melligold.com)، [داریک](https://daric.gold)، [طلاین](https://taline.ir)، [طلانو](https://talano.ir) | ۳ | [![PyPI](https://img.shields.io/pypi/v/iran-gold-mcp?label=&color=2fe0cf)](https://pypi.org/project/iran-gold-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/iran-gold-mcp?label=&color=ffc23d)](https://github.com/sepehr071/iran-gold-mcp/commits/main) | مقایسهٔ قیمت خرید و فروش هر گرم طلای ۱۸ عیار در ۶ پلتفرم به تومان، ارزان‌ترین جا برای خرید و بهترین جا برای فروش، تاریخچهٔ قیمت میلی |
 | [arzdigital-mcp](https://github.com/sepehr071/arzdigital-mcp) | [ارزدیجیتال](https://arzdigital.com) | ۵ | [![PyPI](https://img.shields.io/pypi/v/arzdigital-mcp?label=&color=2fe0cf)](https://pypi.org/project/arzdigital-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/arzdigital-mcp?label=&color=ffc23d)](https://github.com/sepehr071/arzdigital-mcp/commits/main) | جست‌وجوی رمزارز با نماد، مقایسهٔ قیمت دلاری و تومانی و بررسی تاریخچهٔ قیمت دلاری |
 | [iran-news-mcp](https://github.com/sepehr071/iran-news-mcp) | [مهر](https://www.mehrnews.com)، [خبرآنلاین](https://www.khabaronline.ir)، [همشهری](https://www.hamshahrionline.ir)، [تابناک](https://www.tabnak.ir)، [انتخاب](https://www.entekhab.ir)، [عصر ایران](https://www.asriran.com)، [زومیت](https://www.zoomit.ir)، [دیجیاتو](https://digiato.com)، [ورزش۳](https://www.varzesh3.com)، [خبرورزشی](https://www.khabarvarzeshi.com) | ۶ | [![PyPI](https://img.shields.io/pypi/v/iran-news-mcp?label=&color=2fe0cf)](https://pypi.org/project/iran-news-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/iran-news-mcp?label=&color=ffc23d)](https://github.com/sepehr071/iran-news-mcp/commits/main) | تازه‌ترین خبرها بر اساس منبع و دسته، جست‌وجوی کلیدواژه، متن کامل خبر |
 | [digiato-mcp](https://github.com/sepehr071/digiato-mcp) | [دیجیاتو](https://digiato.com) | ۸ | [![PyPI](https://img.shields.io/pypi/v/digiato-mcp?label=&color=2fe0cf)](https://pypi.org/project/digiato-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/digiato-mcp?label=&color=ffc23d)](https://github.com/sepehr071/digiato-mcp/commits/main) | خبر فناوری: تازه‌ها، بر اساس دسته و برچسب، جست‌وجو، نقدها، متن کامل |
@@ -513,11 +526,10 @@ Read https://raw.githubusercontent.com/sepehr071/iran-mcp/main/AGENTS.md, then a
 
 ## قراردادهای مشترک
 
-- **بیشتر قیمت‌ها به تومان است.** بعضی داده‌های بازار در این سرورها به ریال گزارش می‌شوند. `tsetmc-mcp`، `codal-mcp`، `ifb-mcp`، `ime-mcp`، `cbi-mcp` و ارزش هر واحد صندوق در `fipiran-mcp`. اسکیل هر کدام واحدش را می‌گوید.
-  `arzdigital-mcp` قیمت را به تومان و دلار نشان می‌دهد. در `lastsecond-mcp` به واحد پول هر پیشنهاد توجه کنید.
-- **سرورهای سایت‌ها فقط خواندنی‌اند.** سرورهای خرید، سفر، سلامت و کتاب هرگز وارد حساب نمی‌شوند، سبد خرید پر نمی‌کنند، رزرو یا پرداخت نمی‌کنند. `payping-mcp` و `bale-mcp` می‌توانند بنویسند، ولی فقط روی حساب خودتان، با توکن خودتان، روی سیستم خودتان. `swapwallet-mcp` بعد از ورود شما روی حساب سواپ‌ولت خودتان کار می‌کند و سواپ، انتقال یا برداشتی که درخواست کند فقط بعد از تأیید شما در تلگرام انجام می‌شود.
+- **پیش از مقایسه، واحد قیمت را بررسی کنید.** بیشتر فروشگاه‌ها قیمت را به تومان می‌دهند. بورس تهران، کارگزاری‌ها، رسمیو، فرابورس، بورس کالا و بانک مرکزی مبالغ را به ریال گزارش می‌کنند. در کدال واحد معمولاً میلیون ریال و در فیپیران ارزش خالص هر واحد صندوق به ریال است. ارزدیجیتال قیمت را به تومان و دلار می‌دهد. در لست‌سکند واحد پول هر پیشنهاد را جداگانه بررسی کنید.
+- **۱۴۲ سرور فقط‌خواندنی‌اند.** دیوار می‌تواند جست‌وجوها و سابقهٔ قیمت را روی دستگاه ذخیره کند. ورود پیامکی اُکالا اختیاری است. پی‌پینگ و بله با توکن به حساب خودتان دسترسی دارند. تبدیل، انتقال و برداشت در سواپ‌ولت به تأیید شما در تلگرام نیاز دارد.
 - **تصویر:** نتایج محصول، اقامتگاه، هتل و پزشک در صورت وجود یک لینک `image` دارند.
-- **پروکسی:** هر سرور پایتونی یک متغیر اختیاری `<NAME>_MCP_PROXY` می‌خواند (مثلاً `DIGIKALA_MCP_PROXY`) برای سایت‌هایی که IP شما را مسدود می‌کنند. تنظیمات پروکسی سیستم نادیده گرفته می‌شود. نام دقیق‌ها در [`servers.json`](servers.json) است.
+- **دسترسی به شبکه** برای هر سرویس متفاوت است. نام دقیق متغیر پروکسی هر سرور، مثل `DIGIKALA_MCP_PROXY`، در [`servers.json`](servers.json) آمده است. کدال به اتصال مستقیم از ایران نیاز دارد و تنظیمات پروکسی را نادیده می‌گیرد.
 
 ## کار با سورس
 
@@ -531,16 +543,17 @@ cd iran-mcp/servers/digikala-mcp
 uv sync && uv run pytest -q          # offline tests
 uv run pytest -m live -q             # against the real site
 
-# update every server to latest main and rebuild the catalog
+cd ../..
 git submodule update --init --remote
-python scripts/catalog.py            # also rewrites plugins/ and .claude-plugin/
-python scripts/banner.py
+python scripts/catalog.py
+uv run --no-project -p 3.12 --with fonttools==4.66.1 --with brotli==1.2.0 python scripts/banner.py
+python -m unittest discover -s scripts
 claude plugin validate .
 ```
 
 <div dir="rtl">
 
-یک GitHub Action هر شب همهٔ این کارها را انجام می‌دهد و نتیجه را commit می‌کند. روند کامل انتشار در [PLUGINS.md](PLUGINS.md) آمده است.
+یک GitHub Action هر شب نسخهٔ منبع سرورها و فایل‌های تولیدشده را به‌روز می‌کند. روند کامل انتشار در [PLUGINS.md](PLUGINS.md) آمده است.
 
 باگ‌ها و درخواست‌های هر سرور را در مخزن همان سرور ثبت کنید.
 
@@ -555,13 +568,13 @@ claude plugin validate .
 <details>
 <summary><b>از خارج ایران سایت timeout یا خطای 403 می‌دهد.</b></summary>
 
-بعضی سایت‌ها IP خارجی را مسدود می‌کنند. متغیر پروکسی همان سرور را روی یک پروکسی با خروجی ایران بگذارید، مثلاً <code>DIGIKALA_MCP_PROXY=http://127.0.0.1:8080</code>.
+بعضی سایت‌ها دسترسی را به ایران محدود می‌کنند. اگر سرور از پروکسی پشتیبانی می‌کند، متغیر آن را در <a href="servers.json">servers.json</a> پیدا کنید و از پروکسی با خروجی ایران استفاده کنید. کدال اتصال مستقیم از ایران می‌خواهد.
 </details>
 
 <details>
 <summary><b>ایجنت می‌تواند برایم سفارش بدهد یا پرداخت کند؟</b></summary>
 
-روی سایت‌ها نه: سرورهای سایت‌ها عمداً فقط خواندنی‌اند. ایجنت پیدا و مقایسه می‌کند؛ خرید با شماست. استثنا حساب سواپ‌ولت خودتان است: با <code>swapwallet-mcp</code> ایجنت می‌تواند درخواست سواپ، انتقال یا برداشت بدهد و تا شما در تلگرام تأیید نکنید چیزی جابه‌جا نمی‌شود.
+خرید و رزرو را خودتان در سایت اصلی انجام می‌دهید. پی‌پینگ می‌تواند لینک پرداخت بسازد و فاکتور بفرستد. در سواپ‌ولت ایجنت درخواست تبدیل، انتقال یا برداشت را ثبت می‌کند و هر تراکنش به تأیید شما در تلگرام نیاز دارد.
 </details>
 
 <details>
@@ -573,14 +586,14 @@ claude plugin validate .
 <details>
 <summary><b>به‌روزرسانی‌ها را چطور بگیرم؟</b></summary>
 
-پلاگین‌ها هر سرور پایتونی را روی یک نسخهٔ منتشرشده پین می‌کنند، پس به‌روزرسانی پلاگین یعنی به‌روزرسانی سرور. <code>pasavard-mcp</code> و <code>swapwallet-mcp</code> میزبانی‌شده‌اند: هر بار که سایت نسخهٔ تازه‌ای منتشر کند سرور به‌روز می‌شود و به‌روزرسانی پلاگین فقط اسکیل تازه را می‌آورد. یک بار در <code>/plugin</code> ← <b>Marketplaces</b> ← <code>iran-mcp</code> به‌روزرسانی خودکار را روشن کنید، یا <code>claude plugin update &lt;name&gt;@iran-mcp</code> را اجرا کنید. تنظیم سادهٔ <code>uvx digikala-mcp</code> همان نسخهٔ کش‌شده را اجرا می‌کند؛ برای ارتقا یک بار <code>uvx digikala-mcp@latest --help</code> را اجرا کنید و کلاینت را دوباره باز کنید.
+نسخهٔ بستهٔ پایتون و اسکیل جداگانه پیگیری می‌شوند. ممکن است با به‌روزرسانی پلاگین فقط راهنمای اسکیل تغییر کند. ابتدا <code>claude plugin marketplace update iran-mcp</code> و سپس <code>claude plugin update digikala@iran-mcp</code> را با نام پلاگین خودتان اجرا کنید. در تنظیمات بازارچه هم می‌توانید به‌روزرسانی خودکار را فعال کنید. برای نصب دستی، نسخهٔ تازه را از <a href=".mcp.json">.mcp.json</a> بردارید و کلاینت را دوباره راه‌اندازی کنید. پس‌آورد و سواپ‌ولت سرورهایشان را مستقل به‌روز می‌کنند.
 </details>
 
 اگر این مجموعه چند بار گشتن بین تب‌ها را برایتان کم کرد، ستاره‌دار کردن مخزن به پیدا شدن آن توسط دیگران کمک می‌کند.
 
 ## نویسنده
 
-<a href="https://www.linkedin.com/in/sepehr-radmard"><img src="assets/author-banner.png" alt="Sepehr Radmard: open-source MCP servers for the Iranian web. LinkedIn: linkedin.com/in/sepehr-radmard" width="100%"></a>
+<a href="https://www.linkedin.com/in/sepehr-radmard"><img src="assets/author-banner.png" alt="Sepehr Radmard: MCP servers for the Iranian web. LinkedIn: linkedin.com/in/sepehr-radmard" width="100%"></a>
 
 ساخته و نگهداری‌شده توسط **سپهر رادمرد** (Sepehr Radmard). برای ارتباط، [لینکدین](https://www.linkedin.com/in/sepehr-radmard) را ببینید یا [@sepehr071 در گیت‌هاب](https://github.com/sepehr071) را دنبال کنید تا سرورهای MCP بیشتری برای سایت‌های ایرانی ببینید. اگر این مخزن به کارتان آمد، یک ستاره کمک می‌کند دیگران هم آن را پیدا کنند.
 
@@ -594,9 +607,9 @@ claude plugin validate .
 
 <a href="https://www.linkedin.com/in/sepehr-radmard"><img src="https://raw.githubusercontent.com/sepehr071/iran-mcp/main/assets/license-banner.png" alt="استفادهٔ شخصی و غیرتجاری رایگان است؛ برای استفادهٔ تجاری با سپهر رادمرد تماس بگیرید. Free for personal and non-commercial use; commercial use needs a license." width="100%"></a>
 
-**استفادهٔ شخصی و غیرتجاری رایگان است.** این فهرست و همهٔ سرورهایش مجوز [PolyForm Noncommercial 1.0.0](LICENSE) دارند. استفاده در شرکت، محصول پولی یا پروژهٔ مشتری به مجوز تجاری نیاز دارد؛ از راه [لینکدین](https://www.linkedin.com/in/sepehr-radmard) یا [گیت&zwnj;هاب](https://github.com/sepehr071) با سپهر رادمرد تماس بگیرید. نسخه&zwnj;هایی که پیش از ۲۶ آبان ۱۴۰۵ منتشر شده&zwnj;اند با مجوز MIT می&zwnj;مانند.
+این فهرست با مجوز [PolyForm Noncommercial 1.0.0](LICENSE) منتشر شده است. برای استفادهٔ تجاری با سپهر رادمرد در [لینکدین](https://www.linkedin.com/in/sepehr-radmard) یا [گیت‌هاب](https://github.com/sepehr071) تماس بگیرید. مجوز هر سرور را در مخزن خودش ببینید. مخزن‌های [اکسیریاب](servers/exiryab-mcp)، [پس‌آورد](servers/pasavard-mcp) و [سواپ‌ولت](servers/swapwallet-mcp) مجوز MIT دارند. نسخه‌های پیش از ۲۶ آبان ۱۴۰۵ با مجوز MIT می‌مانند.
 
-Free for personal and non-commercial use: this catalog and every server in it are under the [PolyForm Noncommercial License 1.0.0](LICENSE). Using them in a company, a paid product or a client project needs a commercial license: contact Sepehr Radmard on [LinkedIn](https://www.linkedin.com/in/sepehr-radmard) or [GitHub](https://github.com/sepehr071). Versions released before 2026-11-17 stay MIT.
+This catalog uses the [PolyForm Noncommercial License 1.0.0](LICENSE). For commercial licensing, contact Sepehr Radmard on [LinkedIn](https://www.linkedin.com/in/sepehr-radmard) or [GitHub](https://github.com/sepehr071). Check each server's own repository for its license. The [ExirYab](servers/exiryab-mcp), [Pasavard](servers/pasavard-mcp) and [SwapWallet](servers/swapwallet-mcp) repositories include MIT licenses. Versions of this catalog released before 2026-11-17 remain under MIT.
 
 نام‌ها، لوگوها و نشان‌های تجاری سایت‌ها متعلق به صاحبانشان است و فقط برای معرفی هر سایت آمده‌اند.
 

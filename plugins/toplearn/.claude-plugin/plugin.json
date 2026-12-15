@@ -1,8 +1,8 @@
 {
   "name": "toplearn",
   "displayName": "TopLearn Courses",
-  "version": "0.1.0",
-  "description": "Search Persian TopLearn courses, check prices and levels, and browse instructors and lessons.",
+  "version": "0.1.0+skill.ba47c4cfbc",
+  "description": "Search Persian TopLearn courses, check prices and levels, and browse instructors and lessons. (toplearn.com) تاپ\u200cلرن — جست\u200cوجوی دوره\u200cهای رایگان، پولی یا اشتراکی، مقایسهٔ مدت درس\u200cها و یافتن دوره\u200cهای دیگر مدرس",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "iran-roads",
   "displayName": "Iran Roads",
-  "version": "0.1.3",
-  "description": "Read-only Iran road status (141.ir): bulletins, closures, restrictions, road works, weather.",
+  "version": "0.1.3+skill.ef0571eb9c",
+  "description": "Read-only Iran road status (141.ir): bulletins, closures, restrictions, road works, weather. (141.ir) ۱۴۱ راهداری — وضعیت راه\u200cها، انسداد، محدودیت تردد، کارگاه\u200cهای راهداری، هوای جاده\u200cها، محورهای اصلی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "golsetan",
   "displayName": "Golsetan",
-  "version": "0.1.0",
-  "description": "Unofficial read-only Golsetan catalog for flowers, gifts, prices and delivery windows.",
+  "version": "0.1.0+skill.d2d283fcf6",
+  "description": "Unofficial read-only Golsetan catalog for flowers, gifts, prices and delivery windows. (golsetan.com) گل\u200cستان — جست\u200cوجوی گل بر اساس مناسبت، بررسی قیمت و موجودی و بازه\u200cهای زمانی ارسال",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

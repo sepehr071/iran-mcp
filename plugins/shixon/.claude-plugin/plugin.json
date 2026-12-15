@@ -1,8 +1,8 @@
 {
   "name": "shixon",
   "displayName": "Shixon",
-  "version": "0.1.0",
-  "description": "Unofficial read-only Shixon fashion catalog with prices, sizes, colors and similar styles.",
+  "version": "0.1.0+skill.355f341f97",
+  "description": "Unofficial read-only Shixon fashion catalog with prices, sizes, colors and similar styles. (shixon.com) شیکسون — جست\u200cوجوی پوشاک بر اساس سایز، بررسی رنگ\u200cهای موجود و مقایسهٔ قیمت مدل\u200cهای مشابه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

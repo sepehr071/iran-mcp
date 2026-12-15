@@ -1,8 +1,8 @@
 {
   "name": "divar",
   "displayName": "Divar",
-  "version": "0.3.3",
-  "description": "Unofficial read-only Divar: search Iran's classified ads, cheapest and best-value ads, price checks.",
+  "version": "0.3.3+skill.045534c3b6",
+  "description": "Unofficial read-only Divar: search Iran's classified ads, cheapest and best-value ads, price checks. (divar.ir) دیوار — خانه، خودرو، موبایل و بقیه در هر شهر: ارزان\u200cترین و به\u200cصرفه\u200cترین آگهی\u200cها، سنجش منصفانه بودن قیمت، آمار بازار، هشدار آگهی تازه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

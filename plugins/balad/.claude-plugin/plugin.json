@@ -1,8 +1,8 @@
 {
   "name": "balad",
   "displayName": "Balad Maps",
-  "version": "0.2.3",
-  "description": "Read-only Balad (balad.ir) Iran map: places nearby or on the way, details, reviews, driving routes.",
+  "version": "0.2.3+skill.cc5cc9cd58",
+  "description": "Read-only Balad (balad.ir) Iran map: places nearby or on the way, details, reviews, driving routes. (balad.ir) بلد — مکان و نشانی، مکان\u200cهای نزدیک و نزدیک\u200cترین با زمان رانندگی، مکان\u200cهای سر راه، ساعت کار، نظرها، مسیر خودرو با ترافیک زنده",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

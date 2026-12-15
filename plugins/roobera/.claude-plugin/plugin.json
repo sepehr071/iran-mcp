@@ -1,8 +1,8 @@
 {
   "name": "roobera",
   "displayName": "Roobera directory",
-  "version": "0.1.0",
-  "description": "Read-only Roobera search for doctors, specialties, clinics and practice locations in Iran.",
+  "version": "0.1.0+skill.4221f1367f",
+  "description": "Read-only Roobera search for doctors, specialties, clinics and practice locations in Iran. (roobera.com) روبرا — جست\u200cوجوی پزشک بر اساس شهر و تخصص، بررسی نشانی مطب و فهرست پزشکان هر درمانگاه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

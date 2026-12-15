@@ -1,8 +1,8 @@
 {
   "name": "tsetmc",
   "displayName": "TSETMC Tehran Stock Exchange",
-  "version": "0.2.3",
-  "description": "Unofficial read-only Tehran Stock Exchange (TSETMC): quotes, movers, order book, history, indices.",
+  "version": "0.2.3+skill.ff6ef2a809",
+  "description": "Unofficial read-only Tehran Stock Exchange (TSETMC): quotes, movers, order book, history, indices. (tsetmc.com) TSETMC — قیمت و معاملات بورس تهران: نماد، بیشترین رشد و افت، دفتر سفارش، تاریخچه، شاخص، حقیقی و حقوقی (ریال)",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

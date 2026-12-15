@@ -1,8 +1,8 @@
 {
   "name": "hashure",
   "displayName": "Hashure",
-  "version": "0.1.0",
-  "description": "Read-only Hashure Persian documentary and short film search, credits, genres and collections.",
+  "version": "0.1.0+skill.9fd17c751b",
+  "description": "Read-only Hashure Persian documentary and short film search, credits, genres and collections. (hashure.com) هاشور — جست\u200cوجوی مستند و فیلم کوتاه بر اساس عنوان، خلاصه یا نام عوامل، بررسی زبان و مدت فیلم",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

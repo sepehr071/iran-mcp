@@ -1,8 +1,8 @@
 {
   "name": "arzdigital",
   "displayName": "ArzDigital",
-  "version": "0.1.0",
-  "description": "Read-only ArzDigital coin rankings, Toman and USD prices, historical charts and market cap.",
+  "version": "0.1.0+skill.df0e77cecc",
+  "description": "Read-only ArzDigital coin rankings, Toman and USD prices, historical charts and market cap. (arzdigital.com) ارزدیجیتال — جست\u200cوجوی رمزارز با نماد، مقایسهٔ قیمت دلاری و تومانی و بررسی تاریخچهٔ قیمت دلاری",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

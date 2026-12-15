@@ -1,8 +1,8 @@
 {
   "name": "codal",
-  "displayName": "Codal (\u06a9\u062f\u0627\u0644) Disclosures",
-  "version": "0.2.6",
-  "description": "Read-only codal.ir: search disclosures of Iranian listed companies, read letters and statements.",
+  "displayName": "Codal (کدال) Disclosures",
+  "version": "0.2.6+skill.17059bcaaf",
+  "description": "Read-only codal.ir: search disclosures of Iranian listed companies, read letters and statements. (codal.ir) کدال — اطلاعیه\u200cهای شرکت\u200cهای بورسی: صورت مالی، سود هر سهم، گزارش فعالیت ماهانه به\u200cصورت جدول، تصمیم\u200cهای مجمع (میلیون ریال)",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

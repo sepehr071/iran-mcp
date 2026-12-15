@@ -1,8 +1,8 @@
 {
   "name": "mobile-ir",
   "displayName": "Mobile.ir Phones",
-  "version": "0.2.3",
-  "description": "Read-only Mobile.ir: phone specs, shop prices and history, used phones, numbered SIM cards.",
+  "version": "0.2.3+skill.dbb829b89d",
+  "description": "Read-only Mobile.ir: phone specs, shop prices and history, used phones, numbered SIM cards. (mobile.ir) موبایل\u200cدات\u200cآی\u200cآر — مشخصات گوشی، قیمت فروشگاه\u200cها، تاریخچهٔ قیمت، گوشی دست\u200cدوم، سیم\u200cکارت",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

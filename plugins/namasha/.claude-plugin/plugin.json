@@ -1,8 +1,8 @@
 {
   "name": "namasha",
   "displayName": "Namasha Videos",
-  "version": "0.1.2",
-  "description": "Read-only Namasha (namasha.com) Iranian video platform: search, videos, channels, categories.",
+  "version": "0.1.2+skill.47de8262d2",
+  "description": "Read-only Namasha (namasha.com) Iranian video platform: search, videos, channels, categories. (namasha.com) نماشا — جست\u200cوجوی ویدیو، جزئیات و نظرها، کانال\u200cها، ویدیوهای ویژه، دسته\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

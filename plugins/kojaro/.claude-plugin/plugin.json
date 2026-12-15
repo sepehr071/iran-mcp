@@ -1,8 +1,8 @@
 {
   "name": "kojaro",
   "displayName": "Kojaro travel directory",
-  "version": "0.1.0",
-  "description": "Read-only Kojaro search for Persian destination guides, sights, travel tips and visit details.",
+  "version": "0.1.0+skill.1e156fd992",
+  "description": "Read-only Kojaro search for Persian destination guides, sights, travel tips and visit details. (kojaro.com) کجارو — جست\u200cوجوی راهنمای سفر، یافتن نشانی و ساعت بازدید جاذبه\u200cها و مرور راهنماهای مرتبط",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

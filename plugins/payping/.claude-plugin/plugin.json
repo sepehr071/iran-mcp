@@ -1,8 +1,8 @@
 {
   "name": "payping",
   "displayName": "PayPing",
-  "version": "0.3.2",
-  "description": "PayPing merchant account for agents: balance, sales, invoices; create invoices and payment links.",
+  "version": "0.3.2+skill.9274a2e4b1",
+  "description": "PayPing merchant account for agents: balance, sales, invoices; create invoices and payment links. (payping.ir) پی\u200cپینگ — خواندن موجودی، فروش و مشتری\u200cها؛ ساخت محصول، لینک پرداخت، کوپن و فاکتور",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

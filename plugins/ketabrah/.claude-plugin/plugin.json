@@ -1,8 +1,8 @@
 {
   "name": "ketabrah",
   "displayName": "Ketabrah Books and Audiobooks",
-  "version": "0.1.0",
-  "description": "Search Persian e-books and audiobooks on Ketabrah, compare editions and explore authors.",
+  "version": "0.1.0+skill.240c23b557",
+  "description": "Search Persian e-books and audiobooks on Ketabrah, compare editions and explore authors. (ketabrah.com) کتابراه — جست\u200cوجوی کتاب الکترونیکی و صوتی، بررسی گوینده، مترجم، مدت پخش، قیمت و امتیاز کاربران",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

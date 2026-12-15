@@ -1,8 +1,8 @@
 {
   "name": "bahesab",
   "displayName": "Bahesab",
-  "version": "0.1.0",
-  "description": "Read-only Bahesab Iranian calendar, month events, holidays, date lookup and Tehran prayer times.",
+  "version": "0.1.0+skill.792d48edb3",
+  "description": "Read-only Bahesab Iranian calendar, month events, holidays, date lookup and Tehran prayer times. (bahesab.ir) باحساب — تطبیق تاریخ شمسی و میلادی، بررسی مناسبت\u200cها، تعطیلات رسمی و اوقات شرعی تهران",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

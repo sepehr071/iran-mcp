@@ -1,8 +1,8 @@
 {
   "name": "raja",
   "displayName": "Raja Train Tickets",
-  "version": "0.1.3",
-  "description": "Read-only Raja (raja.ir) Iranian trains: stations, search with prices and seats, timetables, news.",
+  "version": "0.1.3+skill.94f3b96b08",
+  "description": "Read-only Raja (raja.ir) Iranian trains: stations, search with prices and seats, timetables, news. (raja.ir) رجا — قطار: ایستگاه\u200cها، جست\u200cوجو با قیمت و صندلی خالی، توقف\u200cها و زمان\u200cبندی، اطلاعیه\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

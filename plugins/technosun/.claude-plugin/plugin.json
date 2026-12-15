@@ -1,8 +1,8 @@
 {
   "name": "technosun",
   "displayName": "TechnoSun",
-  "version": "0.1.0",
-  "description": "Unofficial read-only TechnoSun catalog with retail prices, specifications and comparisons.",
+  "version": "0.1.0+skill.462daa70f2",
+  "description": "Unofficial read-only TechnoSun catalog with retail prices, specifications and comparisons. (technosun.ir) تکنوسان — جست\u200cوجوی لوازم جانبی بر اساس برند و ویژگی، مقایسهٔ مشخصات فنی و قیمت خرده\u200cفروشی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

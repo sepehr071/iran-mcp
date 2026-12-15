@@ -1,8 +1,8 @@
 {
   "name": "iran-jobs",
   "displayName": "Iran Jobs (IranTalent + Jobinja + Jobvision)",
-  "version": "0.2.2",
-  "description": "Read-only Iran jobs: IranTalent, Jobinja, Jobvision side by side. Ads, companies, reviews, pay.",
+  "version": "0.2.2+skill.1bd8ad8331",
+  "description": "Read-only Iran jobs: IranTalent, Jobinja, Jobvision side by side. Ads, companies, reviews, pay. (irantalent.com) ایران\u200cتلنت، جابینجا، جاب\u200cویژن — آگهی شغلی، شرکت\u200cها، نظرها، تجربهٔ مصاحبه و حقوق در سه سایت کاریابی کنار هم",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

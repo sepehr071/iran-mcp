@@ -1,8 +1,8 @@
 {
   "name": "masterkala",
   "displayName": "MasterKala",
-  "version": "0.5.3",
-  "description": "Unofficial read-only MasterKala: search gadgets, compare prices and specs, stock, delivery, deals.",
+  "version": "0.5.3+skill.9b4f1d5cee",
+  "description": "Unofficial read-only MasterKala: search gadgets, compare prices and specs, stock, delivery, deals. (masterkala.com) مسترکالا — گجت و لوازم جانبی: قیمت، مشخصات، تخفیف\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

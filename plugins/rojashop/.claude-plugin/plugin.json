@@ -1,8 +1,8 @@
 {
   "name": "rojashop",
   "displayName": "RojaShop",
-  "version": "0.1.0",
-  "description": "Unofficial read-only RojaShop beauty catalog with tax-inclusive prices, sizes and brands.",
+  "version": "0.1.0+skill.0e995b0fda",
+  "description": "Unofficial read-only RojaShop beauty catalog with tax-inclusive prices, sizes and brands. (rojashop.com) روژاشاپ — جست\u200cوجوی لوازم آرایشی بر اساس برند، مقایسهٔ حجم، تخفیف و قیمت نهایی با مالیات",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

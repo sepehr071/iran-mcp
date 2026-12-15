@@ -1,8 +1,8 @@
 {
   "name": "iranhotelonline",
   "displayName": "Iran Hotel Online",
-  "version": "0.1.0",
-  "description": "Read-only Iran Hotel Online search, stay prices, facilities, transit distances and reviews.",
+  "version": "0.1.0+skill.f33133cf46",
+  "description": "Read-only Iran Hotel Online search, stay prices, facilities, transit distances and reviews. (iranhotelonline.com) ایران هتل آنلاین — مقایسهٔ هزینهٔ کل اقامت، بررسی امکانات هتل، فاصله تا پایانه\u200cها و نظر مهمانان",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "football360",
   "displayName": "Football 360",
-  "version": "0.1.0",
-  "description": "Read-only Football 360 competitions, tables, fixtures, results and Persian news.",
+  "version": "0.1.0+skill.f4c037360d",
+  "description": "Read-only Football 360 competitions, tables, fixtures, results and Persian news. (football360.ir) فوتبال ۳۶۰ — بررسی جدول لیگ، امتیاز و تفاضل گل تیم\u200cها، نتایج و ساعت شروع مسابقات به وقت تهران",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

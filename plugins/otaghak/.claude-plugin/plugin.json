@@ -1,8 +1,8 @@
 {
   "name": "otaghak",
   "displayName": "Otaghak",
-  "version": "0.4.3",
-  "description": "Unofficial read-only Otaghak: search Iranian villas, availability, exact stay prices, reviews.",
+  "version": "0.4.3+skill.bb6df7c3fb",
+  "description": "Unofficial read-only Otaghak: search Iranian villas, availability, exact stay prices, reviews. (otaghak.com) اتاقک — ویلا و کلبه: موجودی، قیمت دقیق اقامت، نظرها، میزبان\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

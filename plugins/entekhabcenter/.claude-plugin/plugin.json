@@ -1,8 +1,8 @@
 {
   "name": "entekhabcenter",
   "displayName": "Entekhab Center",
-  "version": "0.1.0",
-  "description": "Unofficial read-only Entekhab Center appliance catalog with prices and product specifications.",
+  "version": "0.1.0+skill.359fb93851",
+  "description": "Unofficial read-only Entekhab Center appliance catalog with prices and product specifications. (entekhabcenter.com) انتخاب سنتر — یافتن لوازم خانگی متناسب با بودجه و مقایسهٔ قیمت نقدی، ضمانت و مشخصات فنی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

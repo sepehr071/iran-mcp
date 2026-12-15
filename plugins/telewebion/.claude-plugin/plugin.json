@@ -1,8 +1,8 @@
 {
   "name": "telewebion",
   "displayName": "Telewebion TV",
-  "version": "0.1.3",
-  "description": "Read-only Telewebion (telewebion.ir) IRIB TV: channels, what aired, programs, episodes, live sports.",
+  "version": "0.1.3+skill.f31c15905f",
+  "description": "Read-only Telewebion (telewebion.ir) IRIB TV: channels, what aired, programs, episodes, live sports. (telewebion.ir) تلوبیون — شبکه\u200cهای تلویزیون، جدول پخش، پخش زنده، برنامه\u200cها، قسمت\u200cها، ورزش زنده",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

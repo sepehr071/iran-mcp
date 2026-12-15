@@ -97,13 +97,12 @@ applies here too, plus:
 5. **Register it:**
    - `SERVERS` in `scripts/catalog.py`: `"<name>-mcp": ("<category>", "<site url>")`, next to its category.
    - `GROUPS` in `scripts/banner.py`, only if the server brings a new category.
-6. **Regenerate:** `python scripts/catalog.py && python scripts/banner.py`.
-7. **Docs:**
-   - A row in the server's category table in both `README.md` and `README.fa.md`.
-   - A row in the "Pick a server" table in `AGENTS.md`, and any rule the server adds to "Rules every server follows".
-   - A line in `llms.txt`.
-   - Check that every server and tool count changed.
-8. **Check:** `claude plugin validate .`, and look at the banners.
+6. **Document the server before generating its skill.**
+   - Add a row to the category table in both READMEs. The Persian site name and use case feed the plugin and skill descriptions.
+   - Add the server and at least one read-only starting tool to the "Pick a server" table in `AGENTS.md`. Document any special rules.
+   - Add a line to `llms.txt` and update the server counts.
+7. **Regenerate** with `python scripts/catalog.py && python scripts/banner.py`. Check the package pin and the generated skill.
+8. **Verify** with `python -m unittest discover -s scripts` and `claude plugin validate .`. Inspect the counts and both banners.
 9. **Open the PR** with the template filled in.
 
 ## Flow: add a hosted server

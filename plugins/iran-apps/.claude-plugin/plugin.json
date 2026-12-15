@@ -1,8 +1,8 @@
 {
   "name": "iran-apps",
   "displayName": "Iran Apps",
-  "version": "0.2.3",
-  "description": "Unofficial read-only Cafe Bazaar and Myket: search apps, compare versions and ratings, top lists.",
+  "version": "0.2.3+skill.68ab4bae7a",
+  "description": "Unofficial read-only Cafe Bazaar and Myket: search apps, compare versions and ratings, top lists. (cafebazaar.ir) کافه\u200cبازار، مایکت — اپلیکیشن\u200cهای اندروید: جست\u200cوجو، مقایسه در هر دو فروشگاه، فهرست\u200cهای برتر، اپ\u200cهای مشابه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

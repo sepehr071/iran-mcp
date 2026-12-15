@@ -1,8 +1,8 @@
 {
   "name": "fidibo",
   "displayName": "Fidibo",
-  "version": "0.4.3",
-  "description": "Unofficial read-only Fidibo: search Persian ebooks and audiobooks, compare prices, free books.",
+  "version": "0.4.3+skill.bc5b58818a",
+  "description": "Unofficial read-only Fidibo: search Persian ebooks and audiobooks, compare prices, free books. (fidibo.com) فیدیبو — کتاب الکترونیکی و صوتی: قیمت، فیدیبو پلاس، نظرها، پرفروش\u200cها، کتاب رایگان",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

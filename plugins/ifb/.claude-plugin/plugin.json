@@ -1,8 +1,8 @@
 {
   "name": "ifb",
   "displayName": "Iran Fara Bourse",
-  "version": "0.2.2",
-  "description": "Read-only Iran Fara Bourse (ifb.ir): bond, sukuk and treasury yields, IPOs, notices, market stats.",
+  "version": "0.2.2+skill.36f87327fe",
+  "description": "Read-only Iran Fara Bourse (ifb.ir): bond, sukuk and treasury yields, IPOs, notices, market stats. (ifb.ir) فرابورس — بازده اوراق و صکوک، اسناد خزانه، منحنی بازده، عرضهٔ اولیه، اطلاعیه\u200cها، آمار بازار (ریال)",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

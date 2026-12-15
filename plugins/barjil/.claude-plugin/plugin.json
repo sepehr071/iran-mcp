@@ -1,8 +1,8 @@
 {
   "name": "barjil",
   "displayName": "Barjil",
-  "version": "0.1.0",
-  "description": "Unofficial read-only Barjil catalog for nuts, dried fruit, sweets and gift packs.",
+  "version": "0.1.0+skill.20ab29ae79",
+  "description": "Unofficial read-only Barjil catalog for nuts, dried fruit, sweets and gift packs. (barjil.com) بارجیل — مقایسهٔ وزن و قیمت بسته\u200cهای آجیل و خشکبار و محاسبهٔ قیمت هر صد گرم",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

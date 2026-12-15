@@ -1,8 +1,8 @@
 {
   "name": "honarticket",
   "displayName": "Honarticket event listings",
-  "version": "0.1.0",
-  "description": "Read-only Honarticket concerts, stage events, public showtimes, venues and ticket price previews.",
+  "version": "0.1.0+skill.4c34d09815",
+  "description": "Read-only Honarticket concerts, stage events, public showtimes, venues and ticket price previews. (honarticket.com) هنرتیکت — یافتن اجراها بر اساس هنرمند، شهر یا سالن، بررسی ساعت هر اجرا و قیمت بلیت",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

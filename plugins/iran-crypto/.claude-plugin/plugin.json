@@ -1,8 +1,8 @@
 {
   "name": "iran-crypto",
   "displayName": "Iran Crypto Exchanges",
-  "version": "0.5.3",
-  "description": "Unofficial read-only Iranian crypto exchanges: prices in Toman, order books, trades, candles.",
+  "version": "0.5.3+skill.759ff612ae",
+  "description": "Unofficial read-only Iranian crypto exchanges: prices in Toman, order books, trades, candles. (nobitex.ir) نوبیتکس، والکس، بیت\u200cپین، رمزینکس، تبدیل، او\u200cام\u200cپی\u200cفینکس، اکسیر، بیت ۲۴، بالینکس، آبان تتر، کیف پول من، اوکی اکسچنج، تترلند — مقایسهٔ قیمت ارز در ۱۳ صرافی و کارگزاری و بررسی دفتر سفارش، معاملات و کندل در صورت دسترسی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

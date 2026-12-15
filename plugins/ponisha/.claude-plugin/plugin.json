@@ -1,8 +1,8 @@
 {
   "name": "ponisha",
   "displayName": "Ponisha Freelance",
-  "version": "0.2.2",
-  "description": "Read-only Ponisha (ponisha.ir) freelance market: projects, bids, freelancers, skill demand.",
+  "version": "0.2.2+skill.302817bec7",
+  "description": "Read-only Ponisha (ponisha.ir) freelance market: projects, bids, freelancers, skill demand. (ponisha.ir) پونیشا — پروژه\u200cهای فریلنسری و پیشنهادها، فریلنسرها، خدمات، تقاضای مهارت\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

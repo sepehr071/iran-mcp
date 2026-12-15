@@ -1,8 +1,8 @@
 {
   "name": "iran-dictionary",
   "displayName": "Iran Dictionary (Abadis + Vajehyab)",
-  "version": "0.1.3",
-  "description": "Read-only Persian dictionaries: Abadis and Vajehyab. Meanings, synonyms, translation, names.",
+  "version": "0.1.3+skill.3f10db0535",
+  "description": "Read-only Persian dictionaries: Abadis and Vajehyab. Meanings, synonyms, translation, names. (abadis.ir) آبادیس، واژه\u200cیاب — معنی واژه، مترادف، ترجمهٔ انگلیسی و فارسی، معنی نام\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

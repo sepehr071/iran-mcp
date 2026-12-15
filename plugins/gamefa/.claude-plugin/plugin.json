@@ -1,8 +1,8 @@
 {
   "name": "gamefa",
   "displayName": "Gamefa",
-  "version": "0.2.2",
-  "description": "Read-only Gamefa (gamefa.com) Persian game and film site: news, scored reviews, profiles, releases.",
+  "version": "0.2.2+skill.572386e88c",
+  "description": "Read-only Gamefa (gamefa.com) Persian game and film site: news, scored reviews, profiles, releases. (gamefa.com) گیمفا — خبر بازی و فیلم، نقد با امتیاز، معرفی بازی و فیلم، بازی\u200cهای در راه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "eghamat24",
   "displayName": "Eghamat24 Hotels",
-  "version": "0.2.2",
-  "description": "Read-only Eghamat24 (eghamat24.com) Iran hotels: search, room prices, deals, reviews, facilities.",
+  "version": "0.2.2+skill.d5041db5f4",
+  "description": "Read-only Eghamat24 (eghamat24.com) Iran hotels: search, room prices, deals, reviews, facilities. (eghamat24.com) اقامت۲۴ — هتل: قیمت اتاق برای تاریخ سفر، تقویم قیمت، تخفیف\u200cها، نظرها، تور",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "ensani",
   "displayName": "Ensani Humanities Research",
-  "version": "0.1.0",
-  "description": "Search Persian humanities papers on Ensani and explore authors, subjects and journal issues.",
+  "version": "0.1.0+skill.1f2dc9ab93",
+  "description": "Search Persian humanities papers on Ensani and explore authors, subjects and journal issues. (ensani.ir) پرتال جامع علوم انسانی — جست\u200cوجوی مقاله\u200cهای علوم انسانی، مرور چکیده\u200cها و یافتن مقاله\u200cهای دیگر یک نویسنده یا نشریه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "tiwall",
   "displayName": "Tiwall Events",
-  "version": "0.1.3",
-  "description": "Read-only Tiwall (tiwall.com) Iranian event tickets: theatre, concerts, venues, sessions, prices.",
+  "version": "0.1.3+skill.c280518a0c",
+  "description": "Read-only Tiwall (tiwall.com) Iranian event tickets: theatre, concerts, venues, sessions, prices. (tiwall.com) تیوال — تئاتر، کنسرت و رویدادها: جست\u200cوجو، سانس و قیمت، سالن\u200cها، نقدها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

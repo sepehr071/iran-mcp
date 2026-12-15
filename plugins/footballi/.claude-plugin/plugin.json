@@ -1,8 +1,8 @@
 {
   "name": "footballi",
   "displayName": "Footballi",
-  "version": "0.1.0",
-  "description": "Read-only Footballi team search, squads, matches, transfers, league tables and football news.",
+  "version": "0.1.0+skill.19c93e3ad2",
+  "description": "Read-only Footballi team search, squads, matches, transfers, league tables and football news. (footballi.net) فوتبالی — بررسی فهرست بازیکنان تیم به تفکیک پست، نقل\u200cوانتقالات، برنامهٔ بازی\u200cها و نتایج مسابقات",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

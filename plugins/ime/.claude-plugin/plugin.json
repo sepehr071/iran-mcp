@@ -1,8 +1,8 @@
 {
   "name": "ime",
   "displayName": "Iran Mercantile Exchange",
-  "version": "0.2.3",
-  "description": "Read-only Iran Mercantile Exchange (ime.co.ir): physical trades, supply, prices, market totals.",
+  "version": "0.2.3+skill.dafffb7b88",
+  "description": "Read-only Iran Mercantile Exchange (ime.co.ir): physical trades, supply, prices, market totals. (ime.co.ir) بورس کالا — معاملات بورس کالا، عرضه\u200cها، تاریخچهٔ قیمت، جمع بازار، اختیار معامله، گواهی سپرده (ریال)",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

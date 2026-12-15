@@ -1,8 +1,8 @@
 {
   "name": "time-ir",
   "displayName": "Time.ir Calendar",
-  "version": "0.2.3",
-  "description": "Read-only Time.ir Iranian calendar: Jalali/Gregorian/Hijri dates, holidays, events, prayer times.",
+  "version": "0.2.3+skill.e457c62dcd",
+  "description": "Read-only Time.ir Iranian calendar: Jalali/Gregorian/Hijri dates, holidays, events, prayer times. (time.ir) تایم — تاریخ شمسی، میلادی و قمری، تعطیلات و تعطیلی\u200cهای پشت\u200cسرهم، مناسبت\u200cها، اوقات شرعی، قبله",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

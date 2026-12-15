@@ -1,8 +1,8 @@
 {
   "name": "iran-quake",
   "displayName": "Iran Earthquakes",
-  "version": "0.2.3",
-  "description": "Unofficial read-only Iran earthquakes: latest, search, strongest, detail, stats (USGS, EMSC, IRSC).",
+  "version": "0.2.3+skill.1a2661308a",
+  "description": "Unofficial read-only Iran earthquakes: latest, search, strongest, detail, stats (USGS, EMSC, IRSC). (irsc.ut.ac.ir) مرکز لرزه\u200cنگاری، USGS، EMSC — تازه\u200cترین و قوی\u200cترین زلزله\u200cهای ایران، جست\u200cوجوی سوابق، جزئیات رویداد، آمار لرزه\u200cخیزی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

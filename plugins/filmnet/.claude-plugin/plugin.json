@@ -1,8 +1,8 @@
 {
   "name": "filmnet",
   "displayName": "Filmnet",
-  "version": "0.1.0",
-  "description": "Read-only Filmnet movie and series search, genres, cast, episodes and related titles.",
+  "version": "0.1.0+skill.389c2ad532",
+  "description": "Read-only Filmnet movie and series search, genres, cast, episodes and related titles. (filmnet.ir) فیلم\u200cنت — جست\u200cوجوی فیلم و سریال بر اساس ژانر، بررسی بازیگران و فهرست قسمت\u200cهای هر فصل",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

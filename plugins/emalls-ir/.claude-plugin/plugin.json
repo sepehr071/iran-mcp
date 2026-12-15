@@ -1,8 +1,8 @@
 {
   "name": "emalls-ir",
   "displayName": "Emalls Price Comparison",
-  "version": "0.2.2",
-  "description": "Read-only Emalls (emalls.ir) price comparison: products, shop offers, price history, shops.",
+  "version": "0.2.2+skill.7e2009c9ee",
+  "description": "Read-only Emalls (emalls.ir) price comparison: products, shop offers, price history, shops. (emalls.ir) ایمالز — کالا در فروشگاه\u200cهای ایرانی، پیشنهاد هر فروشگاه، تاریخچهٔ قیمت، فروشگاه\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

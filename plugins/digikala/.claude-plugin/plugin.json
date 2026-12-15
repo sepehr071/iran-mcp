@@ -1,8 +1,8 @@
 {
   "name": "digikala",
   "displayName": "Digikala",
-  "version": "0.6.4",
-  "description": "Unofficial read-only Digikala: search products, compare sellers, price history, reviews, deals.",
+  "version": "0.6.4+skill.c120188740",
+  "description": "Unofficial read-only Digikala: search products, compare sellers, price history, reviews, deals. (digikala.com) دیجی\u200cکالا — جست\u200cوجو با فیلتر ویژگی، بهترین انتخاب برای یک بودجه، همهٔ فروشنده\u200cها، تاریخچهٔ قیمت، نظرها، تخفیف\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

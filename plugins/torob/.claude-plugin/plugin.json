@@ -1,8 +1,8 @@
 {
   "name": "torob",
   "displayName": "Torob",
-  "version": "0.2.4",
-  "description": "Unofficial read-only Torob: compare Iranian shop prices, price history, deal checks and baskets.",
+  "version": "0.2.4+skill.4646c09cac",
+  "description": "Unofficial read-only Torob: compare Iranian shop prices, price history, deal checks and baskets. (torob.com) ترب — قیمت همهٔ فروشگاه\u200cها برای یک کالا، تاریخچهٔ قیمت، سنجش خرید، اقساط، ارزان\u200cترین فروشگاه برای یک سبد",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "noormags",
   "displayName": "Noormags Journals",
-  "version": "0.1.0",
-  "description": "Search Persian scholarship on Noormags and browse article, author, journal and issue metadata.",
+  "version": "0.1.0+skill.3ed38ea99c",
+  "description": "Search Persian scholarship on Noormags and browse article, author, journal and issue metadata. (noormags.ir) نورمگز — جست\u200cوجوی مقاله، بررسی تاریخ انتشار و شمارهٔ صفحات، مرور آرشیو نشریه و آثار نویسنده",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,15 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="iran-mcp: 147 MCP servers and 1426 tools for Iranian shopping, classifieds, car, food, travel, map, health, book, course, job, freelance, app, price, stock, insurance, company registry, economy, news, video, radio, cinema, weather, dictionary, sports, law, tax and crypto sites, for Claude, Cursor and Copilot" width="100%">
+<img src="assets/banner.svg" alt="iran-mcp connects AI agents to Iranian websites with 147 MCP servers, 1426 tools and 147 bilingual skills" width="100%">
 
 **English** · [فارسی](README.fa.md)
 
-# Iran MCP servers: iran-mcp
+# iran-mcp · MCP servers for Iranian websites
 
-**Give your AI agent the Iranian web.**<br>
-144 unofficial Persian-web MCP servers for Digikala, Torob, Divar, Snappfood, Jabama, MrBilit, Alibaba, Neshan, Balad, Paziresh24, Taaghche, Jobinja, Bama, Aparat, Raja, SnappTrip, Kilid, Persian Wikipedia, the Tehran stock exchange, Codal, the Central Bank, Iranian crypto exchanges, the tax administration, qavanin.ir laws and more, plus official ones from ExirYab, Pasavard and SwapWallet.<br>
-Search, compare prices in Toman, find free slots and today's deals from Claude, Cursor, GitHub Copilot in VS Code or any MCP client.<br>
-Install them as Claude Code plugins with skills, or as Agent Skills for Codex, Cursor, Antigravity and Grok Build.
+**147 MCP servers, 1426 tools and 29 Claude Code bundles.**<br>
+Compare phones on Digikala and Torob, search Divar listings, find stays on Jajiga or look up Persian journal articles on Noormags.<br>
+Each server includes an English and Persian Agent Skill. Install a plugin in Claude Code or use the skills and MCP configuration with Codex, Cursor and other clients.
 
 [![Servers](https://img.shields.io/badge/servers-147-3fd6c9)](#the-servers)
 [![Tools](https://img.shields.io/badge/tools-1426-f4b54a)](TOOLS.md)
@@ -20,20 +19,22 @@ Install them as Claude Code plugins with skills, or as Agent Skills for Codex, C
 
 Web catalog (in Persian): [mcpfarsi.ir](https://mcpfarsi.ir/), the Persian MCP marketplace.
 
-[What's new](#50-new-servers) · [Quick start](#quick-start) · [The servers](#the-servers) · [For AI agents](#for-ai-agents) · [All tools](TOOLS.md) · [FAQ](#faq)
+[What's new](#whats-new-in-v27) · [Quick start](#quick-start) · [The servers](#the-servers) · [For AI agents](#for-ai-agents) · [All tools](TOOLS.md) · [FAQ](#faq)
 
 </div>
 
 ---
 
-## 50 new servers
+## What's new in v2.7
 
-The catalog now includes **258 new read-only tools** across 19 categories. Compare phone specifications on
-[19Kala](https://github.com/sepehr071/19kala-mcp), find a villa on [Jajiga](https://github.com/sepehr071/jajiga-mcp)
-or look up journal articles on [Noormags](https://github.com/sepehr071/noormags-mcp). All 50 servers run without a site login.
+[![v2.7 adds 50 servers and 258 tools. All 147 skills now support English and Persian discovery.](assets/release-v2.7.svg)](https://github.com/sepehr071/iran-mcp/releases/tag/v2.7)
 
-Install one server with `uvx 19kala-mcp@0.1.0` or choose a [Claude Code bundle](PLUGINS.md).
-The five new bundles are `iran-research`, `iran-sports`, `iran-entertainment`, `iran-video` and `iran-calendar`.
+**50 new servers** add **258 read-only tools** across 19 categories. All 50 work without a site login.
+Compare specs on [19Kala](https://github.com/sepehr071/19kala-mcp), plan a trip with [Karnaval](https://github.com/sepehr071/karnaval-mcp)
+or search research papers on [Noormags](https://github.com/sepehr071/noormags-mcp). [Browse all 50 additions](https://github.com/sepehr071/iran-mcp/pull/27).
+
+**147 updated skills** include Persian and English descriptions, suggested read-only tools and the exact setup for each server.
+Choose a [bundle](PLUGINS.md) for a topic with `iran-research`, `iran-sports`, `iran-entertainment`, `iran-video` or `iran-calendar`.
 
 
 ## What's new in v2.6
@@ -198,10 +199,9 @@ Full list, including changes for callers: [CHANGELOG.md](CHANGELOG.md).
 
 ## Why
 
-Iranian websites are not built for AI agents. Most have no public API, prices come in Rial on one page and Toman
-on the next, and every site hides its best deals behind a different menu. Each package server here maps one site's
-real (undocumented) API, tests it, and exposes it as clean MCP tools with prices in **Toman**. `exiryab-mcp`,
-`pasavard-mcp` and `swapwallet-mcp` are the sites' own servers, built on their documented APIs.
+A shop may list prices in Toman while a market feed reports Rial. Each skill explains how to use the site's tools
+and interpret the results. The catalog includes 144 unofficial integrations and three official servers from
+ExirYab, Pasavard and SwapWallet.
 
 Put a few of them together and one sentence does a day of tab-hopping (illustrative example):
 
@@ -218,11 +218,9 @@ Put a few of them together and one sentence does a day of tab-hopping (illustrat
 
 ## Quick start
 
-Every server is a small Python package on PyPI, run with [`uvx`](https://docs.astral.sh/uv/), except
-`pasavard-mcp` and `swapwallet-mcp`, which their sites host: you add them by URL, and sign in to SwapWallet once
-with OAuth. The site servers need no
-account and no API key. `payping-mcp` and `bale-mcp` work on your own account with your token, and `swapwallet-mcp`
-with your SwapWallet sign-in.
+Run 145 Python packages with [`uvx`](https://docs.astral.sh/uv/). Connect to Pasavard and SwapWallet by URL.
+**144 servers work without credentials.** PayPing and Bale need tokens and SwapWallet uses OAuth.
+Okala supports guest search and offers optional SMS login.
 
 **Claude Code plugins** (server + skill, pick what you want): add the marketplace once, then choose
 servers in the `/plugin` Discover tab, or install by name.
@@ -230,8 +228,8 @@ servers in the `/plugin` Discover tab, or install by name.
 ```bash
 claude plugin marketplace add sepehr071/iran-mcp
 claude plugin install digikala@iran-mcp            # one server
-claude plugin install iran-travel@iran-mcp         # a bundle: food, shopping, cars, travel, maps, jobs, ...
-claude plugin install iran-all@iran-mcp            # every read-only site server
+claude plugin install iran-travel@iran-mcp         # stays, flights, trains and buses
+claude plugin install iran-all@iran-mcp            # 144 servers without required credentials
 ```
 
 `claude plugin install <name> --marketplace sepehr071/iran-mcp` does both steps in one command.
@@ -240,11 +238,19 @@ SwapWallet also publishes this server as its own plugin (`swapwallet@swapwallet`
 [SwapWallet/swapwallet-mcp](https://github.com/SwapWallet/swapwallet-mcp)), with the same rules. Install one of the
 two: with both you get the server twice.
 
-**Skills for other agents** (Codex, Cursor, Gemini CLI, ...): pick the skills you want, then add each server
-with the config below.
+**Already installed?** Refresh the marketplace and the plugins you use, then restart the session.
 
 ```bash
-npx skills add sepehr071/iran-mcp
+claude plugin marketplace update iran-mcp
+claude plugin update digikala@iran-mcp
+```
+
+**Other agents** including Codex, Cursor and Gemini CLI can install individual skills.
+List them first, then add the matching MCP server from [the pinned configuration](.mcp.json).
+
+```bash
+npx skills add sepehr071/iran-mcp --list
+npx skills add sepehr071/iran-mcp --skill digikala
 ```
 
 **Grok Build** reads the same marketplace: `grok plugin marketplace add sepehr071/iran-mcp`, then install
@@ -254,7 +260,7 @@ servers one by one (Grok doesn't install a bundle's members). Which agent suppor
 **One server** (Claude Code, without the plugin):
 
 ```bash
-claude mcp add digikala -- uvx digikala-mcp
+claude mcp add digikala -- uvx digikala-mcp@0.6.4
 claude mcp add --transport http swapwallet https://swapwallet.app/mcp   # hosted; then sign in from /mcp
 claude mcp add --transport http pasavard https://pasavard.ir/api/mcp      # hosted, no sign-in
 ```
@@ -264,8 +270,8 @@ claude mcp add --transport http pasavard https://pasavard.ir/api/mcp      # host
 ```json
 {
   "mcpServers": {
-    "digikala": { "command": "uvx", "args": ["digikala-mcp"] },
-    "jabama":   { "command": "uvx", "args": ["jabama-mcp"] }
+    "digikala": { "command": "uvx", "args": ["digikala-mcp@0.6.4"] },
+    "jabama":   { "command": "uvx", "args": ["jabama-mcp@0.5.3"] }
   }
 }
 ```
@@ -469,9 +475,9 @@ context stays small however many servers you turn on.
 | Server | Site | Tools | Version | Updated | What your agent can do |
 |---|---|---:|:---:|:---:|---|
 | [tgju-mcp](https://github.com/sepehr071/tgju-mcp) | [TGJU](https://www.tgju.org) | 6 | [![PyPI](https://img.shields.io/pypi/v/tgju-mcp?label=&color=2fe0cf)](https://pypi.org/project/tgju-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/tgju-mcp?label=&color=ffc23d)](https://github.com/sepehr071/tgju-mcp/commits/main) | Live gold, coin, dollar, euro and crypto prices, market tables, daily history |
-| [iran-crypto-mcp](https://github.com/sepehr071/iran-crypto-mcp) | [Nobitex](https://nobitex.ir), [Wallex](https://wallex.ir), [Bitpin](https://bitpin.ir), [Ramzinex](https://ramzinex.com), [Tabdeal](https://tabdeal.org), [OMPFinex](https://ompfinex.com), [Exir](https://exir.io) | 12 | [![PyPI](https://img.shields.io/pypi/v/iran-crypto-mcp?label=&color=2fe0cf)](https://pypi.org/project/iran-crypto-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/iran-crypto-mcp?label=&color=ffc23d)](https://github.com/sepehr071/iran-crypto-mcp/commits/main) | Compare a coin's price across 7 exchanges in Toman, order books, trades, candles, top movers |
+| [iran-crypto-mcp](https://github.com/sepehr071/iran-crypto-mcp) | [Nobitex](https://nobitex.ir), [Wallex](https://wallex.ir), [Bitpin](https://bitpin.ir), [Ramzinex](https://ramzinex.com), [Tabdeal](https://tabdeal.org), [OMPFinex](https://ompfinex.com), [Exir](https://exir.io), [Bit24](https://bit24.cash), [Balinex](https://balinex.com), [Aban Tether](https://abantether.ir), [Kifpool](https://kifpool.me), [OK-EX](https://ok-ex.io), [Tetherland](https://tetherland.ir) | 12 | [![PyPI](https://img.shields.io/pypi/v/iran-crypto-mcp?label=&color=2fe0cf)](https://pypi.org/project/iran-crypto-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/iran-crypto-mcp?label=&color=ffc23d)](https://github.com/sepehr071/iran-crypto-mcp/commits/main) | Compare public prices across 13 exchanges and brokers, with order books, trades and candles where available |
 | [milligold-mcp](https://github.com/sepehr071/milligold-mcp) | [Milli.gold](https://milli.gold) | 8 | [![PyPI](https://img.shields.io/pypi/v/milligold-mcp?label=&color=2fe0cf)](https://pypi.org/project/milligold-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/milligold-mcp?label=&color=ffc23d)](https://github.com/sepehr071/milligold-mcp/commits/main) | Live 18k gold price per gram, history, fees and trade cost quotes, latest news and help articles, platform statistics |
-| [iran-gold-mcp](https://github.com/sepehr071/iran-gold-mcp) | [Milli.gold](https://milli.gold), [Wallgold](https://wallgold.ir), [Melligold](https://melligold.com), [Daric](https://daric.gold), [Taline](https://taline.ir) | 3 | [![PyPI](https://img.shields.io/pypi/v/iran-gold-mcp?label=&color=2fe0cf)](https://pypi.org/project/iran-gold-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/iran-gold-mcp?label=&color=ffc23d)](https://github.com/sepehr071/iran-gold-mcp/commits/main) | Compare the live 18k gold buy and sell price per gram on 5 platforms in Toman, cheapest to buy and best to sell, Milli.gold history |
+| [iran-gold-mcp](https://github.com/sepehr071/iran-gold-mcp) | [Milli.gold](https://milli.gold), [Wallgold](https://wallgold.ir), [Melligold](https://melligold.com), [Daric](https://daric.gold), [Taline](https://taline.ir), [Talano](https://talano.ir) | 3 | [![PyPI](https://img.shields.io/pypi/v/iran-gold-mcp?label=&color=2fe0cf)](https://pypi.org/project/iran-gold-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/iran-gold-mcp?label=&color=ffc23d)](https://github.com/sepehr071/iran-gold-mcp/commits/main) | Compare the live 18k gold buy and sell price per gram on 6 platforms in Toman, cheapest to buy and best to sell, Milli.gold history |
 | [arzdigital-mcp](https://github.com/sepehr071/arzdigital-mcp) | [ArzDigital](https://arzdigital.com) | 5 | [![PyPI](https://img.shields.io/pypi/v/arzdigital-mcp?label=&color=2fe0cf)](https://pypi.org/project/arzdigital-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/arzdigital-mcp?label=&color=ffc23d)](https://github.com/sepehr071/arzdigital-mcp/commits/main) | Look up cryptocurrency tickers, compare Toman and USD prices and inspect historical USD charts |
 | [iran-news-mcp](https://github.com/sepehr071/iran-news-mcp) | [Mehr](https://www.mehrnews.com), [Khabaronline](https://www.khabaronline.ir), [Hamshahri](https://www.hamshahrionline.ir), [Tabnak](https://www.tabnak.ir), [Entekhab](https://www.entekhab.ir), [Asriran](https://www.asriran.com), [Zoomit](https://www.zoomit.ir), [Digiato](https://digiato.com), [Varzesh3](https://www.varzesh3.com), [Khabarvarzeshi](https://www.khabarvarzeshi.com) | 6 | [![PyPI](https://img.shields.io/pypi/v/iran-news-mcp?label=&color=2fe0cf)](https://pypi.org/project/iran-news-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/iran-news-mcp?label=&color=ffc23d)](https://github.com/sepehr071/iran-news-mcp/commits/main) | Latest headlines by source and category, keyword search, full article text |
 | [digiato-mcp](https://github.com/sepehr071/digiato-mcp) | [Digiato](https://digiato.com) | 8 | [![PyPI](https://img.shields.io/pypi/v/digiato-mcp?label=&color=2fe0cf)](https://pypi.org/project/digiato-mcp/) | [![Last commit](https://img.shields.io/github/last-commit/sepehr071/digiato-mcp?label=&color=ffc23d)](https://github.com/sepehr071/digiato-mcp/commits/main) | Tech news: latest, by category or tag, search, reviews, full articles |
@@ -552,16 +558,15 @@ Read https://raw.githubusercontent.com/sepehr071/iran-mcp/main/AGENTS.md, then a
 
 ## Shared conventions
 
-- **Most prices are in Toman.** These servers report some market data in Rial.
-  `tsetmc-mcp`, `codal-mcp`, `ifb-mcp`, `ime-mcp`, `cbi-mcp` and the NAV in `fipiran-mcp`. Their skills name the unit.
-  `arzdigital-mcp` reports both Toman and USD. Compare `lastsecond-mcp` quotes in the currency shown on each offer.
-- **Site servers are read-only.** Shop, travel, health and book servers never log in, fill a basket, book or pay.
-  `payping-mcp` and `bale-mcp` can write, but only to your own account, with your token, on your machine.
-  `swapwallet-mcp` works on your own SwapWallet account after you sign in, and a swap, transfer or withdrawal it asks
-  for runs only after you approve it in Telegram.
+- **Check the unit before comparing prices.** Shops usually show Toman. TSETMC, Iran Brokers, Rasmio, IFB, IME and CBI
+  report Rial. Codal often uses millions of Rial. Fipiran's NAV is in Rial per unit. ArzDigital reports Toman and USD.
+  Compare Lastsecond offers in the currency shown on each quote.
+- **142 servers are read-only.** Divar can save watches and price history locally. Okala offers optional SMS login.
+  PayPing and Bale can act on your account with a token. SwapWallet requests require your approval in Telegram
+  before a swap, transfer or withdrawal can go through.
 - **Images:** product, stay, hotel and doctor results carry an `image` URL where the site has one.
-- **Proxy:** every package server reads an optional `<NAME>_MCP_PROXY` env var (e.g. `DIGIKALA_MCP_PROXY`) for sites
-  that block your IP. System proxy settings are ignored. See [`servers.json`](servers.json) for exact names.
+- **Network access** varies by service. Check [`servers.json`](servers.json) for the exact proxy variable, such as
+  `DIGIKALA_MCP_PROXY`. Codal requires a direct connection from Iran and ignores proxy settings.
 - Same layout for every package server: `src/<pkg>/http.py`, `registry.py`, `server.py`, offline tests on recorded fixtures,
   `-m live` tests against the real site, published to PyPI and the [MCP Registry](https://registry.modelcontextprotocol.io).
 
@@ -578,16 +583,18 @@ uv sync && uv run pytest -q          # offline tests
 uv run pytest -m live -q             # against the real site
 ```
 
-Pull every server to its latest `main` and rebuild the catalog:
+From the server directory above, return to the catalog root and rebuild with the same font versions as the nightly sync.
 
 ```bash
+cd ../..
 git submodule update --init --remote
-python scripts/catalog.py            # rewrites servers.json, TOOLS.md, .mcp.json, plugins/, .claude-plugin/
-python scripts/banner.py             # redraws the banners with the new counts
-claude plugin validate .             # checks the marketplace and every plugin
+python scripts/catalog.py
+uv run --no-project -p 3.12 --with fonttools==4.66.1 --with brotli==1.2.0 python scripts/banner.py
+python -m unittest discover -s scripts
+claude plugin validate .
 ```
 
-A nightly GitHub Action does all of this and commits the result. The full release flow is in [PLUGINS.md](PLUGINS.md).
+A nightly GitHub Action refreshes the source pins and generated files. See [PLUGINS.md](PLUGINS.md) for the release flow.
 
 Bugs and feature requests for a server go to that server's own repo.
 
@@ -606,16 +613,15 @@ apps use. Those APIs are undocumented and can change; open an issue on the serve
 <details>
 <summary><b>A site times out or returns 403 from outside Iran.</b></summary>
 
-Some sites block foreign IPs. Set that server's proxy variable, e.g. `DIGIKALA_MCP_PROXY=http://127.0.0.1:8080`,
-to a proxy with an Iranian exit.
+Some sites restrict access by region. Check [`servers.json`](servers.json) for the site's proxy variable.
+If supported, set it to a proxy with an Iranian exit. Codal needs a direct connection from Iran.
 </details>
 
 <details>
 <summary><b>Can my agent order or pay for me?</b></summary>
 
-Not on the sites: the site servers are read-only on purpose. Your agent finds and compares; you buy. The exception
-is your own SwapWallet account: with `swapwallet-mcp` your agent can ask for a swap, transfer or withdrawal, and nothing
-moves until you approve it in Telegram.
+You complete shopping and travel purchases on the source site. PayPing can create payment links and send invoices.
+SwapWallet can request a swap, transfer or withdrawal. You approve each transaction in Telegram.
 </details>
 
 <details>
@@ -628,18 +634,18 @@ package on first run. `pasavard-mcp` and `swapwallet-mcp` run on their sites' se
 <details>
 <summary><b>How do I get updates?</b></summary>
 
-Plugins pin each package server to a release, so a plugin update is a server update. `pasavard-mcp` and `swapwallet-mcp` are hosted:
-they change whenever their sites deploy them, and a plugin update only brings a new skill. Turn on auto-update once in
-`/plugin` → **Marketplaces** → `iran-mcp`, or run `claude plugin update <name>@iran-mcp`. A plain
-`uvx digikala-mcp` config keeps running its cached copy; run `uvx digikala-mcp@latest --help` once and restart
-your client to upgrade it.
+Each plugin pins its Python package and tracks its skill separately. A plugin update can deliver better instructions
+without changing the package. Run `claude plugin marketplace update iran-mcp`, then `claude plugin update digikala@iran-mcp`
+with your plugin's name. You can also enable automatic updates in the marketplace settings.
+For a manual setup, copy the new pin from [`.mcp.json`](.mcp.json) and restart your client.
+Pasavard and SwapWallet update their hosted servers independently.
 </details>
 
 If this saves you some tab-hopping, a star on the repo helps other people find it.
 
 ## Author
 
-<a href="https://www.linkedin.com/in/sepehr-radmard"><img src="assets/author-banner.png" alt="Sepehr Radmard: open-source MCP servers for the Iranian web. LinkedIn: linkedin.com/in/sepehr-radmard" width="100%"></a>
+<a href="https://www.linkedin.com/in/sepehr-radmard"><img src="assets/author-banner.png" alt="Sepehr Radmard: MCP servers for the Iranian web. LinkedIn: linkedin.com/in/sepehr-radmard" width="100%"></a>
 
 Built and maintained by **Sepehr Radmard** (سپهر رادمرد). Connect on [LinkedIn](https://www.linkedin.com/in/sepehr-radmard) or follow [@sepehr071 on GitHub](https://github.com/sepehr071) for more MCP servers for Iranian websites. If this repo saves you some tab-hopping, a star helps other people find it.
 
@@ -653,8 +659,8 @@ These servers are free and maintained in spare time. If they help you, you can s
 
 <a href="https://www.linkedin.com/in/sepehr-radmard"><img src="https://raw.githubusercontent.com/sepehr071/iran-mcp/main/assets/license-banner.png" alt="استفادهٔ شخصی و غیرتجاری رایگان است؛ برای استفادهٔ تجاری با سپهر رادمرد تماس بگیرید. Free for personal and non-commercial use; commercial use needs a license." width="100%"></a>
 
-**استفادهٔ شخصی و غیرتجاری رایگان است.** این فهرست و همهٔ سرورهایش مجوز [PolyForm Noncommercial 1.0.0](LICENSE) دارند. استفاده در شرکت، محصول پولی یا پروژهٔ مشتری به مجوز تجاری نیاز دارد؛ از راه [لینکدین](https://www.linkedin.com/in/sepehr-radmard) یا [گیت&zwnj;هاب](https://github.com/sepehr071) با سپهر رادمرد تماس بگیرید. نسخه&zwnj;هایی که پیش از ۲۶ آبان ۱۴۰۵ منتشر شده&zwnj;اند با مجوز MIT می&zwnj;مانند.
+این فهرست با مجوز [PolyForm Noncommercial 1.0.0](LICENSE) منتشر شده است. برای استفادهٔ تجاری با سپهر رادمرد در [لینکدین](https://www.linkedin.com/in/sepehr-radmard) یا [گیت‌هاب](https://github.com/sepehr071) تماس بگیرید. مجوز هر سرور را در مخزن خودش ببینید. مخزن‌های [اکسیریاب](servers/exiryab-mcp)، [پس‌آورد](servers/pasavard-mcp) و [سواپ‌ولت](servers/swapwallet-mcp) مجوز MIT دارند. نسخه‌های پیش از ۲۶ آبان ۱۴۰۵ با مجوز MIT می‌مانند.
 
-Free for personal and non-commercial use: this catalog and every server in it are under the [PolyForm Noncommercial License 1.0.0](LICENSE). Using them in a company, a paid product or a client project needs a commercial license: contact Sepehr Radmard on [LinkedIn](https://www.linkedin.com/in/sepehr-radmard) or [GitHub](https://github.com/sepehr071). Versions released before 2026-11-17 stay MIT.
+This catalog uses the [PolyForm Noncommercial License 1.0.0](LICENSE). For commercial licensing, contact Sepehr Radmard on [LinkedIn](https://www.linkedin.com/in/sepehr-radmard) or [GitHub](https://github.com/sepehr071). Check each server's own repository for its license. The [ExirYab](servers/exiryab-mcp), [Pasavard](servers/pasavard-mcp) and [SwapWallet](servers/swapwallet-mcp) repositories include MIT licenses. Versions of this catalog released before 2026-11-17 remain under MIT.
 
 Site names, logos and trademarks belong to their owners and are shown only to identify each site.

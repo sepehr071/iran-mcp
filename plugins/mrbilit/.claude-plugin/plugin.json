@@ -1,8 +1,8 @@
 {
   "name": "mrbilit",
   "displayName": "MrBilit",
-  "version": "0.5.3",
-  "description": "Unofficial read-only MrBilit: Iranian flights, trains, buses, taxis and hotels, seats and prices.",
+  "version": "0.5.3+skill.925acd21da",
+  "description": "Unofficial read-only MrBilit: Iranian flights, trains, buses, taxis and hotels, seats and prices. (mrbilit.com) مستربلیط — ارزان\u200cترین پرواز، قطار، اتوبوس، تاکسی و هتل؛ صندلی و قوانین استرداد",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

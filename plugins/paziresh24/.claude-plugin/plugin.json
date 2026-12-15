@@ -1,8 +1,8 @@
 {
   "name": "paziresh24",
   "displayName": "Paziresh24",
-  "version": "0.5.3",
-  "description": "Unofficial read-only Paziresh24: find Iranian doctors, profiles, prices, reviews and free slots.",
+  "version": "0.5.3+skill.3a28fb16de",
+  "description": "Unofficial read-only Paziresh24: find Iranian doctors, profiles, prices, reviews and free slots. (paziresh24.com) پذیرش۲۴ — پزشکان، هزینهٔ ویزیت، نظرها، نوبت\u200cهای خالی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
