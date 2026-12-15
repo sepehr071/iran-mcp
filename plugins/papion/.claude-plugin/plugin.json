@@ -1,0 +1,27 @@
+{
+  "name": "papion",
+  "displayName": "Sarashpaz Papion",
+  "version": "0.1.0",
+  "description": "Read-only Papion Persian recipe search, ingredients, instructions, times and categories.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/papion-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "food",
+    "sarashpazpapion.com"
+  ],
+  "mcpServers": {
+    "papion": {
+      "command": "uvx",
+      "args": [
+        "papion-mcp@0.1.0"
+      ]
+    }
+  }
+}

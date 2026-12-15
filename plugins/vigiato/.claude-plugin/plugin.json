@@ -1,0 +1,27 @@
+{
+  "name": "vigiato",
+  "displayName": "Vigiato",
+  "version": "0.1.0",
+  "description": "Read-only Vigiato Persian game reviews, scores, gaming news, cinema, guides and hardware.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/vigiato-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "entertainment",
+    "vigiato.net"
+  ],
+  "mcpServers": {
+    "vigiato": {
+      "command": "uvx",
+      "args": [
+        "vigiato-mcp@0.1.0"
+      ]
+    }
+  }
+}

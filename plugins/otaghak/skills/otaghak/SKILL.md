@@ -1,6 +1,6 @@
 ---
 name: otaghak
-description: "Unofficial read-only Otaghak: search Iranian villas, availability, exact stay prices, reviews. Use when the user asks about Otaghak (otaghak.com) or wants flights, trains, buses, hotels, villas or tours in Iran."
+description: "Unofficial read-only Otaghak: search Iranian villas, availability, exact stay prices, reviews. Use when the user asks about Otaghak (otaghak.com) or wants flights, trains, buses, hotels, villas, tours or destination guides in Iran."
 ---
 
 # Otaghak

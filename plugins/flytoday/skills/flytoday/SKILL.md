@@ -1,6 +1,6 @@
 ---
 name: flytoday
-description: "Unofficial read-only Flytoday: Iranian and international flights, hotels, villas, trains, buses. Use when the user asks about Flytoday (flytoday.ir) or wants flights, trains, buses, hotels, villas or tours in Iran."
+description: "Unofficial read-only Flytoday: Iranian and international flights, hotels, villas, trains, buses. Use when the user asks about Flytoday (flytoday.ir) or wants flights, trains, buses, hotels, villas, tours or destination guides in Iran."
 ---
 
 # Flytoday

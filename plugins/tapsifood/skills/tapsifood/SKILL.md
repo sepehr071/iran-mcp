@@ -1,6 +1,6 @@
 ---
 name: tapsifood
-description: "Unofficial read-only Tapsi Food: search dishes and restaurants, menus, reviews, flash deals. Use when the user asks about Tapsi Food (tapsi.food) or wants food or groceries delivered in Iran."
+description: "Unofficial read-only Tapsi Food: search dishes and restaurants, menus, reviews, flash deals. Use when the user asks about Tapsi Food (tapsi.food) or wants recipes, food, coffee or groceries in Iran."
 ---
 
 # Tapsi Food

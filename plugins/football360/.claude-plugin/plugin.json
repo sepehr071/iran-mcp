@@ -1,0 +1,27 @@
+{
+  "name": "football360",
+  "displayName": "Football 360",
+  "version": "0.1.0",
+  "description": "Read-only Football 360 competitions, tables, fixtures, results and Persian news.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/football360-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "sports",
+    "football360.ir"
+  ],
+  "mcpServers": {
+    "football360": {
+      "command": "uvx",
+      "args": [
+        "football360-mcp@0.1.0"
+      ]
+    }
+  }
+}

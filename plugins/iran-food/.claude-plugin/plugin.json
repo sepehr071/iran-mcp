@@ -1,6 +1,6 @@
 {
   "name": "iran-food",
-  "description": "Everything for food or groceries delivered in Iran: Snappfood & SnappMarket, Okala, Tapsi Food.",
+  "description": "Everything for recipes, food, coffee or groceries in Iran: Snappfood & SnappMarket, Okala, Tapsi Food, Barjil, Bonmano, Sarashpaz Papion.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -10,6 +10,9 @@
   "dependencies": [
     "snapp",
     "okala",
-    "tapsifood"
+    "tapsifood",
+    "barjil",
+    "bonmano",
+    "papion"
   ]
 }

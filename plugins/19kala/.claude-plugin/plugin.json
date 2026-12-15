@@ -1,0 +1,27 @@
+{
+  "name": "19kala",
+  "displayName": "19Kala",
+  "version": "0.1.0",
+  "description": "Unofficial read-only 19Kala device catalog with prices, availability and specifications.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/19kala-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "shopping",
+    "19kala.com"
+  ],
+  "mcpServers": {
+    "19kala": {
+      "command": "uvx",
+      "args": [
+        "19kala-mcp@0.1.0"
+      ]
+    }
+  }
+}

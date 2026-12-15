@@ -1,0 +1,27 @@
+{
+  "name": "bahesab",
+  "displayName": "Bahesab",
+  "version": "0.1.0",
+  "description": "Read-only Bahesab Iranian calendar, month events, holidays, date lookup and Tehran prayer times.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/bahesab-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "calendar",
+    "bahesab.ir"
+  ],
+  "mcpServers": {
+    "bahesab": {
+      "command": "uvx",
+      "args": [
+        "bahesab-mcp@0.1.0"
+      ]
+    }
+  }
+}

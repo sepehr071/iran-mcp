@@ -1,6 +1,6 @@
 ---
 name: iran-bus
-description: "Read-only Iranian bus tickets (Safar724): trips, Toman prices, free seats, cheapest ticket. Use when the user asks about Iran Bus Tickets (safar724.com) or wants flights, trains, buses, hotels, villas or tours in Iran."
+description: "Read-only Iranian bus tickets (Safar724): trips, Toman prices, free seats, cheapest ticket. Use when the user asks about Iran Bus Tickets (safar724.com) or wants flights, trains, buses, hotels, villas, tours or destination guides in Iran."
 ---
 
 # Iran Bus Tickets

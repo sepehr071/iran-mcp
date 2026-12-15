@@ -1,0 +1,27 @@
+{
+  "name": "sabzlearn",
+  "displayName": "Sabzlearn Courses",
+  "version": "0.1.0",
+  "description": "Find Sabzlearn courses and explore current prices, prerequisites, chapters and lesson outlines.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/sabzlearn-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "learning",
+    "sabzlearn.ir"
+  ],
+  "mcpServers": {
+    "sabzlearn": {
+      "command": "uvx",
+      "args": [
+        "sabzlearn-mcp@0.1.0"
+      ]
+    }
+  }
+}

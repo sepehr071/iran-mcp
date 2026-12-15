@@ -1,0 +1,27 @@
+{
+  "name": "noormags",
+  "displayName": "Noormags Journals",
+  "version": "0.1.0",
+  "description": "Search Persian scholarship on Noormags and browse article, author, journal and issue metadata.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/noormags-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "research",
+    "noormags.ir"
+  ],
+  "mcpServers": {
+    "noormags": {
+      "command": "uvx",
+      "args": [
+        "noormags-mcp@0.1.0"
+      ]
+    }
+  }
+}

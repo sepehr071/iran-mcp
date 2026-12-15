@@ -1,6 +1,6 @@
 {
   "name": "iran-fashion",
-  "description": "Everything for clothes, shoes or bags in Iran: Shopino, Banimode, Digistyle Fashion.",
+  "description": "Everything for clothes, shoes or bags in Iran: Shopino, Banimode, Digistyle Fashion, Shixon.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -10,6 +10,7 @@
   "dependencies": [
     "shopino",
     "banimode",
-    "digistyle"
+    "digistyle",
+    "shixon"
   ]
 }

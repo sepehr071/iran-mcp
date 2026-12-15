@@ -1,0 +1,27 @@
+{
+  "name": "footballi",
+  "displayName": "Footballi",
+  "version": "0.1.0",
+  "description": "Read-only Footballi team search, squads, matches, transfers, league tables and football news.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/footballi-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "sports",
+    "footballi.net"
+  ],
+  "mcpServers": {
+    "footballi": {
+      "command": "uvx",
+      "args": [
+        "footballi-mcp@0.1.0"
+      ]
+    }
+  }
+}

@@ -65,6 +65,34 @@ Unofficial read-only Tapsi Food: search dishes and restaurants, menus, reviews, 
 - `tf_vendor_info`: Get a vendor's delivery fee to a point, minimum order, packaging, ETA, open_now, hours, address and rating spread.
 - `tf_reviews`: Read customer reviews of a vendor, newest first, with the rating of each ordered dish.
 
+## Barjil (`barjil-mcp`, 4 tools)
+
+Unofficial read-only Barjil catalog for nuts, dried fruit, sweets and gift packs.
+
+- `bj_search`: Search Barjil by keyword or category with optional stock, discount and price filters.
+- `bj_categories`: List matching categories and catalog counts for use in bj_search.
+- `bj_product`: Check gift options, packaging, individual prices and price per 100 g where the weight is clear.
+- `bj_compare`: Compare selected products in your order, including prices and attributes.
+
+## Bonmano (`bonmano-mcp`, 5 tools)
+
+Unofficial read-only Bonmano catalog with coffee profiles, brewing methods, stock and prices.
+
+- `bmn_filters`: List term IDs to filter coffee by caffeine, brewing method, acidity or bean species.
+- `bmn_search`: Search Bonmano by name, category, brewing method, caffeine, acidity or species.
+- `bmn_categories`: List matching categories and catalog counts for use in bmn_search.
+- `bmn_product`: Check stock, prices and bean varieties, brewing methods, tasting notes and package sizes for one product.
+- `bmn_compare`: Compare selected products in your order, including prices and attributes.
+
+## Sarashpaz Papion (`papion-mcp`, 4 tools)
+
+Read-only Papion Persian recipe search, ingredients, instructions, times and categories.
+
+- `pp_search`: Search the Papion website for up to twelve recipes and return keys for pp_recipe.
+- `pp_categories`: List Papion recipe sections with category keys for pp_browse.
+- `pp_browse`: Browse one category page and discover subcategories and recipe keys.
+- `pp_recipe`: Get ingredients, original servings, cooking times, rating and ordered instructions.
+
 ## Digikala (`digikala-mcp`, 23 tools)
 
 Unofficial read-only Digikala: search products, compare sellers, price history, reviews, deals.
@@ -263,6 +291,85 @@ Read-only Snapp! Shop marketplace: search, categories, seller offers in Toman, r
 - `ss_promotions`: Show what Snapp!
 - `ss_compare`: Compare 2-4 products side by side: price, rating, seller count and the specs that differ.
 
+## 19Kala (`19kala-mcp`, 6 tools)
+
+Unofficial read-only 19Kala device catalog with prices, availability and specifications.
+
+- `k19_search`: Search with the storefront’s paging and sorting.
+- `k19_suggest`: Autocomplete a short name using the store’s search box and current offer labels.
+- `k19_categories`: Look up category names in the search page’s selector.
+- `k19_product`: Check the default product price against a separate stock request.
+- `k19_specs`: Read the product’s grouped specification table.
+- `k19_related`: List related cards from the product page, if provided by the store.
+
+## GooshiShop (`gooshishop-mcp`, 6 tools)
+
+Unofficial read-only GooshiShop catalog with phone prices, specifications and available variants.
+
+- `gsh_search`: Search devices by name and optionally storage and budget.
+- `gsh_filters`: List storage codes, category counts and Toman price range for a keyword.
+- `gsh_product`: Read the catalog's preselected offer, or supply both IDs from gsh_variants for an exact cash quote in Toman.
+- `gsh_specs`: Filter hardware specifications by label, group or value.
+- `gsh_variants`: List available combinations.
+- `gsh_related`: Find alternatives from the product’s recommendation shelf.
+
+## Lipak (`lipak-mcp`, 4 tools)
+
+Unofficial read-only Lipak catalog with electronics prices, variants, specs and alternatives.
+
+- `lp_search`: Search the full Lipak catalog with optional budget, category and availability filters.
+- `lp_product`: Check one product’s brand, highlights, colors, guarantees and cash offers.
+- `lp_specs`: Read up to 40 technical specifications at a time, optionally filtered by keyword.
+- `lp_similar`: Find products recommended by Lipak for one slug, with prices and links.
+
+## TechnoSun (`technosun-mcp`, 6 tools)
+
+Unofficial read-only TechnoSun catalog with retail prices, specifications and comparisons.
+
+- `tsn_search`: Search the retail catalog.
+- `tsn_filters`: Find IDs and match counts to narrow a keyword search.
+- `tsn_suggest`: Return up to limit matches per group.
+- `tsn_product`: Read up to 80 grouped specifications and retail variants with seller, warranty and quantity limits.
+- `tsn_related`: Find related product IDs and prices from the detail page.
+- `tsn_compare`: Compare prices and up to 80 technical fields in input order.
+
+## Entekhab Center (`entekhabcenter-mcp`, 5 tools)
+
+Unofficial read-only Entekhab Center appliance catalog with prices and product specifications.
+
+- `enc_search`: Search a page of appliances and check current cash prices.
+- `enc_suggest`: Find matching brands, categories and quick product suggestions, including unavailable models.
+- `enc_product`: Read the default product offer, model, warranty and colors.
+- `enc_specs`: Read the grouped specifications.
+- `enc_related`: Choose same-brand or same-category recommendations for a product.
+
+## AbzarMart (`abzarmart-mcp`, 4 tools)
+
+Unofficial read-only AbzarMart catalog for power tools, hardware, models and prices.
+
+- `amr_search`: Search AbzarMart by keyword or category with optional stock, discount and price filters.
+- `amr_categories`: List matching categories and catalog counts for use in amr_search.
+- `amr_product`: Check stock, prices and battery count, voltage, motor type and included accessories for one product.
+- `amr_compare`: Compare selected products in your order, including prices and attributes.
+
+## Abzar Reza (`abzarreza-mcp`, 4 tools)
+
+Unofficial read-only Abzar Reza catalog for hardware, tools, stock and price comparisons.
+
+- `azr_search`: Search Abzar Reza by keyword or category with optional stock, discount and price filters.
+- `azr_categories`: List matching categories and catalog counts for use in azr_search.
+- `azr_product`: Check stock, prices and power source, voltage, chuck size and warranty for one product.
+- `azr_compare`: Compare selected products in your order, including prices and attributes.
+
+## Golsetan (`golsetan-mcp`, 4 tools)
+
+Unofficial read-only Golsetan catalog for flowers, gifts, prices and delivery windows.
+
+- `gsn_categories`: List matching categories and catalog counts for use in gsn_search.
+- `gsn_search`: Search arrangements and check the current price and shop status for each result.
+- `gsn_product`: Inspect seller status and options.
+- `gsn_delivery`: List potential delivery days and active local hours for the public storefront location.
+
 ## Khanoumi (`khanoumi-mcp`, 12 tools)
 
 Unofficial read-only Khanoumi: search cosmetics and skin care, compare prices, shades, reviews.
@@ -296,6 +403,18 @@ Unofficial read-only Asal Banoo: search cosmetics and skin care, compare prices,
 - `ab_blog_post`: Read one blog post as plain text, plus the products and categories it links to.
 - `ab_product`: Get one product: price, stock, every size/color variant with its own price and stock, facts, images.
 - `ab_reviews`: Read customers' reviews and questions about a product (newest first) with the shop's answers.
+
+## RojaShop (`rojashop-mcp`, 7 tools)
+
+Unofficial read-only RojaShop beauty catalog with tax-inclusive prices, sizes and brands.
+
+- `rjs_search`: Search the public catalog with stock and sale filters.
+- `rjs_categories`: Find category and subcategory slugs in the public navigation menu.
+- `rjs_category`: Browse a public department or subcategory with availability, sale and order filters.
+- `rjs_brands`: Search the bilingual brand directory locally.
+- `rjs_brand`: Browse a brand’s product cards, including sold-out items.
+- `rjs_product`: Check the selected product’s cash offer, size, packaging and barcode.
+- `rjs_compare`: Compare the default offers and package details in input order.
 
 ## Shopino (`shopino-mcp`, 14 tools)
 
@@ -338,6 +457,16 @@ Read-only Digistyle (digistyle.com) fashion store: search, filters, product deta
 - `ds_brands`: List Digistyle brands with their code (for ds_search's brand argument); search by name.
 - `ds_filters`: Show what a Digistyle category can be filtered by: sizes, colors, top brands, price range, other attributes.
 - `ds_deals`: Find discounted Digistyle products, biggest discount first, from a category, brand or campaign.
+
+## Shixon (`shixon-mcp`, 5 tools)
+
+Unofficial read-only Shixon fashion catalog with prices, sizes, colors and similar styles.
+
+- `shi_search`: Search by keyword or browse one category with optional price and fashion filters.
+- `shi_categories`: Find category names and slugs for shi_search.
+- `shi_filters`: Find option IDs for a keyword or category.
+- `shi_product`: Inspect one product, current offer, size availability and alternate color codes.
+- `shi_similar`: List related product codes and prices.
 
 ## Divar (`divar-mcp`, 31 tools)
 
@@ -646,6 +775,71 @@ Read-only Iranian bus tickets (Safar724): trips, Toman prices, free seats, cheap
 - `bus_terminals`: List the departure and arrival terminals that have trips on a route and the companies running them.
 - `bus_trip`: Seat map summary and refund penalties of one trip: free seat numbers, seats taken by men or women.
 
+## Iran Hotel Online (`iranhotelonline-mcp`, 6 tools)
+
+Read-only Iran Hotel Online search, stay prices, facilities, transit distances and reviews.
+
+- `iho_cities`: Find city slugs and directory counts by city or province.
+- `iho_suggest`: Look up a hotel ID and city to pass to iho_search.
+- `iho_search`: Compare total stay prices in Toman for a city or look up a named hotel.
+- `iho_hotel`: Read hotel facilities, check-in hours, public address, stars and guest rating.
+- `iho_distances`: Check distances to airports, stations, metro stops and nearby streets.
+- `iho_reviews`: Read up to five posted guest ratings and excerpts without guest names.
+
+## Jajiga rentals (`jajiga-mcp`, 6 tools)
+
+Read-only Jajiga tools for Iranian rental listings, calendars, rates and guest reviews.
+
+- `jjg_places`: Find Jajiga location IDs, names and approximate rental counts.
+- `jjg_search`: List rentals in and near one location with prices, maximum guests and ratings.
+- `jjg_room`: Read capacity, amenities, policies, rates and rating details for a rental.
+- `jjg_calendar`: Read posted dates, nightly prices, minimum stays and blocks without reserving.
+- `jjg_reviews`: Read a page of guest ratings and short excerpts without author information.
+- `jjg_similar`: Find alternative rentals recommended by Jajiga for one listing.
+
+## Shab villa rentals (`shab-mcp`, 5 tools)
+
+Read-only Shab tools for Iranian villa and apartment listings, rates, rules and reviews.
+
+- `shb_places`: Find Shab city and province names and counts, including nearby destinations.
+- `shb_search`: List Shab houses for a destination with optional pool, coastal or forest filter.
+- `shb_house`: Read rules, check-in hours, capacity, facilities, displayed price and guest rating.
+- `shb_reviews`: Show up to six public reviews previewed on the property page.
+- `shb_calendar`: Show the published nightly prices and availability for one Jalali month.
+
+## Lastsecond tours (`lastsecond-mcp`, 5 tools)
+
+Read-only Lastsecond tours, destinations, departure dates, hotel packages and guest ratings.
+
+- `ls_places`: Find location IDs for a destination or departure city.
+- `ls_search`: Search tours with minimum price components and the first three departures.
+- `ls_tour`: Read the displayed tour itinerary and up to 30 Jalali departure and return labels.
+- `ls_packages`: Read hotel bundles and room-type rates for the default departure shown on a tour page.
+- `ls_hotel`: Read a hotel's address, stars, guest rating and advertised amenities.
+
+## Karnaval travel guides (`karnaval-mcp`, 7 tools)
+
+Read-only Karnaval destination guides, attractions, itineraries, hotels and vacation rentals.
+
+- `kv_search`: Search Karnaval's public index or list domestic and international suggestions.
+- `kv_guide`: Get destination counts, selected attractions and available trip plans.
+- `kv_attraction`: Read an attraction's published weekday hours, suggested visit duration and location.
+- `kv_plan`: Read the ordered stops and suggested durations in a Karnaval itinerary.
+- `kv_hotels`: Find domestic hotel suggestions by name or city, with slugs for kv_hotel.
+- `kv_hotel`: Read a hotel's address, amenities, star class, guest rating and arrival times.
+- `kv_house`: Read a rental's room and bed counts, amenities, arrival times and minimum stay.
+
+## Kojaro travel directory (`kojaro-mcp`, 6 tools)
+
+Read-only Kojaro search for Persian destination guides, sights, travel tips and visit details.
+
+- `kj_search`: Find guides by place or keyword, sorted by relevance or recency.
+- `kj_browse`: Browse the newest attractions, regional guides, trip ideas, tips or accommodation features.
+- `kj_discussed`: Read Kojaro's weekly travel discussion ranking.
+- `kj_guide`: Read the title, topics and publication dates of a Kojaro travel guide.
+- `kj_sections`: Find sections, links and published visit details.
+- `kj_related`: Find distinct internal guide links on a Kojaro article page.
+
 ## Neshan Maps (`neshan-mcp`, 11 tools)
 
 Read-only Neshan map of Iran: places, reviews, photos, routes, travel times, zones, air quality.
@@ -750,6 +944,38 @@ Read-only Darukade (darukade.com) pharmacy: products, prices, ingredients, usage
 - `dr_articles`: Search the Darukade health magazine (illnesses, supplements, skin, drugs).
 - `dr_article`: Read one Darukade magazine article as plain text, with its author, sources and the products it recommends.
 
+## Darmankade directory (`darmankade-mcp`, 6 tools)
+
+Read-only Darmankade city, specialty, physician and clinic directory for Iran.
+
+- `dm_cities`: Find a city name and its case-sensitive URL slug.
+- `dm_specialties`: List a city's specialties or filter by Persian name or Latin slug.
+- `dm_neighborhoods`: Find supported neighborhood filters for a specialty in a city.
+- `dm_doctors`: Browse public doctor cards in the site's order, with advertised status and first reported time.
+- `dm_doctor`: Read a physician profile and aggregate star histogram without patient comments.
+- `dm_centers`: Find office locations and listed weekdays.
+
+## Roobera directory (`roobera-mcp`, 7 tools)
+
+Read-only Roobera search for doctors, specialties, clinics and practice locations in Iran.
+
+- `rb_cities`: Search Roobera's city picker for slugs and province names.
+- `rb_specialties`: Find a Roobera specialty by its Persian name or Latin slug.
+- `rb_browse`: List doctors by specialty and optional city, preserving directory order.
+- `rb_doctors`: Search doctors by keyword.
+- `rb_clinics`: Find clinics and hospitals by keyword, with their listed addresses.
+- `rb_clinic`: Read a clinic's public address, specialties and attached doctors.
+- `rb_doctor`: Read a physician's public profile, practice address and aggregate ratings.
+
+## Mosbat-e Sabz (`mosbatesabz-mcp`, 4 tools)
+
+Unofficial read-only Mosbat-e Sabz product catalog with brands, package sizes and prices.
+
+- `msz_search`: Search Mosbat-e Sabz by keyword or category with optional stock, discount and price filters.
+- `msz_categories`: List matching categories and catalog counts for use in msz_search.
+- `msz_product`: Check stock, prices and brand, package size, container and manufacturer for one product.
+- `msz_compare`: Compare selected products in your order, including prices and attributes.
+
 ## Taaghche (`taaghche-mcp`, 12 tools)
 
 Unofficial read-only Taaghche: search Persian ebooks and audiobooks, compare prices, read reviews.
@@ -820,6 +1046,89 @@ Read-only Iranketab (iranketab.ir) books: search, translations compared, ratings
 - `ik_articles`: Find articles on Iranketab's blog (book reviews, author profiles, reading lists), by search or newest first.
 - `ik_article`: Read one Iranketab blog article (a book review or author essay) as plain text, with the book and author ids it links to.
 
+## Ketab.ir National Book Catalogue (`ketab-mcp`, 5 tools)
+
+Search Iran’s book bibliography, editions, contributors and publishers on Ketab.ir.
+
+- `kib_search`: Search Ketab.ir for editions, publisher names and printing years.
+- `kib_book`: Read an edition's credits, publisher UUID, subject headings and Dewey code.
+- `kib_author`: Find Ketab.ir editions credited to a contributor, including translations.
+- `kib_publisher`: Read a publishing house's catalogue name, ISBN prefixes and licence information.
+- `kib_publisher_books`: Find books attributed to the publisher using its exact catalogue name.
+
+## Gisoom Book Catalogue (`gisoom-mcp`, 6 tools)
+
+Find Persian books, national bibliographic records, related authors and publishers on Gisoom.
+
+- `gis_search`: Get title suggestions and book IDs from Gisoom's quick search widget.
+- `gis_lookup`: Find contributor, publisher or subject names and keys for gis_browse.
+- `gis_browse`: List books by contributor, publisher or subject with Iranian calendar years and prices in Toman.
+- `gis_book`: Get title, ISBNs, credit roles, language, year and page count.
+- `gis_record`: Get the national bibliography number, publication statement, notes and subjects when available.
+- `gis_related`: List other works, translations, publisher titles or similar subjects.
+
+## Ketabchi Books (`ketabchi-mcp`, 6 tools)
+
+Search Ketabchi for Persian books and compare editions, contributors and current prices in Toman.
+
+- `kch_search`: Search by keyword, person or publisher.
+- `kch_people`: Look up contributor names and person codes for kch_search.
+- `kch_publishers`: Find publisher names and codes for kch_search.
+- `kch_product`: Read one exact edition's publisher, ISBN, credits, availability and offer.
+- `kch_editions`: Compare publishers, translators, ISBNs, prices and stock for editions sharing a product page.
+- `kch_related`: Read related product suggestions for a Ketabchi product code.
+
+## Bookroom Books and Literary News (`bookroom-mcp`, 5 tools)
+
+Search Bookroom for Persian books, prices, related editions and literary news.
+
+- `brm_search`: Search the public Bookroom suggestion list and return book matches with prices in Toman.
+- `brm_book`: Get title, publisher, author, translator, Iranian publication year, ISBN and prices in Toman.
+- `brm_related`: Read Bookroom’s recommendations for this edition, excluding the current book.
+- `brm_news`: Find articles Bookroom associates with a book or its publisher.
+- `brm_article`: Read the headline, byline, publication date and brief description for a Bookroom news article.
+
+## Ketabrah Books and Audiobooks (`ketabrah-mcp`, 4 tools)
+
+Search Persian e-books and audiobooks on Ketabrah, compare editions and explore authors.
+
+- `kr_search`: Find Ketabrah e-books and audiobooks, with prices in Toman and ratings out of five.
+- `kr_book`: Get edition credits, publication year, pages or duration, rating and price in Toman.
+- `kr_author`: List books linked to a writer, translator or narrator on Ketabrah.
+- `kr_related`: Show Ketabrah’s similar editions with contributor links and prices in Toman.
+
+## Elmnet Research (`elmnet-mcp`, 5 tools)
+
+Search Persian research on Elmnet and check bibliographic records, related works and citations.
+
+- `elm_search`: Search Persian scholarly documents. lower_bound means there are more results than total.
+- `elm_topics`: Return available year and document type counts, plus related and co-occurring keywords for a Persian query.
+- `elm_record`: Get title, credited authors and publication metadata.
+- `elm_related`: Find related records from the general recommendations for an Elmnet document.
+- `elm_citation`: Get Elmnet's preformatted bibliographic reference when supplied.
+
+## Ensani Humanities Research (`ensani-mcp`, 6 tools)
+
+Search Persian humanities papers on Ensani and explore authors, subjects and journal issues.
+
+- `ens_search`: Search Persian humanities article titles and return IDs, authors, journal issues and subject tags.
+- `ens_article`: Read article metadata, DOI, subject tags and the beginning of a public abstract.
+- `ens_author`: List Ensani publications for one author, by date or view count.
+- `ens_tag`: Find articles linked to a subject tag returned by ens_article or ens_search.
+- `ens_issue`: List the articles in an Ensani journal issue and return its journal ID.
+- `ens_journal`: Read publication details and issue IDs for an Ensani journal.
+
+## Noormags Journals (`noormags-mcp`, 6 tools)
+
+Search Persian scholarship on Noormags and browse article, author, journal and issue metadata.
+
+- `nmg_suggest`: Get matching Persian search suggestions for Noormags.
+- `nmg_search`: Search the Noormags index and return articles with author, issue and journal IDs.
+- `nmg_article`: Get a Noormags article's authors, journal, page range and Jalali and Gregorian citation dates.
+- `nmg_author`: List articles displayed on a public Noormags author page.
+- `nmg_journal`: Read journal details, print and electronic ISSNs and an archive of issue IDs.
+- `nmg_issue`: List public article entries in one Noormags issue, including front matter when indexed.
+
 ## Maktabkhooneh (`maktabkhooneh-mcp`, 12 tools)
 
 Unofficial read-only Maktabkhooneh: search Persian online courses, compare prices, find free ones.
@@ -857,6 +1166,46 @@ Read-only Faradars (faradars.org) courses: search, prices, syllabus, reviews, in
 - `fr_articles`: Search Faradars Magazine (مجله فرادرس, blog.faradars.org) articles by text, category or tag, or list the newest.
 - `fr_article`: Read one Faradars Magazine article: summary points, outline, readable text, author, views and rating.
 - `fr_article_topics`: List Faradars Magazine categories or tags with their article counts, biggest first.
+
+## Sabzlearn Courses (`sabzlearn-mcp`, 5 tools)
+
+Find Sabzlearn courses and explore current prices, prerequisites, chapters and lesson outlines.
+
+- `sl_categories`: List Sabzlearn subjects with category IDs, course counts and teaching hours.
+- `sl_search`: Browse courses or filter by title, subject and price, with ratings and Toman prices.
+- `sl_course`: Get prerequisites, teacher, current price, duration, delivery and completion status.
+- `sl_chapters`: Read the chapter titles, IDs, durations and lesson counts for a Sabzlearn course.
+- `sl_lessons`: List lesson titles and durations in one Sabzlearn chapter, without media links.
+
+## Sokan Academy (`sokanacademy-mcp`, 5 tools)
+
+Search Sokan Academy and inspect public course details, chapters and lesson outlines.
+
+- `sok_search`: Get matching Sokan Academy suggestions, including courses and career paths.
+- `sok_roadmap`: Read an ordered Sokan Academy study path with milestones, electives and course slugs.
+- `sok_course`: Get a Sokan Academy course’s level, teachers, duration, archive state and successor.
+- `sok_chapters`: List chapters in syllabus order with duration, lesson count and chapter ID.
+- `sok_lessons`: List public lesson metadata in a chapter, including locks seen by signed-out visitors.
+
+## Daneshjooyar Courses (`daneshjooyar-mcp`, 5 tools)
+
+Find Daneshjooyar courses and compare prices, teachers, chapters and lesson outlines.
+
+- `dj_search`: Search Daneshjooyar suggestions for teachers, duration and catalogue price in Toman.
+- `dj_course`: Read the displayed course price in Toman, rating, duration, instructor and certificate availability.
+- `dj_chapters`: List course chapters in order with time, lesson count and ID for dj_lessons.
+- `dj_lessons`: Read the public titles and durations of lessons in one chapter.
+- `dj_teacher`: Find courses shown on an instructor’s public Daneshjooyar profile.
+
+## TopLearn Courses (`toplearn-mcp`, 5 tools)
+
+Search Persian TopLearn courses, check prices and levels, and browse instructors and lessons.
+
+- `top_suggest`: Get matching TopLearn course titles and categories for a short keyword.
+- `top_search`: Find TopLearn courses with teacher, duration, current Toman price and discount.
+- `top_course`: Inspect course price in Toman, teacher, publication status, duration, level and lesson count.
+- `top_lessons`: List public episode numbers, names and durations for a TopLearn course.
+- `top_teacher`: Browse courses shown on a public TopLearn instructor profile.
 
 ## Jobinja Jobs (`jobinja-mcp`, 10 tools)
 
@@ -969,6 +1318,27 @@ Read-only Iran jobs: IranTalent, Jobinja, Jobvision side by side. Ads, companies
 - `job_market`: Count open job ads per job category on IranTalent, Jobinja and Jobvision, one block per site.
 - `job_salary`: Compare monthly pay for a role from three sources: IranTalent's salary survey and the pay in Jobinja and Jobvision ads.
 
+## E-Estekhdam jobs (`e-estekhdam-mcp`, 5 tools)
+
+Read-only E-Estekhdam job search, requirements, benefits and public hiring announcements.
+
+- `ee_filters`: Get supported location and contract codes for ee_search.
+- `ee_search`: Search vacancies by title, employer, region and contract type.
+- `ee_job`: Read one vacancy's dates, requirements, benefits and published salary.
+- `ee_similar`: Find up to five related job ads shown on a vacancy page.
+- `ee_government`: List featured public hiring announcements with the site's status tags.
+
+## Iran Estekhdam jobs (`iranestekhdam-mcp`, 6 tools)
+
+Read-only Iran Estekhdam job search, role and city filters, vacancy details and employer profiles.
+
+- `ie_roles`: Find roles by Persian name or job family for use in ie_search.
+- `ie_cities`: Find city IDs by city or province name.
+- `ie_search`: Find vacancies by role, city and work arrangement in the site's result order.
+- `ie_job`: Read listed employment terms and the employer link for a vacancy.
+- `ie_companies`: Find employers by name with location, size and displayed vacancy count.
+- `ie_company`: Get employer details, sector and vacancy links published on the company profile.
+
 ## Ponisha Freelance (`ponisha-mcp`, 14 tools)
 
 Read-only Ponisha (ponisha.ir) freelance market: projects, bids, freelancers, skill demand.
@@ -1026,6 +1396,15 @@ Unofficial read-only metadata search of Soft98, P30Download, Downloadly and VGDL
 - `dl_search`: Search the download sites by name and return metadata (title, item page url, category, date, short summary).
 - `dl_latest`: Return the newest uploads of the download sites (soft98 has no latest listing), merged and sorted by date.
 - `dl_item`: Return the details of one download item: name, version, size, category, date, description and system requirements.
+
+## RTL-Theme (`rtltheme-mcp`, 4 tools)
+
+Read-only RTL-Theme Persian WordPress product search, prices, ratings, FAQs and release notes.
+
+- `rtl_search`: Find RTL-Theme products with Toman prices and slugs, sorted using the site's controls.
+- `rtl_product`: Read the current WordPress product description, Toman price, version and customer rating.
+- `rtl_faq`: Read the seller's published product FAQ where available.
+- `rtl_changes`: Read up to eight listed changes per recent theme or plugin version.
 
 ## Iran Cloud Status (`iran-cloud-status-mcp`, 10 tools)
 
@@ -1090,6 +1469,16 @@ Read-only 18k gold prices on Iranian sites: Milli.gold, Wallgold, Melligold, Dar
 - `gold_prices`: Compare the live 18k melted-gold price on Milli.gold, Wallgold, Melligold, Daric, Taline and Talano, in Toman per gram.
 - `gold_milli_history`: Get the Milli.gold 18k gold price series for a day, week or month, with high, low and change.
 - `gold_milli_stats`: Get Milli.gold's headline numbers: users, trades, gold traded, gold held and branches.
+
+## ArzDigital (`arzdigital-mcp`, 5 tools)
+
+Read-only ArzDigital coin rankings, Toman and USD prices, historical charts and market cap.
+
+- `azd_lookup`: Look up an exact ticker or slug across all ranks.
+- `azd_market`: Browse one rank page or find a coin within it, including USD and Toman prices and signed returns.
+- `azd_movers`: Rank gainers or losers within one page using only changes reported in the requested currency.
+- `azd_history`: Sample a coin's USD price chart, with high and low over all returned observations.
+- `azd_market_cap`: Read the reported total market cap in USD and a sampled one-month chart.
 
 ## TSETMC Tehran Stock Exchange (`tsetmc-mcp`, 8 tools)
 
@@ -1197,6 +1586,15 @@ Read-only Iran broker data from Mofid and Agah: stocks, funds, options, bonds, g
 - `br_options`: List stock-option contracts (about 1,600) with strike, expiry, moneyness, open interest and flows, or show one contract.
 - `br_rates`: Return free-market prices of currencies, crypto, coins, 18k gold, the global ounce, oil and metals, or one code's daily history.
 
+## BourseView (`bourseview-mcp`, 4 tools)
+
+Read-only BourseView Iranian market map, sector breadth, ticker comparison and daily movers.
+
+- `bv_search`: Search the BourseView catalog, ranking exact ticker matches first.
+- `bv_compare`: Compare exact tickers in input order with prices and traded values in Toman.
+- `bv_sectors`: Count rising, falling, unchanged and missing daily changes in each market group.
+- `bv_movers`: Rank symbols with a reported last price by daily return or traded value, optionally within one industry.
+
 ## Central Bank of Iran (`cbi-mcp`, 11 tools)
 
 Read-only Central Bank of Iran (cbi.ir): official FX rates, inflation, policy rates, news.
@@ -1277,6 +1675,29 @@ Read-only Varzesh3 (varzesh3.com) Iranian sports: live scores, tables, fixtures,
 - `v3_tv_schedule`: Get the live broadcast schedule (جدول پخش زنده) of sports matches for the next days, with start times and stream links.
 - `v3_league_stats`: Get a football league's season statistics: goals per match, cards per match, goal timing, streak notes and team rankings.
 
+## Football 360 (`football360-mcp`, 5 tools)
+
+Read-only Football 360 competitions, tables, fixtures, results and Persian news.
+
+- `f360_competitions`: Find Football 360 competitions with current season IDs for fixtures and tables.
+- `f360_season`: Check season dates, competition format and whether a standings table is available.
+- `f360_standings`: Read each stage's standings, points, goal difference and recent form in source order.
+- `f360_matches`: List Tehran kickoffs, newest first for finished games and earliest first otherwise.
+- `f360_news`: Get recent Football 360 headlines with publication times and article links.
+
+## Footballi (`footballi-mcp`, 8 tools)
+
+Read-only Footballi team search, squads, matches, transfers, league tables and football news.
+
+- `fti_search`: Search Footballi across teams, players, competitions, headlines and videos, limited per group.
+- `fti_team`: Look up a team's stadium, foundation year and competitions.
+- `fti_squad`: List the current squad with positions, nationalities and reported goals and assists.
+- `fti_transfers`: List recent player moves with clubs and the status reported by Footballi.
+- `fti_fixtures`: Get +03:30 ISO kickoffs with undated games last.
+- `fti_table`: Get standings by competition and group, with team IDs, goals and points.
+- `fti_news`: Get a page of Footballi headlines and video metadata, optionally for one team.
+- `fti_story`: Read an article excerpt or video summary with related headlines, without media files.
+
 ## Gamefa (`gamefa-mcp`, 13 tools)
 
 Read-only Gamefa (gamefa.com) Persian game and film site: news, scored reviews, profiles, releases.
@@ -1295,6 +1716,25 @@ Read-only Gamefa (gamefa.com) Persian game and film site: news, scored reviews, 
 - `gf_comments`: Read the public reader comments under a Gamefa article or a game/film profile, with likes and dislikes.
 - `gf_related`: List the articles Gamefa links to a game or film profile, or the games/films it shows as similar.
 
+## Vigiato (`vigiato-mcp`, 5 tools)
+
+Read-only Vigiato Persian game reviews, scores, gaming news, cinema, guides and hardware.
+
+- `vgt_sections`: List editorial sections and IDs for filtering vgt_search by topic.
+- `vgt_tags`: Find Vigiato tag IDs by game, franchise or topic name.
+- `vgt_search`: Find recent Vigiato articles by keyword, section or tag with IDs for vgt_article.
+- `vgt_reviews`: List game reviews with editorial ratings out of five and verdicts where available.
+- `vgt_article`: Read an article excerpt, publication details and optional game review score by post ID.
+
+## Zoomg (`zoomg-mcp`, 4 tools)
+
+Read-only Zoomg gaming, technology and cinema articles, reviews and discussion counts.
+
+- `zg_search`: Search Zoomg by keyword with article paths, author, summary and reading time.
+- `zg_latest`: Browse the latest gaming, review, cinema, mobile or hardware articles by section.
+- `zg_article`: Read an article excerpt, authors, dates and optional review verdict and score.
+- `zg_activity`: Get public counts of comments, likes, questions and answers for a Zoomg article.
+
 ## Filimo and Namava (`iran-vod-mcp`, 13 tools)
 
 Read-only Filimo and Namava catalogs: search, title details, episodes, new, genres, where to watch.
@@ -1312,6 +1752,25 @@ Read-only Filimo and Namava catalogs: search, title details, episodes, new, genr
 - `vod_collections`: List the curated lists vod_collection can open on Filimo and Namava: IMDb top 250, Oscar, kids, coming soon and more.
 - `vod_collection`: Show the titles of one curated list on Filimo or Namava, such as the IMDb top 250 or coming soon.
 - `vod_plans`: Show Namava's public subscription plans and prices (Filimo's prices are not available in its JSON API).
+
+## Filmnet (`filmnet-mcp`, 5 tools)
+
+Read-only Filmnet movie and series search, genres, cast, episodes and related titles.
+
+- `fn_genres`: Get Persian genre names and genre IDs to filter fn_search.
+- `fn_search`: Search Filmnet by title or browse recent films and series by genre.
+- `fn_title`: Get a Filmnet synopsis, age restriction, credits, ratings and season counts.
+- `fn_episodes`: List episode numbers, names, durations and links for a season from fn_title.
+- `fn_similar`: Find related titles recommended on a Filmnet title page.
+
+## Hashure (`hashure-mcp`, 4 tools)
+
+Read-only Hashure Persian documentary and short film search, credits, genres and collections.
+
+- `hsh_search`: Search Hashure for films grouped by title, synopsis or credits, with a limit per group.
+- `hsh_collection`: Browse documentaries or short films.
+- `hsh_genre`: Find films in one Hashure genre with paged results.
+- `hsh_movie`: Get the synopsis, year, duration in minutes, genres, language and credits for a movie.
 
 ## Aparat Videos (`aparat-mcp`, 8 tools)
 
@@ -1366,6 +1825,26 @@ Read-only Iranseda (IRIB audio): radio channels, live streams, schedules, audiob
 - `sd_program`: Get a radio program's description, broadcast time and its latest episodes.
 - `sd_episode`: Get one episode's date, description and the audio file URL of each part.
 
+## Dalfak (`dalfak-mcp`, 4 tools)
+
+Read-only Dalfak Persian video search, channels, topic lists and publication metadata.
+
+- `df_search`: Find public Dalfak videos by keyword, with IDs for df_video and channel names for df_channel.
+- `df_topic`: Browse public Dalfak topics including training, sport, comedy and science.
+- `df_channel`: List videos on a public Dalfak channel by handle.
+- `df_video`: Get title, publisher, upload time, duration, views and description without media links.
+
+## Shenoto (`shenoto-mcp`, 6 tools)
+
+Read-only Shenoto Persian podcast channels, episodes, audiobooks and categories.
+
+- `shn_search`: Search one Shenoto catalog for channels, episodes or audiobooks by keyword.
+- `shn_categories`: Find podcast categories and subcategories with IDs for shn_browse.
+- `shn_browse`: List podcast channels for one Shenoto category.
+- `shn_channel`: Return a podcast description, categories, subscribers and listen count.
+- `shn_episodes`: List a podcast's episodes with IDs for shn_album.
+- `shn_album`: Read an episode or audiobook description, duration and contributor credits.
+
 ## Cinematicket Tickets (`cinematicket-mcp`, 10 tools)
 
 Read-only Cinematicket (cinematicket.org): cinemas, films, showtimes, prices, theatre, box office.
@@ -1395,6 +1874,26 @@ Read-only Tiwall (tiwall.com) Iranian event tickets: theatre, concerts, venues, 
 - `tw_venue`: Get a venue page (address, phones, social links, followers) and its current events.
 - `tw_reviews`: Read the public rating breakdown and audience posts of an event (newest page only).
 
+## Evand events (`evand-mcp`, 5 tools)
+
+Read-only Evand event search, city filters, schedules, ticket prices and organizer listings.
+
+- `ev_cities`: Find city IDs for event searches, ranked by the site's event counts.
+- `ev_search`: Find events by topic, city, attendance format and ticket budget.
+- `ev_event`: Read the public schedule, organizer, venue, ticket prices and tier availability.
+- `ev_organizer`: Read an organizer profile and up to ten events, including past events.
+- `ev_similar`: See events recommended on the selected Evand event page.
+
+## Honarticket event listings (`honarticket-mcp`, 5 tools)
+
+Read-only Honarticket concerts, stage events, public showtimes, venues and ticket price previews.
+
+- `ht_cities`: List cities, venues and event counts in the current Honarticket index.
+- `ht_search`: Search the current event index.
+- `ht_event`: Get the event heading, date, venue address and displayed performance duration.
+- `ht_sessions`: Read performance dates, times and reported stock labels without selecting seats.
+- `ht_prices`: Read complete Toman price rows in the site's preview and flag clipped tables.
+
 ## Time.ir Calendar (`time-ir-mcp`, 13 tools)
 
 Read-only Time.ir Iranian calendar: Jalali/Gregorian/Hijri dates, holidays, events, prayer times.
@@ -1412,6 +1911,15 @@ Read-only Time.ir Iranian calendar: Jalali/Gregorian/Hijri dates, holidays, even
 - `ti_search_events`: Search all occasions (monasebat) of a Jalali year by keyword and return each match with its dates.
 - `ti_date_difference`: Count the days between two dates and give the span as Jalali years, months and days (age calculator).
 - `ti_long_weekends`: Find runs of consecutive days off in a Jalali year: official holidays joined with Fridays (optionally Thursdays).
+
+## Bahesab (`bahesab-mcp`, 4 tools)
+
+Read-only Bahesab Iranian calendar, month events, holidays, date lookup and Tehran prayer times.
+
+- `bh_today`: Read today's Jalali, Gregorian and Hijri dates as YYYY-MM-DD from Bahesab.
+- `bh_month`: Read a Jalali month, separating official holidays from regular Fridays.
+- `bh_day`: Get the Gregorian equivalent, weekday, events and holiday flag of one Jalali date.
+- `bh_tehran`: Get the currently published prayer times, sunrise and sunset for Tehran in local time.
 
 ## Iran Earthquakes (`iran-quake-mcp`, 5 tools)
 

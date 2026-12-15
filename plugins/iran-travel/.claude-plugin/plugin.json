@@ -1,6 +1,6 @@
 {
   "name": "iran-travel",
-  "description": "Everything for flights, trains, buses, hotels, villas or tours in Iran: Otaghak, Jabama, MrBilit, Flytoday, Alibaba Travel, Eghamat24 Hotels, SnappTrip Hotels and Flights, Raja Train Tickets, Iran Bus Tickets.",
+  "description": "Everything for flights, trains, buses, hotels, villas, tours or destination guides in Iran: Otaghak, Jabama, MrBilit, Flytoday, Alibaba Travel, Eghamat24 Hotels, SnappTrip Hotels and Flights, Raja Train Tickets, Iran Bus Tickets, Iran Hotel Online, Jajiga rentals, Shab villa rentals, Lastsecond tours, Karnaval travel guides, Kojaro travel directory.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -16,6 +16,12 @@
     "eghamat24",
     "snapptrip",
     "raja",
-    "iran-bus"
+    "iran-bus",
+    "iranhotelonline",
+    "jajiga",
+    "shab",
+    "lastsecond",
+    "karnaval",
+    "kojaro"
   ]
 }

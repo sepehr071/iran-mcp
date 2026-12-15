@@ -1,0 +1,27 @@
+{
+  "name": "bourseview",
+  "displayName": "BourseView",
+  "version": "0.1.0",
+  "description": "Read-only BourseView Iranian market map, sector breadth, ticker comparison and daily movers.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/bourseview-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "stocks",
+    "bourseview.com"
+  ],
+  "mcpServers": {
+    "bourseview": {
+      "command": "uvx",
+      "args": [
+        "bourseview-mcp@0.1.0"
+      ]
+    }
+  }
+}

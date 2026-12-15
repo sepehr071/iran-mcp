@@ -26,6 +26,24 @@
       "category": "food"
     },
     {
+      "name": "barjil",
+      "source": "./plugins/barjil",
+      "description": "Unofficial read-only Barjil catalog for nuts, dried fruit, sweets and gift packs.",
+      "category": "food"
+    },
+    {
+      "name": "bonmano",
+      "source": "./plugins/bonmano",
+      "description": "Unofficial read-only Bonmano catalog with coffee profiles, brewing methods, stock and prices.",
+      "category": "food"
+    },
+    {
+      "name": "papion",
+      "source": "./plugins/papion",
+      "description": "Read-only Papion Persian recipe search, ingredients, instructions, times and categories.",
+      "category": "food"
+    },
+    {
       "name": "digikala",
       "source": "./plugins/digikala",
       "description": "Unofficial read-only Digikala: search products, compare sellers, price history, reviews, deals.",
@@ -86,6 +104,54 @@
       "category": "shopping"
     },
     {
+      "name": "19kala",
+      "source": "./plugins/19kala",
+      "description": "Unofficial read-only 19Kala device catalog with prices, availability and specifications.",
+      "category": "shopping"
+    },
+    {
+      "name": "gooshishop",
+      "source": "./plugins/gooshishop",
+      "description": "Unofficial read-only GooshiShop catalog with phone prices, specifications and available variants.",
+      "category": "shopping"
+    },
+    {
+      "name": "lipak",
+      "source": "./plugins/lipak",
+      "description": "Unofficial read-only Lipak catalog with electronics prices, variants, specs and alternatives.",
+      "category": "shopping"
+    },
+    {
+      "name": "technosun",
+      "source": "./plugins/technosun",
+      "description": "Unofficial read-only TechnoSun catalog with retail prices, specifications and comparisons.",
+      "category": "shopping"
+    },
+    {
+      "name": "entekhabcenter",
+      "source": "./plugins/entekhabcenter",
+      "description": "Unofficial read-only Entekhab Center appliance catalog with prices and product specifications.",
+      "category": "shopping"
+    },
+    {
+      "name": "abzarmart",
+      "source": "./plugins/abzarmart",
+      "description": "Unofficial read-only AbzarMart catalog for power tools, hardware, models and prices.",
+      "category": "shopping"
+    },
+    {
+      "name": "abzarreza",
+      "source": "./plugins/abzarreza",
+      "description": "Unofficial read-only Abzar Reza catalog for hardware, tools, stock and price comparisons.",
+      "category": "shopping"
+    },
+    {
+      "name": "golsetan",
+      "source": "./plugins/golsetan",
+      "description": "Unofficial read-only Golsetan catalog for flowers, gifts, prices and delivery windows.",
+      "category": "shopping"
+    },
+    {
       "name": "khanoumi",
       "source": "./plugins/khanoumi",
       "description": "Unofficial read-only Khanoumi: search cosmetics and skin care, compare prices, shades, reviews.",
@@ -95,6 +161,12 @@
       "name": "asalbanoo",
       "source": "./plugins/asalbanoo",
       "description": "Unofficial read-only Asal Banoo: search cosmetics and skin care, compare prices, sizes, deals.",
+      "category": "beauty"
+    },
+    {
+      "name": "rojashop",
+      "source": "./plugins/rojashop",
+      "description": "Unofficial read-only RojaShop beauty catalog with tax-inclusive prices, sizes and brands.",
       "category": "beauty"
     },
     {
@@ -113,6 +185,12 @@
       "name": "digistyle",
       "source": "./plugins/digistyle",
       "description": "Read-only Digistyle (digistyle.com) fashion store: search, filters, product details, brands, deals.",
+      "category": "fashion"
+    },
+    {
+      "name": "shixon",
+      "source": "./plugins/shixon",
+      "description": "Unofficial read-only Shixon fashion catalog with prices, sizes, colors and similar styles.",
       "category": "fashion"
     },
     {
@@ -212,6 +290,42 @@
       "category": "travel"
     },
     {
+      "name": "iranhotelonline",
+      "source": "./plugins/iranhotelonline",
+      "description": "Read-only Iran Hotel Online search, stay prices, facilities, transit distances and reviews.",
+      "category": "travel"
+    },
+    {
+      "name": "jajiga",
+      "source": "./plugins/jajiga",
+      "description": "Read-only Jajiga tools for Iranian rental listings, calendars, rates and guest reviews.",
+      "category": "travel"
+    },
+    {
+      "name": "shab",
+      "source": "./plugins/shab",
+      "description": "Read-only Shab tools for Iranian villa and apartment listings, rates, rules and reviews.",
+      "category": "travel"
+    },
+    {
+      "name": "lastsecond",
+      "source": "./plugins/lastsecond",
+      "description": "Read-only Lastsecond tours, destinations, departure dates, hotel packages and guest ratings.",
+      "category": "travel"
+    },
+    {
+      "name": "karnaval",
+      "source": "./plugins/karnaval",
+      "description": "Read-only Karnaval destination guides, attractions, itineraries, hotels and vacation rentals.",
+      "category": "travel"
+    },
+    {
+      "name": "kojaro",
+      "source": "./plugins/kojaro",
+      "description": "Read-only Kojaro search for Persian destination guides, sights, travel tips and visit details.",
+      "category": "travel"
+    },
+    {
       "name": "neshan",
       "source": "./plugins/neshan",
       "description": "Read-only Neshan map of Iran: places, reviews, photos, routes, travel times, zones, air quality.",
@@ -254,6 +368,24 @@
       "category": "health"
     },
     {
+      "name": "darmankade",
+      "source": "./plugins/darmankade",
+      "description": "Read-only Darmankade city, specialty, physician and clinic directory for Iran.",
+      "category": "health"
+    },
+    {
+      "name": "roobera",
+      "source": "./plugins/roobera",
+      "description": "Read-only Roobera search for doctors, specialties, clinics and practice locations in Iran.",
+      "category": "health"
+    },
+    {
+      "name": "mosbatesabz",
+      "source": "./plugins/mosbatesabz",
+      "description": "Unofficial read-only Mosbat-e Sabz product catalog with brands, package sizes and prices.",
+      "category": "health"
+    },
+    {
       "name": "taaghche",
       "source": "./plugins/taaghche",
       "description": "Unofficial read-only Taaghche: search Persian ebooks and audiobooks, compare prices, read reviews.",
@@ -278,6 +410,54 @@
       "category": "books"
     },
     {
+      "name": "ketab",
+      "source": "./plugins/ketab",
+      "description": "Search Iran’s book bibliography, editions, contributors and publishers on Ketab.ir.",
+      "category": "books"
+    },
+    {
+      "name": "gisoom",
+      "source": "./plugins/gisoom",
+      "description": "Find Persian books, national bibliographic records, related authors and publishers on Gisoom.",
+      "category": "books"
+    },
+    {
+      "name": "ketabchi",
+      "source": "./plugins/ketabchi",
+      "description": "Search Ketabchi for Persian books and compare editions, contributors and current prices in Toman.",
+      "category": "books"
+    },
+    {
+      "name": "bookroom",
+      "source": "./plugins/bookroom",
+      "description": "Search Bookroom for Persian books, prices, related editions and literary news.",
+      "category": "books"
+    },
+    {
+      "name": "ketabrah",
+      "source": "./plugins/ketabrah",
+      "description": "Search Persian e-books and audiobooks on Ketabrah, compare editions and explore authors.",
+      "category": "books"
+    },
+    {
+      "name": "elmnet",
+      "source": "./plugins/elmnet",
+      "description": "Search Persian research on Elmnet and check bibliographic records, related works and citations.",
+      "category": "research"
+    },
+    {
+      "name": "ensani",
+      "source": "./plugins/ensani",
+      "description": "Search Persian humanities papers on Ensani and explore authors, subjects and journal issues.",
+      "category": "research"
+    },
+    {
+      "name": "noormags",
+      "source": "./plugins/noormags",
+      "description": "Search Persian scholarship on Noormags and browse article, author, journal and issue metadata.",
+      "category": "research"
+    },
+    {
       "name": "maktabkhooneh",
       "source": "./plugins/maktabkhooneh",
       "description": "Unofficial read-only Maktabkhooneh: search Persian online courses, compare prices, find free ones.",
@@ -287,6 +467,30 @@
       "name": "faradars",
       "source": "./plugins/faradars",
       "description": "Read-only Faradars (faradars.org) courses: search, prices, syllabus, reviews, instructors, magazine.",
+      "category": "learning"
+    },
+    {
+      "name": "sabzlearn",
+      "source": "./plugins/sabzlearn",
+      "description": "Find Sabzlearn courses and explore current prices, prerequisites, chapters and lesson outlines.",
+      "category": "learning"
+    },
+    {
+      "name": "sokanacademy",
+      "source": "./plugins/sokanacademy",
+      "description": "Search Sokan Academy and inspect public course details, chapters and lesson outlines.",
+      "category": "learning"
+    },
+    {
+      "name": "daneshjooyar",
+      "source": "./plugins/daneshjooyar",
+      "description": "Find Daneshjooyar courses and compare prices, teachers, chapters and lesson outlines.",
+      "category": "learning"
+    },
+    {
+      "name": "toplearn",
+      "source": "./plugins/toplearn",
+      "description": "Search Persian TopLearn courses, check prices and levels, and browse instructors and lessons.",
       "category": "learning"
     },
     {
@@ -320,6 +524,18 @@
       "category": "jobs"
     },
     {
+      "name": "e-estekhdam",
+      "source": "./plugins/e-estekhdam",
+      "description": "Read-only E-Estekhdam job search, requirements, benefits and public hiring announcements.",
+      "category": "jobs"
+    },
+    {
+      "name": "iranestekhdam",
+      "source": "./plugins/iranestekhdam",
+      "description": "Read-only Iran Estekhdam job search, role and city filters, vacancy details and employer profiles.",
+      "category": "jobs"
+    },
+    {
       "name": "ponisha",
       "source": "./plugins/ponisha",
       "description": "Read-only Ponisha (ponisha.ir) freelance market: projects, bids, freelancers, skill demand.",
@@ -341,6 +557,12 @@
       "name": "iran-downloads",
       "source": "./plugins/iran-downloads",
       "description": "Unofficial read-only metadata search of Soft98, P30Download, Downloadly and VGDL. Links only.",
+      "category": "software"
+    },
+    {
+      "name": "rtltheme",
+      "source": "./plugins/rtltheme",
+      "description": "Read-only RTL-Theme Persian WordPress product search, prices, ratings, FAQs and release notes.",
       "category": "software"
     },
     {
@@ -371,6 +593,12 @@
       "name": "iran-gold",
       "source": "./plugins/iran-gold",
       "description": "Read-only 18k gold prices on Iranian sites: Milli.gold, Wallgold, Melligold, Daric, Taline, Talano.",
+      "category": "prices"
+    },
+    {
+      "name": "arzdigital",
+      "source": "./plugins/arzdigital",
+      "description": "Read-only ArzDigital coin rankings, Toman and USD prices, historical charts and market cap.",
       "category": "prices"
     },
     {
@@ -410,6 +638,12 @@
       "category": "stocks"
     },
     {
+      "name": "bourseview",
+      "source": "./plugins/bourseview",
+      "description": "Read-only BourseView Iranian market map, sector breadth, ticker comparison and daily movers.",
+      "category": "stocks"
+    },
+    {
       "name": "cbi",
       "source": "./plugins/cbi",
       "description": "Read-only Central Bank of Iran (cbi.ir): official FX rates, inflation, policy rates, news.",
@@ -440,15 +674,51 @@
       "category": "sports"
     },
     {
+      "name": "football360",
+      "source": "./plugins/football360",
+      "description": "Read-only Football 360 competitions, tables, fixtures, results and Persian news.",
+      "category": "sports"
+    },
+    {
+      "name": "footballi",
+      "source": "./plugins/footballi",
+      "description": "Read-only Footballi team search, squads, matches, transfers, league tables and football news.",
+      "category": "sports"
+    },
+    {
       "name": "gamefa",
       "source": "./plugins/gamefa",
       "description": "Read-only Gamefa (gamefa.com) Persian game and film site: news, scored reviews, profiles, releases.",
       "category": "entertainment"
     },
     {
+      "name": "vigiato",
+      "source": "./plugins/vigiato",
+      "description": "Read-only Vigiato Persian game reviews, scores, gaming news, cinema, guides and hardware.",
+      "category": "entertainment"
+    },
+    {
+      "name": "zoomg",
+      "source": "./plugins/zoomg",
+      "description": "Read-only Zoomg gaming, technology and cinema articles, reviews and discussion counts.",
+      "category": "entertainment"
+    },
+    {
       "name": "iran-vod",
       "source": "./plugins/iran-vod",
       "description": "Read-only Filimo and Namava catalogs: search, title details, episodes, new, genres, where to watch.",
+      "category": "video"
+    },
+    {
+      "name": "filmnet",
+      "source": "./plugins/filmnet",
+      "description": "Read-only Filmnet movie and series search, genres, cast, episodes and related titles.",
+      "category": "video"
+    },
+    {
+      "name": "hashure",
+      "source": "./plugins/hashure",
+      "description": "Read-only Hashure Persian documentary and short film search, credits, genres and collections.",
       "category": "video"
     },
     {
@@ -476,6 +746,18 @@
       "category": "media"
     },
     {
+      "name": "dalfak",
+      "source": "./plugins/dalfak",
+      "description": "Read-only Dalfak Persian video search, channels, topic lists and publication metadata.",
+      "category": "media"
+    },
+    {
+      "name": "shenoto",
+      "source": "./plugins/shenoto",
+      "description": "Read-only Shenoto Persian podcast channels, episodes, audiobooks and categories.",
+      "category": "media"
+    },
+    {
       "name": "cinematicket",
       "source": "./plugins/cinematicket",
       "description": "Read-only Cinematicket (cinematicket.org): cinemas, films, showtimes, prices, theatre, box office.",
@@ -488,9 +770,27 @@
       "category": "events"
     },
     {
+      "name": "evand",
+      "source": "./plugins/evand",
+      "description": "Read-only Evand event search, city filters, schedules, ticket prices and organizer listings.",
+      "category": "events"
+    },
+    {
+      "name": "honarticket",
+      "source": "./plugins/honarticket",
+      "description": "Read-only Honarticket concerts, stage events, public showtimes, venues and ticket price previews.",
+      "category": "events"
+    },
+    {
       "name": "time-ir",
       "source": "./plugins/time-ir",
       "description": "Read-only Time.ir Iranian calendar: Jalali/Gregorian/Hijri dates, holidays, events, prayer times.",
+      "category": "calendar"
+    },
+    {
+      "name": "bahesab",
+      "source": "./plugins/bahesab",
+      "description": "Read-only Bahesab Iranian calendar, month events, holidays, date lookup and Tehran prayer times.",
       "category": "calendar"
     },
     {
@@ -592,31 +892,31 @@
     {
       "name": "iran-all",
       "source": "./plugins/iran-all",
-      "description": "All 94 Iranian site servers that need no setup, in one install.",
+      "description": "All 144 Iranian site servers that need no setup, in one install.",
       "category": "bundle"
     },
     {
       "name": "iran-food",
       "source": "./plugins/iran-food",
-      "description": "Everything for food or groceries delivered in Iran: Snappfood & SnappMarket, Okala, Tapsi Food.",
+      "description": "Everything for recipes, food, coffee or groceries in Iran: Snappfood & SnappMarket, Okala, Tapsi Food, Barjil, Bonmano, Sarashpaz Papion.",
       "category": "bundle"
     },
     {
       "name": "iran-shopping",
       "source": "./plugins/iran-shopping",
-      "description": "Everything for electronics, appliances or other goods in Iran: Digikala, Technolife, MasterKala, Baneh, Torob, Basalam, Emalls Price Comparison, Mobile.ir Phones, Zoomit Products, Snapp! Shop, Pasavard.",
+      "description": "Everything for electronics, appliances or other goods in Iran: Digikala, Technolife, MasterKala, Baneh, Torob, Basalam, Emalls Price Comparison, Mobile.ir Phones, Zoomit Products, Snapp! Shop, 19Kala, GooshiShop, Lipak, TechnoSun, Entekhab Center, AbzarMart, Abzar Reza, Golsetan, Pasavard.",
       "category": "bundle"
     },
     {
       "name": "iran-beauty",
       "source": "./plugins/iran-beauty",
-      "description": "Everything for cosmetics, skin and hair care or perfume in Iran: Khanoumi, Asal Banoo.",
+      "description": "Everything for cosmetics, skin and hair care or perfume in Iran: Khanoumi, Asal Banoo, RojaShop.",
       "category": "bundle"
     },
     {
       "name": "iran-fashion",
       "source": "./plugins/iran-fashion",
-      "description": "Everything for clothes, shoes or bags in Iran: Shopino, Banimode, Digistyle Fashion.",
+      "description": "Everything for clothes, shoes or bags in Iran: Shopino, Banimode, Digistyle Fashion, Shixon.",
       "category": "bundle"
     },
     {
@@ -634,7 +934,7 @@
     {
       "name": "iran-travel",
       "source": "./plugins/iran-travel",
-      "description": "Everything for flights, trains, buses, hotels, villas or tours in Iran: Otaghak, Jabama, MrBilit, Flytoday, Alibaba Travel, Eghamat24 Hotels, SnappTrip Hotels and Flights, Raja Train Tickets, Iran Bus Tickets.",
+      "description": "Everything for flights, trains, buses, hotels, villas, tours or destination guides in Iran: Otaghak, Jabama, MrBilit, Flytoday, Alibaba Travel, Eghamat24 Hotels, SnappTrip Hotels and Flights, Raja Train Tickets, Iran Bus Tickets, Iran Hotel Online, Jajiga rentals, Shab villa rentals, Lastsecond tours, Karnaval travel guides, Kojaro travel directory.",
       "category": "bundle"
     },
     {
@@ -646,25 +946,31 @@
     {
       "name": "iran-health",
       "source": "./plugins/iran-health",
-      "description": "Everything for doctors, clinics, labs, appointments or pharmacy products in Iran: Paziresh24, Doctoreto, ExirYab, Darukade Pharmacy.",
+      "description": "Everything for doctors, clinics, labs, appointments or pharmacy products in Iran: Paziresh24, Doctoreto, ExirYab, Darukade Pharmacy, Darmankade directory, Roobera directory, Mosbat-e Sabz.",
       "category": "bundle"
     },
     {
       "name": "iran-books",
       "source": "./plugins/iran-books",
-      "description": "Everything for ebooks, audiobooks or printed books in Iran: Taaghche, Fidibo, 30book, Iranketab Books.",
+      "description": "Everything for ebooks, audiobooks or printed books in Iran: Taaghche, Fidibo, 30book, Iranketab Books, Ketab.ir National Book Catalogue, Gisoom Book Catalogue, Ketabchi Books, Bookroom Books and Literary News, Ketabrah Books and Audiobooks.",
+      "category": "bundle"
+    },
+    {
+      "name": "iran-research",
+      "source": "./plugins/iran-research",
+      "description": "Everything for academic papers, journal issues, conference records or citation metadata in Iran: Elmnet Research, Ensani Humanities Research, Noormags Journals.",
       "category": "bundle"
     },
     {
       "name": "iran-learning",
       "source": "./plugins/iran-learning",
-      "description": "Everything for online courses, lessons or certificates in Iran: Maktabkhooneh, Faradars Courses.",
+      "description": "Everything for online courses, lessons or certificates in Iran: Maktabkhooneh, Faradars Courses, Sabzlearn Courses, Sokan Academy, Daneshjooyar Courses, TopLearn Courses.",
       "category": "bundle"
     },
     {
       "name": "iran-jobs-bundle",
       "source": "./plugins/iran-jobs-bundle",
-      "description": "Everything for job ads, employers or salaries in Iran: Jobinja Jobs, Jobvision Jobs, IranTalent Jobs, Quera, Iran Jobs (IranTalent + Jobinja + Jobvision).",
+      "description": "Everything for job ads, employers or salaries in Iran: Jobinja Jobs, Jobvision Jobs, IranTalent Jobs, Quera, Iran Jobs (IranTalent + Jobinja + Jobvision), E-Estekhdam jobs, Iran Estekhdam jobs.",
       "category": "bundle"
     },
     {
@@ -676,19 +982,19 @@
     {
       "name": "iran-software",
       "source": "./plugins/iran-software",
-      "description": "Everything for Android apps or software and game download listings in Iran: Iran Apps, Iran Software Downloads.",
+      "description": "Everything for Android apps, WordPress themes and plugins, or software and game listings in Iran: Iran Apps, Iran Software Downloads, RTL-Theme.",
       "category": "bundle"
     },
     {
       "name": "iran-prices",
       "source": "./plugins/iran-prices",
-      "description": "Everything for live gold, coin, currency or crypto prices in Iran: TGJU Prices, Iran Crypto Exchanges, Milli.gold Prices, Iran Gold Prices.",
+      "description": "Everything for live gold, coin, currency or crypto prices in Iran: TGJU Prices, Iran Crypto Exchanges, Milli.gold Prices, Iran Gold Prices, ArzDigital.",
       "category": "bundle"
     },
     {
       "name": "iran-stocks",
       "source": "./plugins/iran-stocks",
-      "description": "Everything for stock exchange quotes, company filings, funds, bonds or commodity exchange trades in Iran: TSETMC Tehran Stock Exchange, Codal (کدال) Disclosures, Iran Fara Bourse, Fipiran Funds, Iran Mercantile Exchange, Iran Brokers Market Data.",
+      "description": "Everything for stock exchange quotes, company filings, funds, bonds or commodity exchange trades in Iran: TSETMC Tehran Stock Exchange, Codal (کدال) Disclosures, Iran Fara Bourse, Fipiran Funds, Iran Mercantile Exchange, Iran Brokers Market Data, BourseView.",
       "category": "bundle"
     },
     {
@@ -704,15 +1010,39 @@
       "category": "bundle"
     },
     {
+      "name": "iran-sports",
+      "source": "./plugins/iran-sports",
+      "description": "Everything for live scores, league tables, fixtures or sports news in Iran: Varzesh3 Sports, Football 360, Footballi.",
+      "category": "bundle"
+    },
+    {
+      "name": "iran-entertainment",
+      "source": "./plugins/iran-entertainment",
+      "description": "Everything for game and film news, reviews or release dates in Iran: Gamefa, Vigiato, Zoomg.",
+      "category": "bundle"
+    },
+    {
+      "name": "iran-video",
+      "source": "./plugins/iran-video",
+      "description": "Everything for films, series, documentaries, episode details or streaming availability in Iran: Filimo and Namava, Filmnet, Hashure.",
+      "category": "bundle"
+    },
+    {
       "name": "iran-media",
       "source": "./plugins/iran-media",
-      "description": "Everything for online videos, TV channels and schedules or radio and audio archives in Iran: Aparat Videos, Namasha Videos, Telewebion TV, Iranseda Radio Archive.",
+      "description": "Everything for online videos, TV schedules, podcasts, audiobooks or radio archives in Iran: Aparat Videos, Namasha Videos, Telewebion TV, Iranseda Radio Archive, Dalfak, Shenoto.",
       "category": "bundle"
     },
     {
       "name": "iran-events",
       "source": "./plugins/iran-events",
-      "description": "Everything for cinema showtimes or theatre, concert and event tickets in Iran: Cinematicket Tickets, Tiwall Events.",
+      "description": "Everything for cinema showtimes or theatre, concert and event tickets in Iran: Cinematicket Tickets, Tiwall Events, Evand events, Honarticket event listings.",
+      "category": "bundle"
+    },
+    {
+      "name": "iran-calendar",
+      "source": "./plugins/iran-calendar",
+      "description": "Everything for Jalali, Gregorian or Hijri dates, holidays or prayer times in Iran: Time.ir Calendar, Bahesab.",
       "category": "bundle"
     },
     {

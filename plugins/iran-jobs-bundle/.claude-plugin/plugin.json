@@ -1,6 +1,6 @@
 {
   "name": "iran-jobs-bundle",
-  "description": "Everything for job ads, employers or salaries in Iran: Jobinja Jobs, Jobvision Jobs, IranTalent Jobs, Quera, Iran Jobs (IranTalent + Jobinja + Jobvision).",
+  "description": "Everything for job ads, employers or salaries in Iran: Jobinja Jobs, Jobvision Jobs, IranTalent Jobs, Quera, Iran Jobs (IranTalent + Jobinja + Jobvision), E-Estekhdam jobs, Iran Estekhdam jobs.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -12,6 +12,8 @@
     "jobvision",
     "irantalent",
     "quera",
-    "iran-jobs"
+    "iran-jobs",
+    "e-estekhdam",
+    "iranestekhdam"
   ]
 }

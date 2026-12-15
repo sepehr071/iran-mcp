@@ -1,6 +1,6 @@
 ---
 name: okala
-description: "Unofficial read-only Okala: grocery stores that deliver to you, compare prices across stores. Use when the user asks about Okala (okala.com) or wants food or groceries delivered in Iran."
+description: "Unofficial read-only Okala: grocery stores that deliver to you, compare prices across stores. Use when the user asks about Okala (okala.com) or wants recipes, food, coffee or groceries in Iran."
 ---
 
 # Okala

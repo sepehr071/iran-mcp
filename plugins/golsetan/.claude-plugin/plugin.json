@@ -1,0 +1,27 @@
+{
+  "name": "golsetan",
+  "displayName": "Golsetan",
+  "version": "0.1.0",
+  "description": "Unofficial read-only Golsetan catalog for flowers, gifts, prices and delivery windows.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/golsetan-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "shopping",
+    "golsetan.com"
+  ],
+  "mcpServers": {
+    "golsetan": {
+      "command": "uvx",
+      "args": [
+        "golsetan-mcp@0.1.0"
+      ]
+    }
+  }
+}

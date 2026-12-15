@@ -1,0 +1,27 @@
+{
+  "name": "gisoom",
+  "displayName": "Gisoom Book Catalogue",
+  "version": "0.1.0",
+  "description": "Find Persian books, national bibliographic records, related authors and publishers on Gisoom.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/gisoom-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "books",
+    "gisoom.com"
+  ],
+  "mcpServers": {
+    "gisoom": {
+      "command": "uvx",
+      "args": [
+        "gisoom-mcp@0.1.0"
+      ]
+    }
+  }
+}

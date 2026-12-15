@@ -1,0 +1,27 @@
+{
+  "name": "dalfak",
+  "displayName": "Dalfak",
+  "version": "0.1.0",
+  "description": "Read-only Dalfak Persian video search, channels, topic lists and publication metadata.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/dalfak-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "media",
+    "dalfak.com"
+  ],
+  "mcpServers": {
+    "dalfak": {
+      "command": "uvx",
+      "args": [
+        "dalfak-mcp@0.1.0"
+      ]
+    }
+  }
+}

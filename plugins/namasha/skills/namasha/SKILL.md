@@ -1,6 +1,6 @@
 ---
 name: namasha
-description: "Read-only Namasha (namasha.com) Iranian video platform: search, videos, channels, categories. Use when the user asks about Namasha Videos (namasha.com) or wants online videos, TV channels and schedules or radio and audio archives in Iran."
+description: "Read-only Namasha (namasha.com) Iranian video platform: search, videos, channels, categories. Use when the user asks about Namasha Videos (namasha.com) or wants online videos, TV schedules, podcasts, audiobooks or radio archives in Iran."
 ---
 
 # Namasha Videos

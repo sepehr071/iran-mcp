@@ -1,0 +1,27 @@
+{
+  "name": "shab",
+  "displayName": "Shab villa rentals",
+  "version": "0.1.0",
+  "description": "Read-only Shab tools for Iranian villa and apartment listings, rates, rules and reviews.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/shab-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "travel",
+    "shab.ir"
+  ],
+  "mcpServers": {
+    "shab": {
+      "command": "uvx",
+      "args": [
+        "shab-mcp@0.1.0"
+      ]
+    }
+  }
+}

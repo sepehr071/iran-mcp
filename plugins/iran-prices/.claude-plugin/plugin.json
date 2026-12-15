@@ -1,6 +1,6 @@
 {
   "name": "iran-prices",
-  "description": "Everything for live gold, coin, currency or crypto prices in Iran: TGJU Prices, Iran Crypto Exchanges, Milli.gold Prices, Iran Gold Prices.",
+  "description": "Everything for live gold, coin, currency or crypto prices in Iran: TGJU Prices, Iran Crypto Exchanges, Milli.gold Prices, Iran Gold Prices, ArzDigital.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -11,6 +11,7 @@
     "tgju",
     "iran-crypto",
     "milligold",
-    "iran-gold"
+    "iran-gold",
+    "arzdigital"
   ]
 }

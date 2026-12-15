@@ -1,0 +1,27 @@
+{
+  "name": "rtltheme",
+  "displayName": "RTL-Theme",
+  "version": "0.1.0",
+  "description": "Read-only RTL-Theme Persian WordPress product search, prices, ratings, FAQs and release notes.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/rtltheme-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "software",
+    "rtl-theme.com"
+  ],
+  "mcpServers": {
+    "rtltheme": {
+      "command": "uvx",
+      "args": [
+        "rtltheme-mcp@0.1.0"
+      ]
+    }
+  }
+}

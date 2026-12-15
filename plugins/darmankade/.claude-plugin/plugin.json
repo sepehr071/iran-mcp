@@ -1,0 +1,27 @@
+{
+  "name": "darmankade",
+  "displayName": "Darmankade directory",
+  "version": "0.1.0",
+  "description": "Read-only Darmankade city, specialty, physician and clinic directory for Iran.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/darmankade-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "health",
+    "darmankade.com"
+  ],
+  "mcpServers": {
+    "darmankade": {
+      "command": "uvx",
+      "args": [
+        "darmankade-mcp@0.1.0"
+      ]
+    }
+  }
+}

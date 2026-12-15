@@ -1,0 +1,27 @@
+{
+  "name": "lastsecond",
+  "displayName": "Lastsecond tours",
+  "version": "0.1.0",
+  "description": "Read-only Lastsecond tours, destinations, departure dates, hotel packages and guest ratings.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/lastsecond-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "travel",
+    "lastsecond.ir"
+  ],
+  "mcpServers": {
+    "lastsecond": {
+      "command": "uvx",
+      "args": [
+        "lastsecond-mcp@0.1.0"
+      ]
+    }
+  }
+}

@@ -1,6 +1,6 @@
 ---
 name: iranseda
-description: "Read-only Iranseda (IRIB audio): radio channels, live streams, schedules, audiobooks, music, Quran. Use when the user asks about Iranseda Radio Archive (iranseda.ir) or wants online videos, TV channels and schedules or radio and audio archives in Iran."
+description: "Read-only Iranseda (IRIB audio): radio channels, live streams, schedules, audiobooks, music, Quran. Use when the user asks about Iranseda Radio Archive (iranseda.ir) or wants online videos, TV schedules, podcasts, audiobooks or radio archives in Iran."
 ---
 
 # Iranseda Radio Archive

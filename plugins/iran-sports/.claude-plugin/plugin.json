@@ -1,0 +1,15 @@
+{
+  "name": "iran-sports",
+  "description": "Everything for live scores, league tables, fixtures or sports news in Iran: Varzesh3 Sports, Football 360, Footballi.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "dependencies": [
+    "varzesh3",
+    "football360",
+    "footballi"
+  ]
+}

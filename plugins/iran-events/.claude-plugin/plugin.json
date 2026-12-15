@@ -1,6 +1,6 @@
 {
   "name": "iran-events",
-  "description": "Everything for cinema showtimes or theatre, concert and event tickets in Iran: Cinematicket Tickets, Tiwall Events.",
+  "description": "Everything for cinema showtimes or theatre, concert and event tickets in Iran: Cinematicket Tickets, Tiwall Events, Evand events, Honarticket event listings.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -9,6 +9,8 @@
   "homepage": "https://github.com/sepehr071/iran-mcp",
   "dependencies": [
     "cinematicket",
-    "tiwall"
+    "tiwall",
+    "evand",
+    "honarticket"
   ]
 }

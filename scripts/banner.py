@@ -1,10 +1,10 @@
 """Draw assets/banner.svg (English) and assets/banner.fa.svg (Persian) in a frosted-glass style.
 
-Also assets/release-<RELEASE>.svg and assets/release-<RELEASE>.fa.svg, the README's "What's new" banner (edit RELEASE and HIGHLIGHTS).
+For the README's release banners, update RELEASE, RELEASE_TOTALS and HIGHLIGHTS together at each release.
 
 Also assets/donate.svg and assets/donate.fa.svg, the README's Support banner linking to PayPing.
 
-Counts come from servers.json, so run scripts/catalog.py first:  python scripts/banner.py
+Live banner counts come from servers.json. Run scripts/catalog.py before scripts/banner.py.
 
 Also writes assets/social.svg (1280x640) for GitHub's social preview, which needs a PNG:
   chrome --headless=new --hide-scrollbars --window-size=1280,640 --screenshot=assets/social.png assets/social.svg
@@ -32,7 +32,7 @@ GROUPS = [
     ("Travel &amp; maps", "سفر و نقشه", {"travel", "maps"}, "#6aa0ff"),
     ("Doctors &amp; clinics", "پزشک و درمان", {"health"}, "#7ee08a"),
     # the banner fits 3 rows of 2 tiles, so public-data categories share one tile
-    ("Jobs, news &amp; data", "کار، خبر و داده", {"books", "learning", "jobs", "freelance", "software", "cloud", "prices", "stocks", "economy", "news", "sports", "entertainment", "video", "calendar", "quakes", "law", "tax", "insurance", "companies", "media", "events", "weather", "reference", "literature", "community"}, "#ffc23d"),
+    ("Jobs, news &amp; data", "کار، خبر و داده", {"books", "research", "learning", "jobs", "freelance", "software", "cloud", "prices", "stocks", "economy", "news", "sports", "entertainment", "video", "calendar", "quakes", "law", "tax", "insurance", "companies", "media", "events", "weather", "reference", "literature", "community"}, "#ffc23d"),
     ("Your own accounts", f"حساب{ZWNJ}های شخصی", {"business", "messaging", "crypto"}, "#b88cff"),
 ]
 
@@ -155,6 +155,8 @@ def banner(fa: bool, catalog: list, h: int = H) -> str:
 # Release banner: version and the changelog's headline numbers, updated by hand each release.
 # (figure, Persian figure, English line, Persian line, colour)
 RELEASE = "v2.6"
+# Preserve the figures on the tagged release when the live catalog grows.
+RELEASE_TOTALS = (97, 1168, 93)  # servers, tools, read-only
 HIGHLIGHTS = [
     ("+1", "+۱", "new server", "سرور تازه", "#2fe0cf"),
     ("+18", "+۱۸", "Ganjoor tools", "ابزار گنجور", "#ffc23d"),
@@ -164,8 +166,7 @@ HIGHLIGHTS = [
 
 
 def release(fa: bool, catalog: list, h: int = H) -> str:
-    servers, tools = len(catalog), sum(s["tool_count"] for s in catalog)
-    read_only = sum(s["read_only"] for s in catalog)
+    servers, tools, read_only = RELEASE_TOTALS
     card_x, panel_x = (650, 40) if fa else (40, 670)
     if fa:
         anchor, tx, font = "end", card_x + 590 - 44, PERSIAN
@@ -286,8 +287,7 @@ def embed_fonts(svg: str) -> str:
     faces = []
     for weight, style in WEIGHTS.items():
         font = TTFont(ROOT / "assets" / "fonts" / f"Vazirmatn-{style}.woff2", recalcTimestamp=False)  # stable bytes
-        opts = subset.Options()
-        opts.flavor, opts.layout_features, opts.hinting = "woff2", ["*"], False  # keep Persian joining forms
+        opts = subset.Options(flavor="woff2", layout_features=["*"], hinting=False)  # keep Persian joining forms
         sub = subset.Subsetter(opts)
         sub.populate(text=text)
         sub.subset(font)

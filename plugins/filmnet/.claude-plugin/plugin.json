@@ -1,0 +1,27 @@
+{
+  "name": "filmnet",
+  "displayName": "Filmnet",
+  "version": "0.1.0",
+  "description": "Read-only Filmnet movie and series search, genres, cast, episodes and related titles.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/filmnet-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "video",
+    "filmnet.ir"
+  ],
+  "mcpServers": {
+    "filmnet": {
+      "command": "uvx",
+      "args": [
+        "filmnet-mcp@0.1.0"
+      ]
+    }
+  }
+}

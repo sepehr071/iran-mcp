@@ -1,0 +1,27 @@
+{
+  "name": "shenoto",
+  "displayName": "Shenoto",
+  "version": "0.1.0",
+  "description": "Read-only Shenoto Persian podcast channels, episodes, audiobooks and categories.",
+  "author": {
+    "name": "Sepehr Radmard",
+    "email": "sepehrr80@gmail.com",
+    "url": "https://github.com/sepehr071"
+  },
+  "homepage": "https://github.com/sepehr071/iran-mcp",
+  "repository": "https://github.com/sepehr071/shenoto-mcp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "iran",
+    "media",
+    "shenoto.com"
+  ],
+  "mcpServers": {
+    "shenoto": {
+      "command": "uvx",
+      "args": [
+        "shenoto-mcp@0.1.0"
+      ]
+    }
+  }
+}

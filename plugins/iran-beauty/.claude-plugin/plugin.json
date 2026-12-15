@@ -1,6 +1,6 @@
 {
   "name": "iran-beauty",
-  "description": "Everything for cosmetics, skin and hair care or perfume in Iran: Khanoumi, Asal Banoo.",
+  "description": "Everything for cosmetics, skin and hair care or perfume in Iran: Khanoumi, Asal Banoo, RojaShop.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -9,6 +9,7 @@
   "homepage": "https://github.com/sepehr071/iran-mcp",
   "dependencies": [
     "khanoumi",
-    "asalbanoo"
+    "asalbanoo",
+    "rojashop"
   ]
 }

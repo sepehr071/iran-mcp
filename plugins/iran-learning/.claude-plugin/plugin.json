@@ -1,6 +1,6 @@
 {
   "name": "iran-learning",
-  "description": "Everything for online courses, lessons or certificates in Iran: Maktabkhooneh, Faradars Courses.",
+  "description": "Everything for online courses, lessons or certificates in Iran: Maktabkhooneh, Faradars Courses, Sabzlearn Courses, Sokan Academy, Daneshjooyar Courses, TopLearn Courses.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -9,6 +9,10 @@
   "homepage": "https://github.com/sepehr071/iran-mcp",
   "dependencies": [
     "maktabkhooneh",
-    "faradars"
+    "faradars",
+    "sabzlearn",
+    "sokanacademy",
+    "daneshjooyar",
+    "toplearn"
   ]
 }

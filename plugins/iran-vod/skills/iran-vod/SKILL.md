@@ -1,6 +1,6 @@
 ---
 name: iran-vod
-description: "Read-only Filimo and Namava catalogs: search, title details, episodes, new, genres, where to watch. Use when the user asks about Filimo and Namava (filimo.com) or wants films and series to stream on Filimo or Namava, or where to watch a title in Iran."
+description: "Read-only Filimo and Namava catalogs: search, title details, episodes, new, genres, where to watch. Use when the user asks about Filimo and Namava (filimo.com) or wants films, series, documentaries, episode details or streaming availability in Iran."
 ---
 
 # Filimo and Namava
