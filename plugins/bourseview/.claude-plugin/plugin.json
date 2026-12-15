@@ -1,8 +1,8 @@
 {
   "name": "bourseview",
   "displayName": "BourseView",
-  "version": "0.1.0",
-  "description": "Read-only BourseView Iranian market map, sector breadth, ticker comparison and daily movers.",
+  "version": "0.1.0+skill.48157d9f99",
+  "description": "Read-only BourseView Iranian market map, sector breadth, ticker comparison and daily movers. (bourseview.com) بورس\u200cویو — مقایسهٔ قیمت سهام، رتبه\u200cبندی نمادها بر اساس ارزش معاملات و شمارش نمادهای مثبت و منفی هر صنعت",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "snappshop",
   "displayName": "Snapp! Shop",
-  "version": "0.2.3",
-  "description": "Read-only Snapp! Shop marketplace: search, categories, seller offers in Toman, reviews.",
+  "version": "0.2.3+skill.0041781e62",
+  "description": "Read-only Snapp! Shop marketplace: search, categories, seller offers in Toman, reviews. (snappshop.ir) اسنپ\u200cشاپ — جست\u200cوجوی بازار اسنپ\u200cشاپ، دسته\u200cها، پیشنهاد همهٔ فروشنده\u200cها به تومان، نظرها، حراج",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

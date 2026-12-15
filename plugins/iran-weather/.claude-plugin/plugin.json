@@ -1,8 +1,8 @@
 {
   "name": "iran-weather",
   "displayName": "Iran Weather",
-  "version": "0.1.2",
-  "description": "Read-only Iran Meteorological Org (irimo.ir): city forecasts, observations, warnings.",
+  "version": "0.1.2+skill.d400f05293",
+  "description": "Read-only Iran Meteorological Org (irimo.ir): city forecasts, observations, warnings. (irimo.ir) سازمان هواشناسی — پیش\u200cبینی شهرها، دیده\u200cبانی لحظه\u200cای، هشدارهای هواشناسی، هوای جاده و فرودگاه، بولتن\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

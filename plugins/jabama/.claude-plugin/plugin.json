@@ -1,8 +1,8 @@
 {
   "name": "jabama",
   "displayName": "Jabama",
-  "version": "0.5.3",
-  "description": "Unofficial read-only Jabama: villas and stays with exact prices, group tours, events and theater.",
+  "version": "0.5.3+skill.dbbf58f52f",
+  "description": "Unofficial read-only Jabama: villas and stays with exact prices, group tours, events and theater. (jabama.com) جاباما، تورهای جاباما، رویدادهای جاباما — اقامتگاه با قیمت دقیق، تورهای گروهی، رویدادها و بلیط تئاتر",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

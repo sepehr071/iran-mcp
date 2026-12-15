@@ -1,8 +1,8 @@
 {
   "name": "elmnet",
   "displayName": "Elmnet Research",
-  "version": "0.1.0",
-  "description": "Search Persian research on Elmnet and check bibliographic records, related works and citations.",
+  "version": "0.1.0+skill.cb35705b88",
+  "description": "Search Persian research on Elmnet and check bibliographic records, related works and citations. (elmnet.ir) علم\u200cنت — جست\u200cوجوی پژوهش بر اساس نوع مدرک و سال شمسی، بررسی اطلاعات کتاب\u200cشناختی و پژوهش\u200cهای مرتبط",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

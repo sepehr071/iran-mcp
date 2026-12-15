@@ -1,8 +1,8 @@
 {
   "name": "jajiga",
   "displayName": "Jajiga rentals",
-  "version": "0.1.0",
-  "description": "Read-only Jajiga tools for Iranian rental listings, calendars, rates and guest reviews.",
+  "version": "0.1.0+skill.ec224b24a9",
+  "description": "Read-only Jajiga tools for Iranian rental listings, calendars, rates and guest reviews. (jajiga.com) جاجیگا — یافتن اقامتگاه نزدیک مقصد، بررسی ظرفیت، امکانات، قیمت هر شب، تاریخ\u200cهای غیرقابل رزرو و حداقل مدت اقامت",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "alibaba-ir",
   "displayName": "Alibaba Travel",
-  "version": "0.2.2",
-  "description": "Read-only Alibaba (alibaba.ir) Iran travel: trains, buses, flights, hotels, villas and tours.",
+  "version": "0.2.2+skill.03f004cbb7",
+  "description": "Read-only Alibaba (alibaba.ir) Iran travel: trains, buses, flights, hotels, villas and tours. (alibaba.ir) علی\u200cبابا — ارزان\u200cترین پرواز داخلی و خارجی، قطار، اتوبوس، هتل، ویلا و تور",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

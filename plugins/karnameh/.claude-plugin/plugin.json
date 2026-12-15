@@ -1,8 +1,8 @@
 {
   "name": "karnameh",
   "displayName": "Karnameh Cars",
-  "version": "0.2.2",
-  "description": "Read-only Karnameh (karnameh.com) Iran car data: used ads, new-car prices, specs, comparisons, blog.",
+  "version": "0.2.2+skill.214d1dee0b",
+  "description": "Read-only Karnameh (karnameh.com) Iran car data: used ads, new-car prices, specs, comparisons, blog. (karnameh.com) کارنامه — آگهی خودروی کارکرده، مشخصات و مقایسه، قیمت روز بازار و تاریخچهٔ آن",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

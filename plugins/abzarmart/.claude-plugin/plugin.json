@@ -1,8 +1,8 @@
 {
   "name": "abzarmart",
   "displayName": "AbzarMart",
-  "version": "0.1.0",
-  "description": "Unofficial read-only AbzarMart catalog for power tools, hardware, models and prices.",
+  "version": "0.1.0+skill.77b99bfdd1",
+  "description": "Unofficial read-only AbzarMart catalog for power tools, hardware, models and prices. (abzarmart.com) ابزارمارت — جست\u200cوجوی ابزار بر اساس قیمت و موجودی، مقایسهٔ مشخصات فنی، تعداد باتری و لوازم همراه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "sheypoor",
   "displayName": "Sheypoor Classifieds",
-  "version": "0.2.3",
-  "description": "Read-only Sheypoor (sheypoor.com) classifieds: search ads, ad details, price summaries.",
+  "version": "0.2.3+skill.de4641a0a5",
+  "description": "Read-only Sheypoor (sheypoor.com) classifieds: search ads, ad details, price summaries. (sheypoor.com) شیپور — آگهی\u200cها در هر شهر، جزئیات آگهی، خلاصهٔ قیمت خودرو و ملک، فروشگاه\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

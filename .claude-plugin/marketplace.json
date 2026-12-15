@@ -1,6 +1,6 @@
 {
   "name": "iran-mcp",
-  "description": "MCP servers and skills for Iranian websites: shopping, classifieds, cars, food, travel, maps, doctors, books, jobs, markets, crypto.",
+  "description": "147 MCP servers, 1,426 tools and 29 bundles for Iranian websites. Find products, travel, jobs, research, market data and more with English and Persian skills.",
   "owner": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
@@ -10,1057 +10,1057 @@
     {
       "name": "snapp",
       "source": "./plugins/snapp",
-      "description": "Unofficial read-only Snappfood & SnappMarket: search food and groceries, compare prices, deals.",
+      "description": "Unofficial read-only Snappfood & SnappMarket: search food and groceries, compare prices, deals. (snappfood.ir) اسنپ\u200cفود، اسنپ\u200cمارکت — ارزان\u200cترین غذای نزدیک شما، منوها، فودپارتی، سوپرمارکت",
       "category": "food"
     },
     {
       "name": "okala",
       "source": "./plugins/okala",
-      "description": "Unofficial read-only Okala: grocery stores that deliver to you, compare prices across stores.",
+      "description": "Unofficial read-only Okala: grocery stores that deliver to you, compare prices across stores. (okala.com) اکالا — فروشگاه\u200cهایی که به آدرس شما ارسال دارند، مقایسهٔ قیمت بین فروشگاه\u200cها، تخفیف\u200cها",
       "category": "food"
     },
     {
       "name": "tapsifood",
       "source": "./plugins/tapsifood",
-      "description": "Unofficial read-only Tapsi Food: search dishes and restaurants, menus, reviews, flash deals.",
+      "description": "Unofficial read-only Tapsi Food: search dishes and restaurants, menus, reviews, flash deals. (tapsi.food) تپسی\u200cفود — غذا و رستوران\u200cهای نزدیک شما، منو، پیشنهاد لحظه\u200cای، رستوران\u200cهای تخفیف\u200cدار، نظرها",
       "category": "food"
     },
     {
       "name": "barjil",
       "source": "./plugins/barjil",
-      "description": "Unofficial read-only Barjil catalog for nuts, dried fruit, sweets and gift packs.",
+      "description": "Unofficial read-only Barjil catalog for nuts, dried fruit, sweets and gift packs. (barjil.com) بارجیل — مقایسهٔ وزن و قیمت بسته\u200cهای آجیل و خشکبار و محاسبهٔ قیمت هر صد گرم",
       "category": "food"
     },
     {
       "name": "bonmano",
       "source": "./plugins/bonmano",
-      "description": "Unofficial read-only Bonmano catalog with coffee profiles, brewing methods, stock and prices.",
+      "description": "Unofficial read-only Bonmano catalog with coffee profiles, brewing methods, stock and prices. (bonmano.com) بن\u200cمانو — انتخاب قهوه بر اساس روش دم\u200cآوری، گونه و میزان کافئین، مقایسهٔ قیمت و موجودی",
       "category": "food"
     },
     {
       "name": "papion",
       "source": "./plugins/papion",
-      "description": "Read-only Papion Persian recipe search, ingredients, instructions, times and categories.",
+      "description": "Read-only Papion Persian recipe search, ingredients, instructions, times and categories. (sarashpazpapion.com) سرآشپز پاپیون — یافتن دستور غذا، مقدار مواد اولیه، تعداد نفرات، زمان پخت و مراحل آماده\u200cسازی",
       "category": "food"
     },
     {
       "name": "digikala",
       "source": "./plugins/digikala",
-      "description": "Unofficial read-only Digikala: search products, compare sellers, price history, reviews, deals.",
+      "description": "Unofficial read-only Digikala: search products, compare sellers, price history, reviews, deals. (digikala.com) دیجی\u200cکالا — جست\u200cوجو با فیلتر ویژگی، بهترین انتخاب برای یک بودجه، همهٔ فروشنده\u200cها، تاریخچهٔ قیمت، نظرها، تخفیف\u200cها",
       "category": "shopping"
     },
     {
       "name": "technolife",
       "source": "./plugins/technolife",
-      "description": "Unofficial read-only Technolife: search electronics, compare sellers and installment prices, deals.",
+      "description": "Unofficial read-only Technolife: search electronics, compare sellers and installment prices, deals. (technolife.com) تکنولایف — کالای دیجیتال: قیمت نقد و اقساط هر فروشنده، مشخصات، نظرها، تخفیف\u200cها",
       "category": "shopping"
     },
     {
       "name": "masterkala",
       "source": "./plugins/masterkala",
-      "description": "Unofficial read-only MasterKala: search gadgets, compare prices and specs, stock, delivery, deals.",
+      "description": "Unofficial read-only MasterKala: search gadgets, compare prices and specs, stock, delivery, deals. (masterkala.com) مسترکالا — گجت و لوازم جانبی: قیمت، مشخصات، تخفیف\u200cها",
       "category": "shopping"
     },
     {
       "name": "baneh",
       "source": "./plugins/baneh",
-      "description": "Unofficial read-only Baneh: search appliances, TVs, electronics, find the cheapest in-stock price.",
+      "description": "Unofficial read-only Baneh: search appliances, TVs, electronics, find the cheapest in-stock price. (baaneeh.com) بانه — لوازم خانگی، تلویزیون و کالای دیجیتال: ارزان\u200cترین قیمت کالای موجود، برندها، نظرها",
       "category": "shopping"
     },
     {
       "name": "torob",
       "source": "./plugins/torob",
-      "description": "Unofficial read-only Torob: compare Iranian shop prices, price history, deal checks and baskets.",
+      "description": "Unofficial read-only Torob: compare Iranian shop prices, price history, deal checks and baskets. (torob.com) ترب — قیمت همهٔ فروشگاه\u200cها برای یک کالا، تاریخچهٔ قیمت، سنجش خرید، اقساط، ارزان\u200cترین فروشگاه برای یک سبد",
       "category": "shopping"
     },
     {
       "name": "basalam",
       "source": "./plugins/basalam",
-      "description": "Unofficial read-only Basalam marketplace: search products, cheapest offers, shops, reviews.",
+      "description": "Unofficial read-only Basalam marketplace: search products, cheapest offers, shops, reviews. (basalam.com) باسلام — کالای هزاران غرفهٔ کوچک: فیلتر قیمت، ارسال و تخفیف، ارزان\u200cترین پیشنهاد، امتیاز غرفه، نظرها",
       "category": "shopping"
     },
     {
       "name": "emalls-ir",
       "source": "./plugins/emalls-ir",
-      "description": "Read-only Emalls (emalls.ir) price comparison: products, shop offers, price history, shops.",
+      "description": "Read-only Emalls (emalls.ir) price comparison: products, shop offers, price history, shops. (emalls.ir) ایمالز — کالا در فروشگاه\u200cهای ایرانی، پیشنهاد هر فروشگاه، تاریخچهٔ قیمت، فروشگاه\u200cها",
       "category": "shopping"
     },
     {
       "name": "mobile-ir",
       "source": "./plugins/mobile-ir",
-      "description": "Read-only Mobile.ir: phone specs, shop prices and history, used phones, numbered SIM cards.",
+      "description": "Read-only Mobile.ir: phone specs, shop prices and history, used phones, numbered SIM cards. (mobile.ir) موبایل\u200cدات\u200cآی\u200cآر — مشخصات گوشی، قیمت فروشگاه\u200cها، تاریخچهٔ قیمت، گوشی دست\u200cدوم، سیم\u200cکارت",
       "category": "shopping"
     },
     {
       "name": "zoomit",
       "source": "./plugins/zoomit",
-      "description": "Read-only Zoomit (zoobin) product database: specs, shop prices in Toman, price history, comparisons.",
+      "description": "Read-only Zoomit (zoobin) product database: specs, shop prices in Toman, price history, comparisons. (zoomit.ir) زومیت — مشخصات گوشی، لپ\u200cتاپ و کارت گرافیک، قیمت فروشگاه\u200cها، تاریخچهٔ قیمت، مقایسه، نقد و بررسی",
       "category": "shopping"
     },
     {
       "name": "snappshop",
       "source": "./plugins/snappshop",
-      "description": "Read-only Snapp! Shop marketplace: search, categories, seller offers in Toman, reviews.",
+      "description": "Read-only Snapp! Shop marketplace: search, categories, seller offers in Toman, reviews. (snappshop.ir) اسنپ\u200cشاپ — جست\u200cوجوی بازار اسنپ\u200cشاپ، دسته\u200cها، پیشنهاد همهٔ فروشنده\u200cها به تومان، نظرها، حراج",
       "category": "shopping"
     },
     {
       "name": "19kala",
       "source": "./plugins/19kala",
-      "description": "Unofficial read-only 19Kala device catalog with prices, availability and specifications.",
+      "description": "Unofficial read-only 19Kala device catalog with prices, availability and specifications. (19kala.com) ۱۹کالا — جست\u200cوجوی گوشی بر اساس برند و مدل، بررسی موجودی و مقایسهٔ قیمت و مشخصات فنی",
       "category": "shopping"
     },
     {
       "name": "gooshishop",
       "source": "./plugins/gooshishop",
-      "description": "Unofficial read-only GooshiShop catalog with phone prices, specifications and available variants.",
+      "description": "Unofficial read-only GooshiShop catalog with phone prices, specifications and available variants. (gooshishop.com) گوشی\u200cشاپ — جست\u200cوجوی گوشی بر اساس حافظه و بودجه، مقایسهٔ قیمت نقدی برای ترکیب\u200cهای مختلف رنگ و ضمانت",
       "category": "shopping"
     },
     {
       "name": "lipak",
       "source": "./plugins/lipak",
-      "description": "Unofficial read-only Lipak catalog with electronics prices, variants, specs and alternatives.",
+      "description": "Unofficial read-only Lipak catalog with electronics prices, variants, specs and alternatives. (lipak.com) لیپک — بررسی قیمت نقدی کالای دیجیتال با رنگ و ضمانت دلخواه، مقایسهٔ مشخصات مدل\u200cهای مشابه",
       "category": "shopping"
     },
     {
       "name": "technosun",
       "source": "./plugins/technosun",
-      "description": "Unofficial read-only TechnoSun catalog with retail prices, specifications and comparisons.",
+      "description": "Unofficial read-only TechnoSun catalog with retail prices, specifications and comparisons. (technosun.ir) تکنوسان — جست\u200cوجوی لوازم جانبی بر اساس برند و ویژگی، مقایسهٔ مشخصات فنی و قیمت خرده\u200cفروشی",
       "category": "shopping"
     },
     {
       "name": "entekhabcenter",
       "source": "./plugins/entekhabcenter",
-      "description": "Unofficial read-only Entekhab Center appliance catalog with prices and product specifications.",
+      "description": "Unofficial read-only Entekhab Center appliance catalog with prices and product specifications. (entekhabcenter.com) انتخاب سنتر — یافتن لوازم خانگی متناسب با بودجه و مقایسهٔ قیمت نقدی، ضمانت و مشخصات فنی",
       "category": "shopping"
     },
     {
       "name": "abzarmart",
       "source": "./plugins/abzarmart",
-      "description": "Unofficial read-only AbzarMart catalog for power tools, hardware, models and prices.",
+      "description": "Unofficial read-only AbzarMart catalog for power tools, hardware, models and prices. (abzarmart.com) ابزارمارت — جست\u200cوجوی ابزار بر اساس قیمت و موجودی، مقایسهٔ مشخصات فنی، تعداد باتری و لوازم همراه",
       "category": "shopping"
     },
     {
       "name": "abzarreza",
       "source": "./plugins/abzarreza",
-      "description": "Unofficial read-only Abzar Reza catalog for hardware, tools, stock and price comparisons.",
+      "description": "Unofficial read-only Abzar Reza catalog for hardware, tools, stock and price comparisons. (abzarreza.com) ابزار رضا — مقایسهٔ قیمت و ضمانت ابزار، منبع تغذیه و اندازهٔ سه\u200cنظام دریل",
       "category": "shopping"
     },
     {
       "name": "golsetan",
       "source": "./plugins/golsetan",
-      "description": "Unofficial read-only Golsetan catalog for flowers, gifts, prices and delivery windows.",
+      "description": "Unofficial read-only Golsetan catalog for flowers, gifts, prices and delivery windows. (golsetan.com) گل\u200cستان — جست\u200cوجوی گل بر اساس مناسبت، بررسی قیمت و موجودی و بازه\u200cهای زمانی ارسال",
       "category": "shopping"
     },
     {
       "name": "khanoumi",
       "source": "./plugins/khanoumi",
-      "description": "Unofficial read-only Khanoumi: search cosmetics and skin care, compare prices, shades, reviews.",
+      "description": "Unofficial read-only Khanoumi: search cosmetics and skin care, compare prices, shades, reviews. (khanoumi.com) خانومی — آرایشی، مراقبت پوست و مو، عطر: قیمت، رنگ\u200cها، نظرها، تخفیف\u200cها",
       "category": "beauty"
     },
     {
       "name": "asalbanoo",
       "source": "./plugins/asalbanoo",
-      "description": "Unofficial read-only Asal Banoo: search cosmetics and skin care, compare prices, sizes, deals.",
+      "description": "Unofficial read-only Asal Banoo: search cosmetics and skin care, compare prices, sizes, deals. (asalbanooshop.com) عسل بانو — آرایشی و مراقبت مو: قیمت، تنوع\u200cها، تخفیف\u200cها",
       "category": "beauty"
     },
     {
       "name": "rojashop",
       "source": "./plugins/rojashop",
-      "description": "Unofficial read-only RojaShop beauty catalog with tax-inclusive prices, sizes and brands.",
+      "description": "Unofficial read-only RojaShop beauty catalog with tax-inclusive prices, sizes and brands. (rojashop.com) روژاشاپ — جست\u200cوجوی لوازم آرایشی بر اساس برند، مقایسهٔ حجم، تخفیف و قیمت نهایی با مالیات",
       "category": "beauty"
     },
     {
       "name": "shopino",
       "source": "./plugins/shopino",
-      "description": "Unofficial read-only Shopino: search fashion across Iranian shops, compare prices, sizes, stock.",
+      "description": "Unofficial read-only Shopino: search fashion across Iranian shops, compare prices, sizes, stock. (shopino.app) شاپینو — پوشاک از هزاران فروشگاه: قیمت، سایز، موجودی، امتیاز فروشگاه",
       "category": "fashion"
     },
     {
       "name": "banimode",
       "source": "./plugins/banimode",
-      "description": "Unofficial read-only Banimode: search fashion, compare prices, sizes, stock and flash deals.",
+      "description": "Unofficial read-only Banimode: search fashion, compare prices, sizes, stock and flash deals. (banimode.com) بانی\u200cمد — پوشاک: قیمت، سایز، موجودی، برندها، تخفیف\u200cها، نظرها",
       "category": "fashion"
     },
     {
       "name": "digistyle",
       "source": "./plugins/digistyle",
-      "description": "Read-only Digistyle (digistyle.com) fashion store: search, filters, product details, brands, deals.",
+      "description": "Read-only Digistyle (digistyle.com) fashion store: search, filters, product details, brands, deals. (digistyle.com) دیجی\u200cاستایل — پوشاک: جست\u200cوجو با فیلتر، جزئیات کالا، برندها، تخفیف\u200cها",
       "category": "fashion"
     },
     {
       "name": "shixon",
       "source": "./plugins/shixon",
-      "description": "Unofficial read-only Shixon fashion catalog with prices, sizes, colors and similar styles.",
+      "description": "Unofficial read-only Shixon fashion catalog with prices, sizes, colors and similar styles. (shixon.com) شیکسون — جست\u200cوجوی پوشاک بر اساس سایز، بررسی رنگ\u200cهای موجود و مقایسهٔ قیمت مدل\u200cهای مشابه",
       "category": "fashion"
     },
     {
       "name": "divar",
       "source": "./plugins/divar",
-      "description": "Unofficial read-only Divar: search Iran's classified ads, cheapest and best-value ads, price checks.",
+      "description": "Unofficial read-only Divar: search Iran's classified ads, cheapest and best-value ads, price checks. (divar.ir) دیوار — خانه، خودرو، موبایل و بقیه در هر شهر: ارزان\u200cترین و به\u200cصرفه\u200cترین آگهی\u200cها، سنجش منصفانه بودن قیمت، آمار بازار، هشدار آگهی تازه",
       "category": "classifieds"
     },
     {
       "name": "sheypoor",
       "source": "./plugins/sheypoor",
-      "description": "Read-only Sheypoor (sheypoor.com) classifieds: search ads, ad details, price summaries.",
+      "description": "Read-only Sheypoor (sheypoor.com) classifieds: search ads, ad details, price summaries. (sheypoor.com) شیپور — آگهی\u200cها در هر شهر، جزئیات آگهی، خلاصهٔ قیمت خودرو و ملک، فروشگاه\u200cها",
       "category": "classifieds"
     },
     {
       "name": "kilid",
       "source": "./plugins/kilid",
-      "description": "Read-only Kilid (kilid.com) Iranian real estate: listings, districts, price per m2, agencies.",
+      "description": "Read-only Kilid (kilid.com) Iranian real estate: listings, districts, price per m2, agencies. (kilid.com) کلید — خرید و اجارهٔ خانه، محله\u200cها، قیمت هر متر، مشاوران املاک",
       "category": "classifieds"
     },
     {
       "name": "bama-ir",
       "source": "./plugins/bama-ir",
-      "description": "Read-only Bama (bama.ir) Iran car marketplace: ad search, ad details, market prices, new-car prices.",
+      "description": "Read-only Bama (bama.ir) Iran car marketplace: ad search, ad details, market prices, new-car prices. (bama.ir) باما — آگهی خودرو، قیمت بازار، فهرست قیمت خودروی صفر، نمایشگاه\u200cها، مشخصات فنی",
       "category": "cars"
     },
     {
       "name": "karnameh",
       "source": "./plugins/karnameh",
-      "description": "Read-only Karnameh (karnameh.com) Iran car data: used ads, new-car prices, specs, comparisons, blog.",
+      "description": "Read-only Karnameh (karnameh.com) Iran car data: used ads, new-car prices, specs, comparisons, blog. (karnameh.com) کارنامه — آگهی خودروی کارکرده، مشخصات و مقایسه، قیمت روز بازار و تاریخچهٔ آن",
       "category": "cars"
     },
     {
       "name": "hamrah-mechanic",
       "source": "./plugins/hamrah-mechanic",
-      "description": "Read-only Hamrah Mechanic (hamrah-mechanic.com) car prices, used cars for sale, inspection fees.",
+      "description": "Read-only Hamrah Mechanic (hamrah-mechanic.com) car prices, used cars for sale, inspection fees. (hamrah-mechanic.com) همراه مکانیک — قیمت روز خودرو، تخمین قیمت، خودروی کارکردهٔ فروشی، هزینهٔ کارشناسی",
       "category": "cars"
     },
     {
       "name": "khodro45",
       "source": "./plugins/khodro45",
-      "description": "Read-only Khodro45 (khodro45.com) Iran used cars: listings, inspection reports, price estimate.",
+      "description": "Read-only Khodro45 (khodro45.com) Iran used cars: listings, inspection reports, price estimate. (khodro45.com) خودرو۴۵ — خودروی کارکرده با گزارش کارشناسی، تخمین قیمت، پیشنهادها، قیمت خودروی صفر",
       "category": "cars"
     },
     {
       "name": "otaghak",
       "source": "./plugins/otaghak",
-      "description": "Unofficial read-only Otaghak: search Iranian villas, availability, exact stay prices, reviews.",
+      "description": "Unofficial read-only Otaghak: search Iranian villas, availability, exact stay prices, reviews. (otaghak.com) اتاقک — ویلا و کلبه: موجودی، قیمت دقیق اقامت، نظرها، میزبان\u200cها",
       "category": "travel"
     },
     {
       "name": "jabama",
       "source": "./plugins/jabama",
-      "description": "Unofficial read-only Jabama: villas and stays with exact prices, group tours, events and theater.",
+      "description": "Unofficial read-only Jabama: villas and stays with exact prices, group tours, events and theater. (jabama.com) جاباما، تورهای جاباما، رویدادهای جاباما — اقامتگاه با قیمت دقیق، تورهای گروهی، رویدادها و بلیط تئاتر",
       "category": "travel"
     },
     {
       "name": "mrbilit",
       "source": "./plugins/mrbilit",
-      "description": "Unofficial read-only MrBilit: Iranian flights, trains, buses, taxis and hotels, seats and prices.",
+      "description": "Unofficial read-only MrBilit: Iranian flights, trains, buses, taxis and hotels, seats and prices. (mrbilit.com) مستربلیط — ارزان\u200cترین پرواز، قطار، اتوبوس، تاکسی و هتل؛ صندلی و قوانین استرداد",
       "category": "travel"
     },
     {
       "name": "flytoday",
       "source": "./plugins/flytoday",
-      "description": "Unofficial read-only Flytoday: Iranian and international flights, hotels, villas, trains, buses.",
+      "description": "Unofficial read-only Flytoday: Iranian and international flights, hotels, villas, trains, buses. (flytoday.ir) فلای\u200cتودی — پرواز، قطار، اتوبوس، هتل، ویلا؛ CIP، سیم\u200cکارت eSIM، ویزا، تفریحات",
       "category": "travel"
     },
     {
       "name": "alibaba-ir",
       "source": "./plugins/alibaba-ir",
-      "description": "Read-only Alibaba (alibaba.ir) Iran travel: trains, buses, flights, hotels, villas and tours.",
+      "description": "Read-only Alibaba (alibaba.ir) Iran travel: trains, buses, flights, hotels, villas and tours. (alibaba.ir) علی\u200cبابا — ارزان\u200cترین پرواز داخلی و خارجی، قطار، اتوبوس، هتل، ویلا و تور",
       "category": "travel"
     },
     {
       "name": "eghamat24",
       "source": "./plugins/eghamat24",
-      "description": "Read-only Eghamat24 (eghamat24.com) Iran hotels: search, room prices, deals, reviews, facilities.",
+      "description": "Read-only Eghamat24 (eghamat24.com) Iran hotels: search, room prices, deals, reviews, facilities. (eghamat24.com) اقامت۲۴ — هتل: قیمت اتاق برای تاریخ سفر، تقویم قیمت، تخفیف\u200cها، نظرها، تور",
       "category": "travel"
     },
     {
       "name": "snapptrip",
       "source": "./plugins/snapptrip",
-      "description": "Read-only SnappTrip: Iranian hotel search, rooms, reviews, calendar prices and domestic flights.",
+      "description": "Read-only SnappTrip: Iranian hotel search, rooms, reviews, calendar prices and domestic flights. (snapptrip.com) اسنپ\u200cتریپ — هتل: جست\u200cوجو، اتاق\u200cها، تقویم قیمت، نظرها؛ پرواز داخلی و قیمت\u200cها",
       "category": "travel"
     },
     {
       "name": "raja",
       "source": "./plugins/raja",
-      "description": "Read-only Raja (raja.ir) Iranian trains: stations, search with prices and seats, timetables, news.",
+      "description": "Read-only Raja (raja.ir) Iranian trains: stations, search with prices and seats, timetables, news. (raja.ir) رجا — قطار: ایستگاه\u200cها، جست\u200cوجو با قیمت و صندلی خالی، توقف\u200cها و زمان\u200cبندی، اطلاعیه\u200cها",
       "category": "travel"
     },
     {
       "name": "iran-bus",
       "source": "./plugins/iran-bus",
-      "description": "Read-only Iranian bus tickets (Safar724): trips, Toman prices, free seats, cheapest ticket.",
+      "description": "Read-only Iranian bus tickets (Safar724): trips, Toman prices, free seats, cheapest ticket. (safar724.com) سفر۷۲۴ — سفرهای اتوبوس با قیمت تومانی و صندلی خالی، ارزان\u200cترین بلیت، پایانه\u200cها",
       "category": "travel"
     },
     {
       "name": "iranhotelonline",
       "source": "./plugins/iranhotelonline",
-      "description": "Read-only Iran Hotel Online search, stay prices, facilities, transit distances and reviews.",
+      "description": "Read-only Iran Hotel Online search, stay prices, facilities, transit distances and reviews. (iranhotelonline.com) ایران هتل آنلاین — مقایسهٔ هزینهٔ کل اقامت، بررسی امکانات هتل، فاصله تا پایانه\u200cها و نظر مهمانان",
       "category": "travel"
     },
     {
       "name": "jajiga",
       "source": "./plugins/jajiga",
-      "description": "Read-only Jajiga tools for Iranian rental listings, calendars, rates and guest reviews.",
+      "description": "Read-only Jajiga tools for Iranian rental listings, calendars, rates and guest reviews. (jajiga.com) جاجیگا — یافتن اقامتگاه نزدیک مقصد، بررسی ظرفیت، امکانات، قیمت هر شب، تاریخ\u200cهای غیرقابل رزرو و حداقل مدت اقامت",
       "category": "travel"
     },
     {
       "name": "shab",
       "source": "./plugins/shab",
-      "description": "Read-only Shab tools for Iranian villa and apartment listings, rates, rules and reviews.",
+      "description": "Read-only Shab tools for Iranian villa and apartment listings, rates, rules and reviews. (shab.ir) شب — یافتن ویلاهای ساحلی، جنگلی یا استخردار، بررسی قوانین اقامتگاه و قیمت هر شب در ماه شمسی",
       "category": "travel"
     },
     {
       "name": "lastsecond",
       "source": "./plugins/lastsecond",
-      "description": "Read-only Lastsecond tours, destinations, departure dates, hotel packages and guest ratings.",
+      "description": "Read-only Lastsecond tours, destinations, departure dates, hotel packages and guest ratings. (lastsecond.ir) لست\u200cسکند — جست\u200cوجوی تور بر اساس مبدأ، مقصد و مدت سفر، مقایسهٔ تاریخ حرکت، هتل و قیمت انواع اتاق",
       "category": "travel"
     },
     {
       "name": "karnaval",
       "source": "./plugins/karnaval",
-      "description": "Read-only Karnaval destination guides, attractions, itineraries, hotels and vacation rentals.",
+      "description": "Read-only Karnaval destination guides, attractions, itineraries, hotels and vacation rentals. (karnaval.ir) کارناوال — مرور برنامهٔ روزانهٔ سفر، بررسی ساعت بازدید و زمان پیشنهادی برای دیدن هر جاذبه",
       "category": "travel"
     },
     {
       "name": "kojaro",
       "source": "./plugins/kojaro",
-      "description": "Read-only Kojaro search for Persian destination guides, sights, travel tips and visit details.",
+      "description": "Read-only Kojaro search for Persian destination guides, sights, travel tips and visit details. (kojaro.com) کجارو — جست\u200cوجوی راهنمای سفر، یافتن نشانی و ساعت بازدید جاذبه\u200cها و مرور راهنماهای مرتبط",
       "category": "travel"
     },
     {
       "name": "neshan",
       "source": "./plugins/neshan",
-      "description": "Read-only Neshan map of Iran: places, reviews, photos, routes, travel times, zones, air quality.",
+      "description": "Read-only Neshan map of Iran: places, reviews, photos, routes, travel times, zones, air quality. (neshan.org) نشان — جست\u200cوجوی مکان، نظرها، مکان\u200cهای نزدیک، نشانی از مختصات، کیفیت هوا، مسیر خودرو، دوچرخه، پیاده و مترو و اتوبوس، بررسی طرح ترافیک",
       "category": "maps"
     },
     {
       "name": "balad",
       "source": "./plugins/balad",
-      "description": "Read-only Balad (balad.ir) Iran map: places nearby or on the way, details, reviews, driving routes.",
+      "description": "Read-only Balad (balad.ir) Iran map: places nearby or on the way, details, reviews, driving routes. (balad.ir) بلد — مکان و نشانی، مکان\u200cهای نزدیک و نزدیک\u200cترین با زمان رانندگی، مکان\u200cهای سر راه، ساعت کار، نظرها، مسیر خودرو با ترافیک زنده",
       "category": "maps"
     },
     {
       "name": "iran-roads",
       "source": "./plugins/iran-roads",
-      "description": "Read-only Iran road status (141.ir): bulletins, closures, restrictions, road works, weather.",
+      "description": "Read-only Iran road status (141.ir): bulletins, closures, restrictions, road works, weather. (141.ir) ۱۴۱ راهداری — وضعیت راه\u200cها، انسداد، محدودیت تردد، کارگاه\u200cهای راهداری، هوای جاده\u200cها، محورهای اصلی",
       "category": "maps"
     },
     {
       "name": "paziresh24",
       "source": "./plugins/paziresh24",
-      "description": "Unofficial read-only Paziresh24: find Iranian doctors, profiles, prices, reviews and free slots.",
+      "description": "Unofficial read-only Paziresh24: find Iranian doctors, profiles, prices, reviews and free slots. (paziresh24.com) پذیرش۲۴ — پزشکان، هزینهٔ ویزیت، نظرها، نوبت\u200cهای خالی",
       "category": "health"
     },
     {
       "name": "doctoreto",
       "source": "./plugins/doctoreto",
-      "description": "Unofficial read-only Doctoreto: Iranian doctors, visit fees, free appointment times, clinics, labs.",
+      "description": "Unofficial read-only Doctoreto: Iranian doctors, visit fees, free appointment times, clinics, labs. (doctoreto.com) دکترتو — پزشکان، هزینهٔ ویزیت، نوبت خالی، نظرها، کلینیک\u200cها، آزمایشگاه\u200cها، تخفیف\u200cها",
       "category": "health"
     },
     {
       "name": "exiryab",
       "source": "./plugins/exiryab",
-      "description": "Official read-only ExirYab: find Iranian doctors by name, city and specialty, with clinics and maps.",
+      "description": "Official read-only ExirYab: find Iranian doctors by name, city and specialty, with clinics and maps. (exiryab.com) اکسیریاب — پیدا کردن پزشک با نام، شهر و تخصص: پروفایل، مطب\u200cها، تلفن، ساعت کاری، موقعیت روی نقشه",
       "category": "health"
     },
     {
       "name": "darukade",
       "source": "./plugins/darukade",
-      "description": "Read-only Darukade (darukade.com) pharmacy: products, prices, ingredients, usage, reviews.",
+      "description": "Read-only Darukade (darukade.com) pharmacy: products, prices, ingredients, usage, reviews. (darukade.com) داروکده — محصولات داروخانه و مراقبتی: قیمت، ارزان\u200cترین، ترکیبات، طرز مصرف، نظرها",
       "category": "health"
     },
     {
       "name": "darmankade",
       "source": "./plugins/darmankade",
-      "description": "Read-only Darmankade city, specialty, physician and clinic directory for Iran.",
+      "description": "Read-only Darmankade city, specialty, physician and clinic directory for Iran. (darmankade.com) درمانکده — یافتن پزشک بر اساس تخصص، شهر و محله و بررسی نشانی و روزهای حضور در مطب",
       "category": "health"
     },
     {
       "name": "roobera",
       "source": "./plugins/roobera",
-      "description": "Read-only Roobera search for doctors, specialties, clinics and practice locations in Iran.",
+      "description": "Read-only Roobera search for doctors, specialties, clinics and practice locations in Iran. (roobera.com) روبرا — جست\u200cوجوی پزشک بر اساس شهر و تخصص، بررسی نشانی مطب و فهرست پزشکان هر درمانگاه",
       "category": "health"
     },
     {
       "name": "mosbatesabz",
       "source": "./plugins/mosbatesabz",
-      "description": "Unofficial read-only Mosbat-e Sabz product catalog with brands, package sizes and prices.",
+      "description": "Unofficial read-only Mosbat-e Sabz product catalog with brands, package sizes and prices. (mosbatesabz.com) مثبت سبز — مقایسهٔ برند، سازنده، اندازهٔ بسته، قیمت و موجودی محصولات داروخانه",
       "category": "health"
     },
     {
       "name": "taaghche",
       "source": "./plugins/taaghche",
-      "description": "Unofficial read-only Taaghche: search Persian ebooks and audiobooks, compare prices, read reviews.",
+      "description": "Unofficial read-only Taaghche: search Persian ebooks and audiobooks, compare prices, read reviews. (taaghche.com) طاقچه — کتاب الکترونیکی و صوتی: قیمت، تخفیف، نظرها، پرفروش\u200cها، کتاب رایگان",
       "category": "books"
     },
     {
       "name": "fidibo",
       "source": "./plugins/fidibo",
-      "description": "Unofficial read-only Fidibo: search Persian ebooks and audiobooks, compare prices, free books.",
+      "description": "Unofficial read-only Fidibo: search Persian ebooks and audiobooks, compare prices, free books. (fidibo.com) فیدیبو — کتاب الکترونیکی و صوتی: قیمت، فیدیبو پلاس، نظرها، پرفروش\u200cها، کتاب رایگان",
       "category": "books"
     },
     {
       "name": "30book",
       "source": "./plugins/30book",
-      "description": "Unofficial read-only 30book: search Iranian printed books, compare editions and prices.",
+      "description": "Unofficial read-only 30book: search Iranian printed books, compare editions and prices. (30book.com) سی\u200cبوک — کتاب چاپی: قیمت پشت جلد و با تخفیف، موجودی، چاپ\u200cها، شابک، تخفیف\u200cها",
       "category": "books"
     },
     {
       "name": "iranketab",
       "source": "./plugins/iranketab",
-      "description": "Read-only Iranketab (iranketab.ir) books: search, translations compared, ratings, reviews, prices.",
+      "description": "Read-only Iranketab (iranketab.ir) books: search, translations compared, ratings, reviews, prices. (iranketab.ir) ایران\u200cکتاب — کتاب چاپی: مقایسهٔ ترجمه\u200cها و چاپ\u200cها، امتیاز، نظرها، قیمت",
       "category": "books"
     },
     {
       "name": "ketab",
       "source": "./plugins/ketab",
-      "description": "Search Iran’s book bibliography, editions, contributors and publishers on Ketab.ir.",
+      "description": "Search Iran’s book bibliography, editions, contributors and publishers on Ketab.ir. (ketab.ir) خانه کتاب — بررسی چاپ\u200cهای مختلف کتاب، نقش پدیدآورندگان و آثار دیگر یک مترجم یا ناشر",
       "category": "books"
     },
     {
       "name": "gisoom",
       "source": "./plugins/gisoom",
-      "description": "Find Persian books, national bibliographic records, related authors and publishers on Gisoom.",
+      "description": "Find Persian books, national bibliographic records, related authors and publishers on Gisoom. (gisoom.com) گیسوم — بررسی شابک و اطلاعات کتاب\u200cشناختی و یافتن کتاب\u200cهای دیگر یک نویسنده، مترجم یا ناشر",
       "category": "books"
     },
     {
       "name": "ketabchi",
       "source": "./plugins/ketabchi",
-      "description": "Search Ketabchi for Persian books and compare editions, contributors and current prices in Toman.",
+      "description": "Search Ketabchi for Persian books and compare editions, contributors and current prices in Toman. (ketabchi.com) کتابچی — مقایسهٔ مترجم، ناشر، شابک، قیمت و موجودی نسخه\u200cهای مختلف یک کتاب",
       "category": "books"
     },
     {
       "name": "bookroom",
       "source": "./plugins/bookroom",
-      "description": "Search Bookroom for Persian books, prices, related editions and literary news.",
+      "description": "Search Bookroom for Persian books, prices, related editions and literary news. (bookroom.ir) پاتوق کتاب فردا — بررسی قیمت و موجودی هر چاپ، یافتن کتاب\u200cهای مشابه و خبرهای مرتبط با کتاب",
       "category": "books"
     },
     {
       "name": "ketabrah",
       "source": "./plugins/ketabrah",
-      "description": "Search Persian e-books and audiobooks on Ketabrah, compare editions and explore authors.",
+      "description": "Search Persian e-books and audiobooks on Ketabrah, compare editions and explore authors. (ketabrah.com) کتابراه — جست\u200cوجوی کتاب الکترونیکی و صوتی، بررسی گوینده، مترجم، مدت پخش، قیمت و امتیاز کاربران",
       "category": "books"
     },
     {
       "name": "elmnet",
       "source": "./plugins/elmnet",
-      "description": "Search Persian research on Elmnet and check bibliographic records, related works and citations.",
+      "description": "Search Persian research on Elmnet and check bibliographic records, related works and citations. (elmnet.ir) علم\u200cنت — جست\u200cوجوی پژوهش بر اساس نوع مدرک و سال شمسی، بررسی اطلاعات کتاب\u200cشناختی و پژوهش\u200cهای مرتبط",
       "category": "research"
     },
     {
       "name": "ensani",
       "source": "./plugins/ensani",
-      "description": "Search Persian humanities papers on Ensani and explore authors, subjects and journal issues.",
+      "description": "Search Persian humanities papers on Ensani and explore authors, subjects and journal issues. (ensani.ir) پرتال جامع علوم انسانی — جست\u200cوجوی مقاله\u200cهای علوم انسانی، مرور چکیده\u200cها و یافتن مقاله\u200cهای دیگر یک نویسنده یا نشریه",
       "category": "research"
     },
     {
       "name": "noormags",
       "source": "./plugins/noormags",
-      "description": "Search Persian scholarship on Noormags and browse article, author, journal and issue metadata.",
+      "description": "Search Persian scholarship on Noormags and browse article, author, journal and issue metadata. (noormags.ir) نورمگز — جست\u200cوجوی مقاله، بررسی تاریخ انتشار و شمارهٔ صفحات، مرور آرشیو نشریه و آثار نویسنده",
       "category": "research"
     },
     {
       "name": "maktabkhooneh",
       "source": "./plugins/maktabkhooneh",
-      "description": "Unofficial read-only Maktabkhooneh: search Persian online courses, compare prices, find free ones.",
+      "description": "Unofficial read-only Maktabkhooneh: search Persian online courses, compare prices, find free ones. (maktabkhooneh.org) مکتب\u200cخونه — دوره\u200cهای آنلاین فارسی: ارزان\u200cترین و رایگان\u200cها، تخفیف\u200cها، سرفصل، مدرس\u200cها، نظرها",
       "category": "learning"
     },
     {
       "name": "faradars",
       "source": "./plugins/faradars",
-      "description": "Read-only Faradars (faradars.org) courses: search, prices, syllabus, reviews, instructors, magazine.",
+      "description": "Read-only Faradars (faradars.org) courses: search, prices, syllabus, reviews, instructors, magazine. (faradars.org) فرادرس — دوره\u200cهای آموزشی فارسی: قیمت، سرفصل، مدرس، مسیر یادگیری، تخفیف\u200cها",
       "category": "learning"
     },
     {
       "name": "sabzlearn",
       "source": "./plugins/sabzlearn",
-      "description": "Find Sabzlearn courses and explore current prices, prerequisites, chapters and lesson outlines.",
+      "description": "Find Sabzlearn courses and explore current prices, prerequisites, chapters and lesson outlines. (sabzlearn.ir) سبزلرن — مقایسهٔ قیمت و پیش\u200cنیاز دوره\u200cهای برنامه\u200cنویسی، مرور سرفصل\u200cها، مدت درس\u200cها و وضعیت تکمیل دوره",
       "category": "learning"
     },
     {
       "name": "sokanacademy",
       "source": "./plugins/sokanacademy",
-      "description": "Search Sokan Academy and inspect public course details, chapters and lesson outlines.",
+      "description": "Search Sokan Academy and inspect public course details, chapters and lesson outlines. (sokanacademy.com) سکان آکادمی — مرور مسیر یادگیری به ترتیب، تشخیص مراحل اختیاری و یافتن جایگزین پیشنهادی دوره\u200cهای بایگانی\u200cشده",
       "category": "learning"
     },
     {
       "name": "daneshjooyar",
       "source": "./plugins/daneshjooyar",
-      "description": "Find Daneshjooyar courses and compare prices, teachers, chapters and lesson outlines.",
+      "description": "Find Daneshjooyar courses and compare prices, teachers, chapters and lesson outlines. (daneshjooyar.com) دانشجویار — جست\u200cوجوی دوره، بررسی قیمت و مشخصات مدرس و مقایسهٔ مدت فصل\u200cها و درس\u200cها",
       "category": "learning"
     },
     {
       "name": "toplearn",
       "source": "./plugins/toplearn",
-      "description": "Search Persian TopLearn courses, check prices and levels, and browse instructors and lessons.",
+      "description": "Search Persian TopLearn courses, check prices and levels, and browse instructors and lessons. (toplearn.com) تاپ\u200cلرن — جست\u200cوجوی دوره\u200cهای رایگان، پولی یا اشتراکی، مقایسهٔ مدت درس\u200cها و یافتن دوره\u200cهای دیگر مدرس",
       "category": "learning"
     },
     {
       "name": "jobinja",
       "source": "./plugins/jobinja",
-      "description": "Read-only Jobinja (jobinja.ir) job search, ad details, companies and top-50 scores for Iran.",
+      "description": "Read-only Jobinja (jobinja.ir) job search, ad details, companies and top-50 scores for Iran. (jobinja.ir) جابینجا — جست\u200cوجوی آگهی شغلی، جزئیات آگهی، شرکت\u200cها، آمار حقوق، مهارت\u200cهای پرتقاضا",
       "category": "jobs"
     },
     {
       "name": "jobvision",
       "source": "./plugins/jobvision",
-      "description": "Read-only Jobvision (jobvision.ir) Iran jobs: search ads, job and company details, advertised pay.",
+      "description": "Read-only Jobvision (jobvision.ir) Iran jobs: search ads, job and company details, advertised pay. (jobvision.ir) جاب\u200cویژن — جست\u200cوجوی شغل، حقوق اعلام\u200cشده، شرکت\u200cها، تجربهٔ مصاحبه، بازار کار",
       "category": "jobs"
     },
     {
       "name": "irantalent",
       "source": "./plugins/irantalent",
-      "description": "Read-only IranTalent (irantalent.com) job portal: search jobs, ad details, companies, reviews.",
+      "description": "Read-only IranTalent (irantalent.com) job portal: search jobs, ad details, companies, reviews. (irantalent.com) ایران\u200cتلنت — جست\u200cوجوی شغل، شرکت\u200cها، نظر کارکنان، گزارش حقوق",
       "category": "jobs"
     },
     {
       "name": "quera",
       "source": "./plugins/quera",
-      "description": "Read-only Quera (quera.org): Iranian tech jobs, companies, contests, problems, courses and blog.",
+      "description": "Read-only Quera (quera.org): Iranian tech jobs, companies, contests, problems, courses and blog. (quera.org) کوئرا — شغل\u200cهای فنی، شرکت\u200cها، حقوق، مسابقه، سؤال\u200cهای برنامه\u200cنویسی، دوره و بوت\u200cکمپ",
       "category": "jobs"
     },
     {
       "name": "iran-jobs",
       "source": "./plugins/iran-jobs",
-      "description": "Read-only Iran jobs: IranTalent, Jobinja, Jobvision side by side. Ads, companies, reviews, pay.",
+      "description": "Read-only Iran jobs: IranTalent, Jobinja, Jobvision side by side. Ads, companies, reviews, pay. (irantalent.com) ایران\u200cتلنت، جابینجا، جاب\u200cویژن — آگهی شغلی، شرکت\u200cها، نظرها، تجربهٔ مصاحبه و حقوق در سه سایت کاریابی کنار هم",
       "category": "jobs"
     },
     {
       "name": "e-estekhdam",
       "source": "./plugins/e-estekhdam",
-      "description": "Read-only E-Estekhdam job search, requirements, benefits and public hiring announcements.",
+      "description": "Read-only E-Estekhdam job search, requirements, benefits and public hiring announcements. (e-estekhdam.com) ای استخدام — جست\u200cوجوی شغل بر اساس شهر و نوع قرارداد، بررسی شرایط، مزایا و مهلت درخواست",
       "category": "jobs"
     },
     {
       "name": "iranestekhdam",
       "source": "./plugins/iranestekhdam",
-      "description": "Read-only Iran Estekhdam job search, role and city filters, vacancy details and employer profiles.",
+      "description": "Read-only Iran Estekhdam job search, role and city filters, vacancy details and employer profiles. (iranestekhdam.ir) ایران استخدام — جست\u200cوجوی آگهی بر اساس شغل و شهر، بررسی شرایط همکاری و فرصت\u200cهای دیگر همان شرکت",
       "category": "jobs"
     },
     {
       "name": "ponisha",
       "source": "./plugins/ponisha",
-      "description": "Read-only Ponisha (ponisha.ir) freelance market: projects, bids, freelancers, skill demand.",
+      "description": "Read-only Ponisha (ponisha.ir) freelance market: projects, bids, freelancers, skill demand. (ponisha.ir) پونیشا — پروژه\u200cهای فریلنسری و پیشنهادها، فریلنسرها، خدمات، تقاضای مهارت\u200cها",
       "category": "freelance"
     },
     {
       "name": "karlancer",
       "source": "./plugins/karlancer",
-      "description": "Read-only Karlancer (karlancer.com) freelance projects, freelancers and services in Iran.",
+      "description": "Read-only Karlancer (karlancer.com) freelance projects, freelancers and services in Iran. (karlancer.com) کارلنسر — پروژه\u200cهای فریلنسری، فریلنسرها، خدمات، نرخ بازار، مهارت\u200cهای پرطرفدار",
       "category": "freelance"
     },
     {
       "name": "iran-apps",
       "source": "./plugins/iran-apps",
-      "description": "Unofficial read-only Cafe Bazaar and Myket: search apps, compare versions and ratings, top lists.",
+      "description": "Unofficial read-only Cafe Bazaar and Myket: search apps, compare versions and ratings, top lists. (cafebazaar.ir) کافه\u200cبازار، مایکت — اپلیکیشن\u200cهای اندروید: جست\u200cوجو، مقایسه در هر دو فروشگاه، فهرست\u200cهای برتر، اپ\u200cهای مشابه",
       "category": "software"
     },
     {
       "name": "iran-downloads",
       "source": "./plugins/iran-downloads",
-      "description": "Unofficial read-only metadata search of Soft98, P30Download, Downloadly and VGDL. Links only.",
+      "description": "Unofficial read-only metadata search of Soft98, P30Download, Downloadly and VGDL. Links only. (soft98.ir) سافت۹۸، P30Download، Downloadly، VGDL — جست\u200cوجوی فقط\u200cفراداده در سایت\u200cهای دانلود نرم\u200cافزار و بازی: صفحهٔ مطلب را می\u200cدهد، نه لینک دانلود",
       "category": "software"
     },
     {
       "name": "rtltheme",
       "source": "./plugins/rtltheme",
-      "description": "Read-only RTL-Theme Persian WordPress product search, prices, ratings, FAQs and release notes.",
+      "description": "Read-only RTL-Theme Persian WordPress product search, prices, ratings, FAQs and release notes. (rtl-theme.com) راست\u200cچین — مقایسهٔ قیمت و امتیاز قالب\u200cها و افزونه\u200cهای وردپرس، مرور پرسش\u200cهای متداول و تغییرات هر نسخه",
       "category": "software"
     },
     {
       "name": "iran-cloud-status",
       "source": "./plugins/iran-cloud-status",
-      "description": "Read-only status, incidents and prices of Iranian clouds: Arvan, Hamravesh, Chabokan, Liara, more.",
+      "description": "Read-only status, incidents and prices of Iranian clouds: Arvan, Hamravesh, Chabokan, Liara, more. (arvancloud.ir) ابر آروان، هم\u200cروش، چابکان، لیارا — وضعیت لحظه\u200cای، قطعی\u200cها، تعمیرات برنامه\u200cریزی\u200cشده، پایداری، مقایسهٔ قیمت\u200cهای عمومی",
       "category": "cloud"
     },
     {
       "name": "tgju",
       "source": "./plugins/tgju",
-      "description": "Unofficial read-only TGJU: live Iranian gold, coin, currency and crypto prices with daily history.",
+      "description": "Unofficial read-only TGJU: live Iranian gold, coin, currency and crypto prices with daily history. (tgju.org) تی\u200cجی\u200cیو — قیمت لحظه\u200cای طلا، سکه، دلار، یورو و رمزارز، جدول بازارها، تاریخچهٔ روزانه",
       "category": "prices"
     },
     {
       "name": "iran-crypto",
       "source": "./plugins/iran-crypto",
-      "description": "Unofficial read-only Iranian crypto exchanges: prices in Toman, order books, trades, candles.",
+      "description": "Unofficial read-only Iranian crypto exchanges: prices in Toman, order books, trades, candles. (nobitex.ir) نوبیتکس، والکس، بیت\u200cپین، رمزینکس، تبدیل، او\u200cام\u200cپی\u200cفینکس، اکسیر، بیت ۲۴، بالینکس، آبان تتر، کیف پول من، اوکی اکسچنج، تترلند — مقایسهٔ قیمت ارز در ۱۳ صرافی و کارگزاری و بررسی دفتر سفارش، معاملات و کندل در صورت دسترسی",
       "category": "prices"
     },
     {
       "name": "milligold",
       "source": "./plugins/milligold",
-      "description": "Unofficial read-only Milli.gold: live 18k gold price, history, fees, trade quotes, news and help.",
+      "description": "Unofficial read-only Milli.gold: live 18k gold price, history, fees, trade quotes, news and help. (milli.gold) میلی — قیمت لحظه\u200cای طلای ۱۸ عیار به گرم، تاریخچه، کارمزدها و محاسبهٔ هزینهٔ معامله، تازه\u200cترین اخبار و راهنما، آمار پلتفرم",
       "category": "prices"
     },
     {
       "name": "iran-gold",
       "source": "./plugins/iran-gold",
-      "description": "Read-only 18k gold prices on Iranian sites: Milli.gold, Wallgold, Melligold, Daric, Taline, Talano.",
+      "description": "Read-only 18k gold prices on Iranian sites: Milli.gold, Wallgold, Melligold, Daric, Taline, Talano. (milli.gold) میلی، وال\u200cگلد، ملی\u200cگلد، داریک، طلاین، طلانو — مقایسهٔ قیمت خرید و فروش هر گرم طلای ۱۸ عیار در ۶ پلتفرم به تومان، ارزان\u200cترین جا برای خرید و بهترین جا برای فروش، تاریخچهٔ قیمت میلی",
       "category": "prices"
     },
     {
       "name": "arzdigital",
       "source": "./plugins/arzdigital",
-      "description": "Read-only ArzDigital coin rankings, Toman and USD prices, historical charts and market cap.",
+      "description": "Read-only ArzDigital coin rankings, Toman and USD prices, historical charts and market cap. (arzdigital.com) ارزدیجیتال — جست\u200cوجوی رمزارز با نماد، مقایسهٔ قیمت دلاری و تومانی و بررسی تاریخچهٔ قیمت دلاری",
       "category": "prices"
     },
     {
       "name": "tsetmc",
       "source": "./plugins/tsetmc",
-      "description": "Unofficial read-only Tehran Stock Exchange (TSETMC): quotes, movers, order book, history, indices.",
+      "description": "Unofficial read-only Tehran Stock Exchange (TSETMC): quotes, movers, order book, history, indices. (tsetmc.com) TSETMC — قیمت و معاملات بورس تهران: نماد، بیشترین رشد و افت، دفتر سفارش، تاریخچه، شاخص، حقیقی و حقوقی (ریال)",
       "category": "stocks"
     },
     {
       "name": "codal",
       "source": "./plugins/codal",
-      "description": "Read-only codal.ir: search disclosures of Iranian listed companies, read letters and statements.",
+      "description": "Read-only codal.ir: search disclosures of Iranian listed companies, read letters and statements. (codal.ir) کدال — اطلاعیه\u200cهای شرکت\u200cهای بورسی: صورت مالی، سود هر سهم، گزارش فعالیت ماهانه به\u200cصورت جدول، تصمیم\u200cهای مجمع (میلیون ریال)",
       "category": "stocks"
     },
     {
       "name": "ifb",
       "source": "./plugins/ifb",
-      "description": "Read-only Iran Fara Bourse (ifb.ir): bond, sukuk and treasury yields, IPOs, notices, market stats.",
+      "description": "Read-only Iran Fara Bourse (ifb.ir): bond, sukuk and treasury yields, IPOs, notices, market stats. (ifb.ir) فرابورس — بازده اوراق و صکوک، اسناد خزانه، منحنی بازده، عرضهٔ اولیه، اطلاعیه\u200cها، آمار بازار (ریال)",
       "category": "stocks"
     },
     {
       "name": "fipiran",
       "source": "./plugins/fipiran",
-      "description": "Read-only Fipiran (fipiran.ir) data on Iranian mutual funds and ETFs: NAV, returns, size, managers.",
+      "description": "Read-only Fipiran (fipiran.ir) data on Iranian mutual funds and ETFs: NAV, returns, size, managers. (fipiran.ir) فیپیران — صندوق\u200cهای سرمایه\u200cگذاری و ETF: ارزش هر واحد، بازده، اندازه، مدیر، مقایسهٔ صندوق\u200cها",
       "category": "stocks"
     },
     {
       "name": "ime",
       "source": "./plugins/ime",
-      "description": "Read-only Iran Mercantile Exchange (ime.co.ir): physical trades, supply, prices, market totals.",
+      "description": "Read-only Iran Mercantile Exchange (ime.co.ir): physical trades, supply, prices, market totals. (ime.co.ir) بورس کالا — معاملات بورس کالا، عرضه\u200cها، تاریخچهٔ قیمت، جمع بازار، اختیار معامله، گواهی سپرده (ریال)",
       "category": "stocks"
     },
     {
       "name": "iran-brokers",
       "source": "./plugins/iran-brokers",
-      "description": "Read-only Iran broker data from Mofid and Agah: stocks, funds, options, bonds, gold, education.",
+      "description": "Read-only Iran broker data from Mofid and Agah: stocks, funds, options, bonds, gold, education. (emofid.com) کارگزاری مفید، کارگزاری آگاه — سهام، صندوق\u200cها، اختیار معامله، اوراق و صکوک، طلا و سکه، دیده\u200cبان، اطلاعیه\u200cهای کدال از دو کارگزاری (ریال)",
       "category": "stocks"
     },
     {
       "name": "bourseview",
       "source": "./plugins/bourseview",
-      "description": "Read-only BourseView Iranian market map, sector breadth, ticker comparison and daily movers.",
+      "description": "Read-only BourseView Iranian market map, sector breadth, ticker comparison and daily movers. (bourseview.com) بورس\u200cویو — مقایسهٔ قیمت سهام، رتبه\u200cبندی نمادها بر اساس ارزش معاملات و شمارش نمادهای مثبت و منفی هر صنعت",
       "category": "stocks"
     },
     {
       "name": "cbi",
       "source": "./plugins/cbi",
-      "description": "Read-only Central Bank of Iran (cbi.ir): official FX rates, inflation, policy rates, news.",
+      "description": "Read-only Central Bank of Iran (cbi.ir): official FX rates, inflation, policy rates, news. (cbi.ir) بانک مرکزی — نرخ رسمی ارز و تاریخچهٔ آن، تورم، نرخ\u200cهای سیاستی، نقدینگی، حراج اوراق، خبرها (ریال)",
       "category": "economy"
     },
     {
       "name": "amar",
       "source": "./plugins/amar",
-      "description": "Read-only Statistical Centre of Iran (amar.org.ir): CPI inflation, unemployment, census, any table.",
+      "description": "Read-only Statistical Centre of Iran (amar.org.ir): CPI inflation, unemployment, census, any table. (amar.org.ir) مرکز آمار ایران — تورم، بیکاری، جمعیت، تولید ناخالص داخلی، شاخص قیمت تولیدکننده، جدول\u200cها و تقویم انتشار",
       "category": "economy"
     },
     {
       "name": "iran-news",
       "source": "./plugins/iran-news",
-      "description": "Unofficial read-only Persian news RSS: Mehr, Tabnak, Entekhab, Zoomit, Varzesh3, more.",
+      "description": "Unofficial read-only Persian news RSS: Mehr, Tabnak, Entekhab, Zoomit, Varzesh3, more. (mehrnews.com) مهر، خبرآنلاین، همشهری، تابناک، انتخاب، عصر ایران، زومیت، دیجیاتو، ورزش۳، خبرورزشی — تازه\u200cترین خبرها بر اساس منبع و دسته، جست\u200cوجوی کلیدواژه، متن کامل خبر",
       "category": "news"
     },
     {
       "name": "digiato",
       "source": "./plugins/digiato",
-      "description": "Read-only Digiato tech news: latest, by category, search, full articles, reviews and tags.",
+      "description": "Read-only Digiato tech news: latest, by category, search, full articles, reviews and tags. (digiato.com) دیجیاتو — خبر فناوری: تازه\u200cها، بر اساس دسته و برچسب، جست\u200cوجو، نقدها، متن کامل",
       "category": "news"
     },
     {
       "name": "varzesh3",
       "source": "./plugins/varzesh3",
-      "description": "Read-only Varzesh3 (varzesh3.com) Iranian sports: live scores, tables, fixtures, teams, news.",
+      "description": "Read-only Varzesh3 (varzesh3.com) Iranian sports: live scores, tables, fixtures, teams, news. (varzesh3.com) ورزش۳ — نتایج زنده، جدول لیگ، برنامهٔ بازی\u200cها، تیم\u200cها، بازیکنان، گلزنان، نقل\u200cوانتقالات، پخش تلویزیونی، خبر",
       "category": "sports"
     },
     {
       "name": "football360",
       "source": "./plugins/football360",
-      "description": "Read-only Football 360 competitions, tables, fixtures, results and Persian news.",
+      "description": "Read-only Football 360 competitions, tables, fixtures, results and Persian news. (football360.ir) فوتبال ۳۶۰ — بررسی جدول لیگ، امتیاز و تفاضل گل تیم\u200cها، نتایج و ساعت شروع مسابقات به وقت تهران",
       "category": "sports"
     },
     {
       "name": "footballi",
       "source": "./plugins/footballi",
-      "description": "Read-only Footballi team search, squads, matches, transfers, league tables and football news.",
+      "description": "Read-only Footballi team search, squads, matches, transfers, league tables and football news. (footballi.net) فوتبالی — بررسی فهرست بازیکنان تیم به تفکیک پست، نقل\u200cوانتقالات، برنامهٔ بازی\u200cها و نتایج مسابقات",
       "category": "sports"
     },
     {
       "name": "gamefa",
       "source": "./plugins/gamefa",
-      "description": "Read-only Gamefa (gamefa.com) Persian game and film site: news, scored reviews, profiles, releases.",
+      "description": "Read-only Gamefa (gamefa.com) Persian game and film site: news, scored reviews, profiles, releases. (gamefa.com) گیمفا — خبر بازی و فیلم، نقد با امتیاز، معرفی بازی و فیلم، بازی\u200cهای در راه",
       "category": "entertainment"
     },
     {
       "name": "vigiato",
       "source": "./plugins/vigiato",
-      "description": "Read-only Vigiato Persian game reviews, scores, gaming news, cinema, guides and hardware.",
+      "description": "Read-only Vigiato Persian game reviews, scores, gaming news, cinema, guides and hardware. (vigiato.net) ویجیاتو — مرور نقد و امتیاز بازی\u200cها و پیگیری خبرهای یک بازی یا مجموعه از طریق برچسب\u200cها",
       "category": "entertainment"
     },
     {
       "name": "zoomg",
       "source": "./plugins/zoomg",
-      "description": "Read-only Zoomg gaming, technology and cinema articles, reviews and discussion counts.",
+      "description": "Read-only Zoomg gaming, technology and cinema articles, reviews and discussion counts. (zoomg.ir) زومجی — جست\u200cوجوی مطالب بازی و سینما، مرور گزیدهٔ نقدها و مقایسهٔ تعداد نظرها و پسندها",
       "category": "entertainment"
     },
     {
       "name": "iran-vod",
       "source": "./plugins/iran-vod",
-      "description": "Read-only Filimo and Namava catalogs: search, title details, episodes, new, genres, where to watch.",
+      "description": "Read-only Filimo and Namava catalogs: search, title details, episodes, new, genres, where to watch. (filimo.com) فیلیمو، نماوا — فیلم و سریال در فیلیمو و نماوا: جست\u200cوجو، کجا ببینیم، جزئیات، قسمت\u200cها، تازه\u200cها، مجموعه\u200cها، اشتراک\u200cها",
       "category": "video"
     },
     {
       "name": "filmnet",
       "source": "./plugins/filmnet",
-      "description": "Read-only Filmnet movie and series search, genres, cast, episodes and related titles.",
+      "description": "Read-only Filmnet movie and series search, genres, cast, episodes and related titles. (filmnet.ir) فیلم\u200cنت — جست\u200cوجوی فیلم و سریال بر اساس ژانر، بررسی بازیگران و فهرست قسمت\u200cهای هر فصل",
       "category": "video"
     },
     {
       "name": "hashure",
       "source": "./plugins/hashure",
-      "description": "Read-only Hashure Persian documentary and short film search, credits, genres and collections.",
+      "description": "Read-only Hashure Persian documentary and short film search, credits, genres and collections. (hashure.com) هاشور — جست\u200cوجوی مستند و فیلم کوتاه بر اساس عنوان، خلاصه یا نام عوامل، بررسی زبان و مدت فیلم",
       "category": "video"
     },
     {
       "name": "aparat",
       "source": "./plugins/aparat",
-      "description": "Read-only Aparat (aparat.com) Iranian video platform: search, videos, channels, trending, comments.",
+      "description": "Read-only Aparat (aparat.com) Iranian video platform: search, videos, channels, trending, comments. (aparat.com) آپارات — جست\u200cوجوی ویدیو، جزئیات و نظرها، ویدیوهای مرتبط، کانال\u200cها، دسته\u200cها، پربازدیدها",
       "category": "media"
     },
     {
       "name": "namasha",
       "source": "./plugins/namasha",
-      "description": "Read-only Namasha (namasha.com) Iranian video platform: search, videos, channels, categories.",
+      "description": "Read-only Namasha (namasha.com) Iranian video platform: search, videos, channels, categories. (namasha.com) نماشا — جست\u200cوجوی ویدیو، جزئیات و نظرها، کانال\u200cها، ویدیوهای ویژه، دسته\u200cها",
       "category": "media"
     },
     {
       "name": "telewebion",
       "source": "./plugins/telewebion",
-      "description": "Read-only Telewebion (telewebion.ir) IRIB TV: channels, what aired, programs, episodes, live sports.",
+      "description": "Read-only Telewebion (telewebion.ir) IRIB TV: channels, what aired, programs, episodes, live sports. (telewebion.ir) تلوبیون — شبکه\u200cهای تلویزیون، جدول پخش، پخش زنده، برنامه\u200cها، قسمت\u200cها، ورزش زنده",
       "category": "media"
     },
     {
       "name": "iranseda",
       "source": "./plugins/iranseda",
-      "description": "Read-only Iranseda (IRIB audio): radio channels, live streams, schedules, audiobooks, music, Quran.",
+      "description": "Read-only Iranseda (IRIB audio): radio channels, live streams, schedules, audiobooks, music, Quran. (iranseda.ir) ایران\u200cصدا — شبکه\u200cهای رادیو، پخش زنده و جدول پخش، برنامه\u200cها، کتاب صوتی، موسیقی، قرآن",
       "category": "media"
     },
     {
       "name": "dalfak",
       "source": "./plugins/dalfak",
-      "description": "Read-only Dalfak Persian video search, channels, topic lists and publication metadata.",
+      "description": "Read-only Dalfak Persian video search, channels, topic lists and publication metadata. (dalfak.com) دالفک — جست\u200cوجوی ویدئو بر اساس موضوع، بررسی مدت و تاریخ انتشار و مرور ویدئوهای یک کانال",
       "category": "media"
     },
     {
       "name": "shenoto",
       "source": "./plugins/shenoto",
-      "description": "Read-only Shenoto Persian podcast channels, episodes, audiobooks and categories.",
+      "description": "Read-only Shenoto Persian podcast channels, episodes, audiobooks and categories. (shenoto.com) شنوتو — جست\u200cوجوی قسمت\u200cهای پادکست و کتاب صوتی، بررسی توضیحات، مدت پخش و نام پدیدآورندگان",
       "category": "media"
     },
     {
       "name": "cinematicket",
       "source": "./plugins/cinematicket",
-      "description": "Read-only Cinematicket (cinematicket.org): cinemas, films, showtimes, prices, theatre, box office.",
+      "description": "Read-only Cinematicket (cinematicket.org): cinemas, films, showtimes, prices, theatre, box office. (cinematicket.org) سینماتیکت — فیلم\u200cهای روی پرده، سینماها، سانس و قیمت بلیت، اکران\u200cهای آینده، تئاتر، فروش گیشه",
       "category": "events"
     },
     {
       "name": "tiwall",
       "source": "./plugins/tiwall",
-      "description": "Read-only Tiwall (tiwall.com) Iranian event tickets: theatre, concerts, venues, sessions, prices.",
+      "description": "Read-only Tiwall (tiwall.com) Iranian event tickets: theatre, concerts, venues, sessions, prices. (tiwall.com) تیوال — تئاتر، کنسرت و رویدادها: جست\u200cوجو، سانس و قیمت، سالن\u200cها، نقدها",
       "category": "events"
     },
     {
       "name": "evand",
       "source": "./plugins/evand",
-      "description": "Read-only Evand event search, city filters, schedules, ticket prices and organizer listings.",
+      "description": "Read-only Evand event search, city filters, schedules, ticket prices and organizer listings. (evand.com) ایوند — جست\u200cوجوی رویدادهای حضوری و آنلاین، بررسی زمان برگزاری، قیمت بلیت و برنامه\u200cهای دیگر برگزارکننده",
       "category": "events"
     },
     {
       "name": "honarticket",
       "source": "./plugins/honarticket",
-      "description": "Read-only Honarticket concerts, stage events, public showtimes, venues and ticket price previews.",
+      "description": "Read-only Honarticket concerts, stage events, public showtimes, venues and ticket price previews. (honarticket.com) هنرتیکت — یافتن اجراها بر اساس هنرمند، شهر یا سالن، بررسی ساعت هر اجرا و قیمت بلیت",
       "category": "events"
     },
     {
       "name": "time-ir",
       "source": "./plugins/time-ir",
-      "description": "Read-only Time.ir Iranian calendar: Jalali/Gregorian/Hijri dates, holidays, events, prayer times.",
+      "description": "Read-only Time.ir Iranian calendar: Jalali/Gregorian/Hijri dates, holidays, events, prayer times. (time.ir) تایم — تاریخ شمسی، میلادی و قمری، تعطیلات و تعطیلی\u200cهای پشت\u200cسرهم، مناسبت\u200cها، اوقات شرعی، قبله",
       "category": "calendar"
     },
     {
       "name": "bahesab",
       "source": "./plugins/bahesab",
-      "description": "Read-only Bahesab Iranian calendar, month events, holidays, date lookup and Tehran prayer times.",
+      "description": "Read-only Bahesab Iranian calendar, month events, holidays, date lookup and Tehran prayer times. (bahesab.ir) باحساب — تطبیق تاریخ شمسی و میلادی، بررسی مناسبت\u200cها، تعطیلات رسمی و اوقات شرعی تهران",
       "category": "calendar"
     },
     {
       "name": "iran-quake",
       "source": "./plugins/iran-quake",
-      "description": "Unofficial read-only Iran earthquakes: latest, search, strongest, detail, stats (USGS, EMSC, IRSC).",
+      "description": "Unofficial read-only Iran earthquakes: latest, search, strongest, detail, stats (USGS, EMSC, IRSC). (irsc.ut.ac.ir) مرکز لرزه\u200cنگاری، USGS، EMSC — تازه\u200cترین و قوی\u200cترین زلزله\u200cهای ایران، جست\u200cوجوی سوابق، جزئیات رویداد، آمار لرزه\u200cخیزی",
       "category": "quakes"
     },
     {
       "name": "iran-weather",
       "source": "./plugins/iran-weather",
-      "description": "Read-only Iran Meteorological Org (irimo.ir): city forecasts, observations, warnings.",
+      "description": "Read-only Iran Meteorological Org (irimo.ir): city forecasts, observations, warnings. (irimo.ir) سازمان هواشناسی — پیش\u200cبینی شهرها، دیده\u200cبانی لحظه\u200cای، هشدارهای هواشناسی، هوای جاده و فرودگاه، بولتن\u200cها",
       "category": "weather"
     },
     {
       "name": "qavanin",
       "source": "./plugins/qavanin",
-      "description": "Unofficial read-only qavanin.ir: search Iranian laws and regulations, read full text and status.",
+      "description": "Unofficial read-only qavanin.ir: search Iranian laws and regulations, read full text and status. (qavanin.ir) سامانهٔ قوانین — ۱۶۸ هزار قانون، مقرره و رأی: جست\u200cوجو، متن کامل، یک ماده، اصلاحات، اسناد مرتبط",
       "category": "law"
     },
     {
       "name": "rrk",
       "source": "./plugins/rrk",
-      "description": "Read-only Official Gazette of Iran (rrk.ir): search laws and rulings, read their text.",
+      "description": "Read-only Official Gazette of Iran (rrk.ir): search laws and rulings, read their text. (rrk.ir) روزنامهٔ رسمی — قوانین، مصوبات و آرای منتشرشده در روزنامهٔ رسمی: جست\u200cوجو، تازه\u200cترین\u200cها، متن کامل",
       "category": "law"
     },
     {
       "name": "iran-tax",
       "source": "./plugins/iran-tax",
-      "description": "Unofficial read-only Iranian tax: goods IDs and VAT, activity codes, property values, tax laws.",
+      "description": "Unofficial read-only Iranian tax: goods IDs and VAT, activity codes, property values, tax laws. (tax.gov.ir) سازمان امور مالیاتی، سامانهٔ شناسه کالا، پایگاه قوانین مالیاتی — شناسهٔ کالا و خدمت با نرخ ارزش افزوده، کد فعالیت، ارزش معاملاتی املاک، قوانین و بخشنامه\u200cهای مالیاتی، پرسش\u200cهای متداول",
       "category": "tax"
     },
     {
       "name": "iran-insurance",
       "source": "./plugins/iran-insurance",
-      "description": "Read-only Iran insurance: BimeBazar and Azki side by side. Quotes, ratings, travel prices, guides.",
+      "description": "Read-only Iran insurance: BimeBazar and Azki side by side. Quotes, ratings, travel prices, guides. (bimebazar.com) بیمه\u200cبازار، ازکی — بیمه\u200cگرها و رتبه\u200cشان، استعلام بیمهٔ مسافرتی، شخص ثالث، بدنه، موتور، آتش\u200cسوزی و درمان کنار هم",
       "category": "insurance"
     },
     {
       "name": "rasmio",
       "source": "./plugins/rasmio",
-      "description": "Read-only Rasmio (rasmio.com): Iranian companies, board members, gazette ads, products, brands.",
+      "description": "Read-only Rasmio (rasmio.com): Iranian companies, board members, gazette ads, products, brands. (rasmio.com) رسمیو — شرکت\u200cهای ایرانی، اعضای هیئت\u200cمدیره، آگهی\u200cهای روزنامهٔ رسمی، محصولات، برندها، علامت تجاری و اختراع (ریال)",
       "category": "companies"
     },
     {
       "name": "iran-dictionary",
       "source": "./plugins/iran-dictionary",
-      "description": "Read-only Persian dictionaries: Abadis and Vajehyab. Meanings, synonyms, translation, names.",
+      "description": "Read-only Persian dictionaries: Abadis and Vajehyab. Meanings, synonyms, translation, names. (abadis.ir) آبادیس، واژه\u200cیاب — معنی واژه، مترادف، ترجمهٔ انگلیسی و فارسی، معنی نام\u200cها",
       "category": "reference"
     },
     {
       "name": "persian-wikipedia",
       "source": "./plugins/persian-wikipedia",
-      "description": "Read-only Persian Wikipedia (fa.wikipedia.org): search, summaries, article text, nearby places.",
+      "description": "Read-only Persian Wikipedia (fa.wikipedia.org): search, summaries, article text, nearby places. (fa.wikipedia.org) ویکی\u200cپدیای فارسی — جست\u200cوجوی مقاله، خلاصه، متن کامل و بخش\u200cها، جعبهٔ اطلاعات، داغ\u200cترین\u200cها، مکان\u200cهای نزدیک",
       "category": "reference"
     },
     {
       "name": "ganjoor",
       "source": "./plugins/ganjoor",
-      "description": "Read-only Ganjoor (ganjoor.net) Persian poetry: poems with meanings, search, meters, audio.",
+      "description": "Read-only Ganjoor (ganjoor.net) Persian poetry: poems with meanings, search, meters, audio. (ganjoor.net) گنجور — شعر کلاسیک فارسی: جست\u200cوجوی شعر با واژه یا مضمون، یافتن شعرِ یک بیتِ ازبر، معنی بیت\u200cها، شاعران، وزن\u200cها، خوانش\u200cها، فال حافظ",
       "category": "literature"
     },
     {
       "name": "virgool",
       "source": "./plugins/virgool",
-      "description": "Read-only Virgool (virgool.ir) Persian blog platform: search, posts, authors, topics, publications.",
+      "description": "Read-only Virgool (virgool.ir) Persian blog platform: search, posts, authors, topics, publications. (virgool.io) ویرگول — پست\u200cهای وبلاگ فارسی، نظرها، نویسنده\u200cها، موضوع\u200cها، برچسب\u200cها، نشریه\u200cها",
       "category": "community"
     },
     {
       "name": "ninisite",
       "source": "./plugins/ninisite",
-      "description": "Read-only Ninisite (ninisite.com) parenting forum topics, articles and pregnancy weeks.",
+      "description": "Read-only Ninisite (ninisite.com) parenting forum topics, articles and pregnancy weeks. (ninisite.com) نی\u200cنی\u200cسایت — تاپیک\u200cهای انجمن والدین، بحث\u200cهای داغ، مقاله\u200cها، بارداری هفته به هفته",
       "category": "community"
     },
     {
       "name": "payping",
       "source": "./plugins/payping",
-      "description": "PayPing merchant account for agents: balance, sales, invoices; create invoices and payment links.",
+      "description": "PayPing merchant account for agents: balance, sales, invoices; create invoices and payment links. (payping.ir) پی\u200cپینگ — خواندن موجودی، فروش و مشتری\u200cها؛ ساخت محصول، لینک پرداخت، کوپن و فاکتور",
       "category": "business"
     },
     {
       "name": "bale",
       "source": "./plugins/bale",
-      "description": "Private, local Bale bot for agents: read, search and answer messages, ask and wait, files.",
+      "description": "Private, local Bale bot for agents: read, search and answer messages, ask and wait, files. (bale.ai) بله — خواندن و پاسخ دادن به پیام\u200cهای ربات شما، پرسیدن و منتظر جواب ماندن، ارسال فایل",
       "category": "messaging"
     },
     {
       "name": "pasavard",
       "source": "./plugins/pasavard",
-      "description": "Pasavard: hourly-tracked Digikala/Snappshop price lists by category and budget, with cashback links. Read-only.",
+      "description": "Pasavard: hourly-tracked Digikala/Snappshop price lists by category and budget, with cashback links. Read-only. (pasavard.ir) پس\u200cآورد — قیمت ساعتی دیجی\u200cکالا و اسنپ\u200cشاپ: بهترین\u200cها در هر بازهٔ قیمت نسبت به کمترین قیمت ۳۰ روز اخیر هر کالا، با لینک همکاری در فروش و کش\u200cبک",
       "category": "shopping"
     },
     {
       "name": "swapwallet",
       "source": "./plugins/swapwallet",
-      "description": "Crypto wallet: balances, P&L, history. Swaps, transfers and withdrawals need Telegram approval.",
+      "description": "Crypto wallet: balances, P&L, history. Swaps, transfers and withdrawals need Telegram approval. (swapwallet.app) سواپ\u200cولت — خواندن موجودی، سود و زیان و تاریخچه؛ درخواست سواپ، انتقال و برداشت که فقط بعد از تأیید شما در تلگرام انجام می\u200cشود",
       "category": "crypto"
     },
     {
       "name": "iran-all",
       "source": "./plugins/iran-all",
-      "description": "All 144 Iranian site servers that need no setup, in one install.",
+      "description": "Install 144 Iranian site servers without required tokens or OAuth.",
       "category": "bundle"
     },
     {
       "name": "iran-food",
       "source": "./plugins/iran-food",
-      "description": "Everything for recipes, food, coffee or groceries in Iran: Snappfood & SnappMarket, Okala, Tapsi Food, Barjil, Bonmano, Sarashpaz Papion.",
+      "description": "Use 6 Iranian servers for recipes, food, coffee or groceries. Includes Snappfood & SnappMarket, Okala, Tapsi Food, Barjil, Bonmano, Sarashpaz Papion.",
       "category": "bundle"
     },
     {
       "name": "iran-shopping",
       "source": "./plugins/iran-shopping",
-      "description": "Everything for electronics, appliances or other goods in Iran: Digikala, Technolife, MasterKala, Baneh, Torob, Basalam, Emalls Price Comparison, Mobile.ir Phones, Zoomit Products, Snapp! Shop, 19Kala, GooshiShop, Lipak, TechnoSun, Entekhab Center, AbzarMart, Abzar Reza, Golsetan, Pasavard.",
+      "description": "Use 19 Iranian servers for electronics, appliances or other goods. Includes Digikala, Technolife, MasterKala, Baneh, Torob, Basalam, Emalls Price Comparison, Mobile.ir Phones, Zoomit Products, Snapp! Shop, 19Kala, GooshiShop, Lipak, TechnoSun, Entekhab Center, AbzarMart, Abzar Reza, Golsetan, Pasavard.",
       "category": "bundle"
     },
     {
       "name": "iran-beauty",
       "source": "./plugins/iran-beauty",
-      "description": "Everything for cosmetics, skin and hair care or perfume in Iran: Khanoumi, Asal Banoo, RojaShop.",
+      "description": "Use 3 Iranian servers for cosmetics, skin and hair care or perfume. Includes Khanoumi, Asal Banoo, RojaShop.",
       "category": "bundle"
     },
     {
       "name": "iran-fashion",
       "source": "./plugins/iran-fashion",
-      "description": "Everything for clothes, shoes or bags in Iran: Shopino, Banimode, Digistyle Fashion, Shixon.",
+      "description": "Use 4 Iranian servers for clothes, shoes or bags. Includes Shopino, Banimode, Digistyle Fashion, Shixon.",
       "category": "bundle"
     },
     {
       "name": "iran-classifieds",
       "source": "./plugins/iran-classifieds",
-      "description": "Everything for classified ads for homes, cars, phones and more in Iran: Divar, Sheypoor Classifieds, Kilid Real Estate.",
+      "description": "Use 3 Iranian servers for classified ads for homes, cars, phones and more. Includes Divar, Sheypoor Classifieds, Kilid Real Estate.",
       "category": "bundle"
     },
     {
       "name": "iran-cars",
       "source": "./plugins/iran-cars",
-      "description": "Everything for used or new car ads and prices in Iran: Bama Cars, Karnameh Cars, Hamrah Mechanic Cars, Khodro45 Used Cars.",
+      "description": "Use 4 Iranian servers for used or new car ads and prices. Includes Bama Cars, Karnameh Cars, Hamrah Mechanic Cars, Khodro45 Used Cars.",
       "category": "bundle"
     },
     {
       "name": "iran-travel",
       "source": "./plugins/iran-travel",
-      "description": "Everything for flights, trains, buses, hotels, villas, tours or destination guides in Iran: Otaghak, Jabama, MrBilit, Flytoday, Alibaba Travel, Eghamat24 Hotels, SnappTrip Hotels and Flights, Raja Train Tickets, Iran Bus Tickets, Iran Hotel Online, Jajiga rentals, Shab villa rentals, Lastsecond tours, Karnaval travel guides, Kojaro travel directory.",
+      "description": "Use 15 Iranian servers for flights, trains, buses, hotels, villas, tours or destination guides. Includes Otaghak, Jabama, MrBilit, Flytoday, Alibaba Travel, Eghamat24 Hotels, SnappTrip Hotels and Flights, Raja Train Tickets, Iran Bus Tickets, Iran Hotel Online, Jajiga rentals, Shab villa rentals, Lastsecond tours, Karnaval travel guides, Kojaro travel directory.",
       "category": "bundle"
     },
     {
       "name": "iran-maps",
       "source": "./plugins/iran-maps",
-      "description": "Everything for places, addresses, routes, travel times or road closures in Iran: Neshan Maps, Balad Maps, Iran Roads.",
+      "description": "Use 3 Iranian servers for places, addresses, routes, travel times or road closures. Includes Neshan Maps, Balad Maps, Iran Roads.",
       "category": "bundle"
     },
     {
       "name": "iran-health",
       "source": "./plugins/iran-health",
-      "description": "Everything for doctors, clinics, labs, appointments or pharmacy products in Iran: Paziresh24, Doctoreto, ExirYab, Darukade Pharmacy, Darmankade directory, Roobera directory, Mosbat-e Sabz.",
+      "description": "Use 7 Iranian servers for doctors, clinics, labs, appointments or pharmacy products. Includes Paziresh24, Doctoreto, ExirYab, Darukade Pharmacy, Darmankade directory, Roobera directory, Mosbat-e Sabz.",
       "category": "bundle"
     },
     {
       "name": "iran-books",
       "source": "./plugins/iran-books",
-      "description": "Everything for ebooks, audiobooks or printed books in Iran: Taaghche, Fidibo, 30book, Iranketab Books, Ketab.ir National Book Catalogue, Gisoom Book Catalogue, Ketabchi Books, Bookroom Books and Literary News, Ketabrah Books and Audiobooks.",
+      "description": "Use 9 Iranian servers for ebooks, audiobooks or printed books. Includes Taaghche, Fidibo, 30book, Iranketab Books, Ketab.ir National Book Catalogue, Gisoom Book Catalogue, Ketabchi Books, Bookroom Books and Literary News, Ketabrah Books and Audiobooks.",
       "category": "bundle"
     },
     {
       "name": "iran-research",
       "source": "./plugins/iran-research",
-      "description": "Everything for academic papers, journal issues, conference records or citation metadata in Iran: Elmnet Research, Ensani Humanities Research, Noormags Journals.",
+      "description": "Use 3 Iranian servers for academic papers, journal issues, conference records or citation metadata. Includes Elmnet Research, Ensani Humanities Research, Noormags Journals.",
       "category": "bundle"
     },
     {
       "name": "iran-learning",
       "source": "./plugins/iran-learning",
-      "description": "Everything for online courses, lessons or certificates in Iran: Maktabkhooneh, Faradars Courses, Sabzlearn Courses, Sokan Academy, Daneshjooyar Courses, TopLearn Courses.",
+      "description": "Use 6 Iranian servers for online courses, lessons or certificates. Includes Maktabkhooneh, Faradars Courses, Sabzlearn Courses, Sokan Academy, Daneshjooyar Courses, TopLearn Courses.",
       "category": "bundle"
     },
     {
       "name": "iran-jobs-bundle",
       "source": "./plugins/iran-jobs-bundle",
-      "description": "Everything for job ads, employers or salaries in Iran: Jobinja Jobs, Jobvision Jobs, IranTalent Jobs, Quera, Iran Jobs (IranTalent + Jobinja + Jobvision), E-Estekhdam jobs, Iran Estekhdam jobs.",
+      "description": "Use 7 Iranian servers for job ads, employers or salaries. Includes Jobinja Jobs, Jobvision Jobs, IranTalent Jobs, Quera, Iran Jobs (IranTalent + Jobinja + Jobvision), E-Estekhdam jobs, Iran Estekhdam jobs.",
       "category": "bundle"
     },
     {
       "name": "iran-freelance",
       "source": "./plugins/iran-freelance",
-      "description": "Everything for freelance projects, freelancers or services in Iran: Ponisha Freelance, Karlancer Freelance.",
+      "description": "Use 2 Iranian servers for freelance projects, freelancers or services. Includes Ponisha Freelance, Karlancer Freelance.",
       "category": "bundle"
     },
     {
       "name": "iran-software",
       "source": "./plugins/iran-software",
-      "description": "Everything for Android apps, WordPress themes and plugins, or software and game listings in Iran: Iran Apps, Iran Software Downloads, RTL-Theme.",
+      "description": "Use 3 Iranian servers for Android apps, WordPress themes and plugins, or software and game listings. Includes Iran Apps, Iran Software Downloads, RTL-Theme.",
       "category": "bundle"
     },
     {
       "name": "iran-prices",
       "source": "./plugins/iran-prices",
-      "description": "Everything for live gold, coin, currency or crypto prices in Iran: TGJU Prices, Iran Crypto Exchanges, Milli.gold Prices, Iran Gold Prices, ArzDigital.",
+      "description": "Use 5 Iranian servers for live gold, coin, currency or crypto prices. Includes TGJU Prices, Iran Crypto Exchanges, Milli.gold Prices, Iran Gold Prices, ArzDigital.",
       "category": "bundle"
     },
     {
       "name": "iran-stocks",
       "source": "./plugins/iran-stocks",
-      "description": "Everything for stock exchange quotes, company filings, funds, bonds or commodity exchange trades in Iran: TSETMC Tehran Stock Exchange, Codal (کدال) Disclosures, Iran Fara Bourse, Fipiran Funds, Iran Mercantile Exchange, Iran Brokers Market Data, BourseView.",
+      "description": "Use 7 Iranian servers for stock exchange quotes, company filings, funds, bonds or commodity exchange trades. Includes TSETMC Tehran Stock Exchange, Codal (کدال) Disclosures, Iran Fara Bourse, Fipiran Funds, Iran Mercantile Exchange, Iran Brokers Market Data, BourseView.",
       "category": "bundle"
     },
     {
       "name": "iran-economy",
       "source": "./plugins/iran-economy",
-      "description": "Everything for official exchange rates, inflation, unemployment or other economic statistics in Iran: Central Bank of Iran, Statistical Centre of Iran.",
+      "description": "Use 2 Iranian servers for official exchange rates, inflation, unemployment or other economic statistics. Includes Central Bank of Iran, Statistical Centre of Iran.",
       "category": "bundle"
     },
     {
       "name": "iran-news-bundle",
       "source": "./plugins/iran-news-bundle",
-      "description": "Everything for news headlines or full news articles in Iran: Iran News RSS, Digiato Tech News.",
+      "description": "Use 2 Iranian servers for news headlines or full news articles. Includes Iran News RSS, Digiato Tech News.",
       "category": "bundle"
     },
     {
       "name": "iran-sports",
       "source": "./plugins/iran-sports",
-      "description": "Everything for live scores, league tables, fixtures or sports news in Iran: Varzesh3 Sports, Football 360, Footballi.",
+      "description": "Use 3 Iranian servers for live scores, league tables, fixtures or sports news. Includes Varzesh3 Sports, Football 360, Footballi.",
       "category": "bundle"
     },
     {
       "name": "iran-entertainment",
       "source": "./plugins/iran-entertainment",
-      "description": "Everything for game and film news, reviews or release dates in Iran: Gamefa, Vigiato, Zoomg.",
+      "description": "Use 3 Iranian servers for game and film news, reviews or release dates. Includes Gamefa, Vigiato, Zoomg.",
       "category": "bundle"
     },
     {
       "name": "iran-video",
       "source": "./plugins/iran-video",
-      "description": "Everything for films, series, documentaries, episode details or streaming availability in Iran: Filimo and Namava, Filmnet, Hashure.",
+      "description": "Use 3 Iranian servers for films, series, documentaries, episode details or streaming availability. Includes Filimo and Namava, Filmnet, Hashure.",
       "category": "bundle"
     },
     {
       "name": "iran-media",
       "source": "./plugins/iran-media",
-      "description": "Everything for online videos, TV schedules, podcasts, audiobooks or radio archives in Iran: Aparat Videos, Namasha Videos, Telewebion TV, Iranseda Radio Archive, Dalfak, Shenoto.",
+      "description": "Use 6 Iranian servers for online videos, TV schedules, podcasts, audiobooks or radio archives. Includes Aparat Videos, Namasha Videos, Telewebion TV, Iranseda Radio Archive, Dalfak, Shenoto.",
       "category": "bundle"
     },
     {
       "name": "iran-events",
       "source": "./plugins/iran-events",
-      "description": "Everything for cinema showtimes or theatre, concert and event tickets in Iran: Cinematicket Tickets, Tiwall Events, Evand events, Honarticket event listings.",
+      "description": "Use 4 Iranian servers for cinema showtimes or theatre, concert and event tickets. Includes Cinematicket Tickets, Tiwall Events, Evand events, Honarticket event listings.",
       "category": "bundle"
     },
     {
       "name": "iran-calendar",
       "source": "./plugins/iran-calendar",
-      "description": "Everything for Jalali, Gregorian or Hijri dates, holidays or prayer times in Iran: Time.ir Calendar, Bahesab.",
+      "description": "Use 2 Iranian servers for Jalali, Gregorian or Hijri dates, holidays or prayer times. Includes Time.ir Calendar, Bahesab.",
       "category": "bundle"
     },
     {
       "name": "iran-law",
       "source": "./plugins/iran-law",
-      "description": "Everything for laws, regulations, court votes, legal opinions or Official Gazette texts in Iran: Qavanin, Official Gazette of Iran.",
+      "description": "Use 2 Iranian servers for laws, regulations, court votes, legal opinions or Official Gazette texts. Includes Qavanin, Official Gazette of Iran.",
       "category": "bundle"
     },
     {
       "name": "iran-reference",
       "source": "./plugins/iran-reference",
-      "description": "Everything for Persian word meanings, synonyms, translations or encyclopedia articles in Iran: Iran Dictionary (Abadis + Vajehyab), Persian Wikipedia.",
+      "description": "Use 2 Iranian servers for Persian word meanings, synonyms, translations or encyclopedia articles. Includes Iran Dictionary (Abadis + Vajehyab), Persian Wikipedia.",
       "category": "bundle"
     },
     {
       "name": "iran-community",
       "source": "./plugins/iran-community",
-      "description": "Everything for Persian blog posts, forum topics or parenting articles in Iran: Virgool Blog, Ninisite Parenting.",
+      "description": "Use 2 Iranian servers for Persian blog posts, forum topics or parenting articles. Includes Virgool Blog, Ninisite Parenting.",
       "category": "bundle"
     }
   ]

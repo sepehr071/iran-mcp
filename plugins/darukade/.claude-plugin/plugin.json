@@ -1,8 +1,8 @@
 {
   "name": "darukade",
   "displayName": "Darukade Pharmacy",
-  "version": "0.2.2",
-  "description": "Read-only Darukade (darukade.com) pharmacy: products, prices, ingredients, usage, reviews.",
+  "version": "0.2.2+skill.3124af11b6",
+  "description": "Read-only Darukade (darukade.com) pharmacy: products, prices, ingredients, usage, reviews. (darukade.com) داروکده — محصولات داروخانه و مراقبتی: قیمت، ارزان\u200cترین، ترکیبات، طرز مصرف، نظرها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

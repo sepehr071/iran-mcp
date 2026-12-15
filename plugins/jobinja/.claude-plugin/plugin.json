@@ -1,8 +1,8 @@
 {
   "name": "jobinja",
   "displayName": "Jobinja Jobs",
-  "version": "0.2.2",
-  "description": "Read-only Jobinja (jobinja.ir) job search, ad details, companies and top-50 scores for Iran.",
+  "version": "0.2.2+skill.05a9efbf0b",
+  "description": "Read-only Jobinja (jobinja.ir) job search, ad details, companies and top-50 scores for Iran. (jobinja.ir) جابینجا — جست\u200cوجوی آگهی شغلی، جزئیات آگهی، شرکت\u200cها، آمار حقوق، مهارت\u200cهای پرتقاضا",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

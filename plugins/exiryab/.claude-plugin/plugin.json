@@ -1,8 +1,8 @@
 {
   "name": "exiryab",
   "displayName": "ExirYab",
-  "version": "0.1.0",
-  "description": "Official read-only ExirYab: find Iranian doctors by name, city and specialty, with clinics and maps.",
+  "version": "0.1.0+skill.36d78ad4b2",
+  "description": "Official read-only ExirYab: find Iranian doctors by name, city and specialty, with clinics and maps. (exiryab.com) اکسیریاب — پیدا کردن پزشک با نام، شهر و تخصص: پروفایل، مطب\u200cها، تلفن، ساعت کاری، موقعیت روی نقشه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

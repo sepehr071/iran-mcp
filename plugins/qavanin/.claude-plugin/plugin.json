@@ -1,8 +1,8 @@
 {
   "name": "qavanin",
   "displayName": "Qavanin",
-  "version": "0.2.4",
-  "description": "Unofficial read-only qavanin.ir: search Iranian laws and regulations, read full text and status.",
+  "version": "0.2.4+skill.6714513461",
+  "description": "Unofficial read-only qavanin.ir: search Iranian laws and regulations, read full text and status. (qavanin.ir) سامانهٔ قوانین — ۱۶۸ هزار قانون، مقرره و رأی: جست\u200cوجو، متن کامل، یک ماده، اصلاحات، اسناد مرتبط",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

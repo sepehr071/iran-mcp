@@ -1,8 +1,8 @@
 {
   "name": "pasavard",
   "displayName": "Pasavard",
-  "version": "1.0.0",
-  "description": "Pasavard: hourly-tracked Digikala/Snappshop price lists by category and budget, with cashback links. Read-only.",
+  "version": "1.0.0+skill.79fe6aa1d3",
+  "description": "Pasavard: hourly-tracked Digikala/Snappshop price lists by category and budget, with cashback links. Read-only. (pasavard.ir) پس\u200cآورد — قیمت ساعتی دیجی\u200cکالا و اسنپ\u200cشاپ: بهترین\u200cها در هر بازهٔ قیمت نسبت به کمترین قیمت ۳۰ روز اخیر هر کالا، با لینک همکاری در فروش و کش\u200cبک",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

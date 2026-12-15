@@ -1,8 +1,8 @@
 {
   "name": "iranseda",
   "displayName": "Iranseda Radio Archive",
-  "version": "0.1.2",
-  "description": "Read-only Iranseda (IRIB audio): radio channels, live streams, schedules, audiobooks, music, Quran.",
+  "version": "0.1.2+skill.0c7ce5178b",
+  "description": "Read-only Iranseda (IRIB audio): radio channels, live streams, schedules, audiobooks, music, Quran. (iranseda.ir) ایران\u200cصدا — شبکه\u200cهای رادیو، پخش زنده و جدول پخش، برنامه\u200cها، کتاب صوتی، موسیقی، قرآن",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

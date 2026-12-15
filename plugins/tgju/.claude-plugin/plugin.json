@@ -1,8 +1,8 @@
 {
   "name": "tgju",
   "displayName": "TGJU Prices",
-  "version": "0.2.3",
-  "description": "Unofficial read-only TGJU: live Iranian gold, coin, currency and crypto prices with daily history.",
+  "version": "0.2.3+skill.4c6ad462bc",
+  "description": "Unofficial read-only TGJU: live Iranian gold, coin, currency and crypto prices with daily history. (tgju.org) تی\u200cجی\u200cیو — قیمت لحظه\u200cای طلا، سکه، دلار، یورو و رمزارز، جدول بازارها، تاریخچهٔ روزانه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

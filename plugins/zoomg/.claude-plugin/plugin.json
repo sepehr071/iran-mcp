@@ -1,8 +1,8 @@
 {
   "name": "zoomg",
   "displayName": "Zoomg",
-  "version": "0.1.0",
-  "description": "Read-only Zoomg gaming, technology and cinema articles, reviews and discussion counts.",
+  "version": "0.1.0+skill.77bfbd3e6c",
+  "description": "Read-only Zoomg gaming, technology and cinema articles, reviews and discussion counts. (zoomg.ir) زومجی — جست\u200cوجوی مطالب بازی و سینما، مرور گزیدهٔ نقدها و مقایسهٔ تعداد نظرها و پسندها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

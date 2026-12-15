@@ -1,8 +1,8 @@
 {
   "name": "rasmio",
   "displayName": "Rasmio Company Registry",
-  "version": "0.2.2",
-  "description": "Read-only Rasmio (rasmio.com): Iranian companies, board members, gazette ads, products, brands.",
+  "version": "0.2.2+skill.128dfd62ab",
+  "description": "Read-only Rasmio (rasmio.com): Iranian companies, board members, gazette ads, products, brands. (rasmio.com) رسمیو — شرکت\u200cهای ایرانی، اعضای هیئت\u200cمدیره، آگهی\u200cهای روزنامهٔ رسمی، محصولات، برندها، علامت تجاری و اختراع (ریال)",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

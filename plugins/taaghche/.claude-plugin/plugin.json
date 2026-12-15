@@ -1,8 +1,8 @@
 {
   "name": "taaghche",
   "displayName": "Taaghche",
-  "version": "0.4.3",
-  "description": "Unofficial read-only Taaghche: search Persian ebooks and audiobooks, compare prices, read reviews.",
+  "version": "0.4.3+skill.0e28ef68a3",
+  "description": "Unofficial read-only Taaghche: search Persian ebooks and audiobooks, compare prices, read reviews. (taaghche.com) طاقچه — کتاب الکترونیکی و صوتی: قیمت، تخفیف، نظرها، پرفروش\u200cها، کتاب رایگان",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

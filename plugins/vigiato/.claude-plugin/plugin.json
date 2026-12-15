@@ -1,8 +1,8 @@
 {
   "name": "vigiato",
   "displayName": "Vigiato",
-  "version": "0.1.0",
-  "description": "Read-only Vigiato Persian game reviews, scores, gaming news, cinema, guides and hardware.",
+  "version": "0.1.0+skill.f2138b40d2",
+  "description": "Read-only Vigiato Persian game reviews, scores, gaming news, cinema, guides and hardware. (vigiato.net) ویجیاتو — مرور نقد و امتیاز بازی\u200cها و پیگیری خبرهای یک بازی یا مجموعه از طریق برچسب\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

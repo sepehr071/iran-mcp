@@ -1,8 +1,8 @@
 {
   "name": "gooshishop",
   "displayName": "GooshiShop",
-  "version": "0.1.0",
-  "description": "Unofficial read-only GooshiShop catalog with phone prices, specifications and available variants.",
+  "version": "0.1.0+skill.0c579b186b",
+  "description": "Unofficial read-only GooshiShop catalog with phone prices, specifications and available variants. (gooshishop.com) گوشی\u200cشاپ — جست\u200cوجوی گوشی بر اساس حافظه و بودجه، مقایسهٔ قیمت نقدی برای ترکیب\u200cهای مختلف رنگ و ضمانت",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

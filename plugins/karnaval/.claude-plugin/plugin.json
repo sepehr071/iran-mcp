@@ -1,8 +1,8 @@
 {
   "name": "karnaval",
   "displayName": "Karnaval travel guides",
-  "version": "0.1.1",
-  "description": "Read-only Karnaval destination guides, attractions, itineraries, hotels and vacation rentals.",
+  "version": "0.1.1+skill.42ff4dc46b",
+  "description": "Read-only Karnaval destination guides, attractions, itineraries, hotels and vacation rentals. (karnaval.ir) کارناوال — مرور برنامهٔ روزانهٔ سفر، بررسی ساعت بازدید و زمان پیشنهادی برای دیدن هر جاذبه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

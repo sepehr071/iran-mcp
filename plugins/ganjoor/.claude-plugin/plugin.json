@@ -1,8 +1,8 @@
 {
   "name": "ganjoor",
   "displayName": "Ganjoor Poetry",
-  "version": "0.1.1",
-  "description": "Read-only Ganjoor (ganjoor.net) Persian poetry: poems with meanings, search, meters, audio.",
+  "version": "0.1.1+skill.59afa683e9",
+  "description": "Read-only Ganjoor (ganjoor.net) Persian poetry: poems with meanings, search, meters, audio. (ganjoor.net) گنجور — شعر کلاسیک فارسی: جست\u200cوجوی شعر با واژه یا مضمون، یافتن شعرِ یک بیتِ ازبر، معنی بیت\u200cها، شاعران، وزن\u200cها، خوانش\u200cها، فال حافظ",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

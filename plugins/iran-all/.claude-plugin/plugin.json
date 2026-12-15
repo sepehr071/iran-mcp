@@ -1,6 +1,6 @@
 {
   "name": "iran-all",
-  "description": "All 144 Iranian site servers that need no setup, in one install.",
+  "description": "Install 144 Iranian site servers without required tokens or OAuth.",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "evand",
   "displayName": "Evand events",
-  "version": "0.1.0",
-  "description": "Read-only Evand event search, city filters, schedules, ticket prices and organizer listings.",
+  "version": "0.1.0+skill.4a390caa12",
+  "description": "Read-only Evand event search, city filters, schedules, ticket prices and organizer listings. (evand.com) ایوند — جست\u200cوجوی رویدادهای حضوری و آنلاین، بررسی زمان برگزاری، قیمت بلیت و برنامه\u200cهای دیگر برگزارکننده",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

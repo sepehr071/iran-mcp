@@ -1,8 +1,8 @@
 {
   "name": "bookroom",
   "displayName": "Bookroom Books and Literary News",
-  "version": "0.1.0",
-  "description": "Search Bookroom for Persian books, prices, related editions and literary news.",
+  "version": "0.1.0+skill.5c0dd28eac",
+  "description": "Search Bookroom for Persian books, prices, related editions and literary news. (bookroom.ir) پاتوق کتاب فردا — بررسی قیمت و موجودی هر چاپ، یافتن کتاب\u200cهای مشابه و خبرهای مرتبط با کتاب",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

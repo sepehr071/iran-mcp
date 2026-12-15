@@ -1,8 +1,8 @@
 {
   "name": "iran-gold",
   "displayName": "Iran Gold Prices",
-  "version": "0.4.3",
-  "description": "Read-only 18k gold prices on Iranian sites: Milli.gold, Wallgold, Melligold, Daric, Taline, Talano.",
+  "version": "0.4.3+skill.16d1a2ba69",
+  "description": "Read-only 18k gold prices on Iranian sites: Milli.gold, Wallgold, Melligold, Daric, Taline, Talano. (milli.gold) میلی، وال\u200cگلد، ملی\u200cگلد، داریک، طلاین، طلانو — مقایسهٔ قیمت خرید و فروش هر گرم طلای ۱۸ عیار در ۶ پلتفرم به تومان، ارزان\u200cترین جا برای خرید و بهترین جا برای فروش، تاریخچهٔ قیمت میلی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

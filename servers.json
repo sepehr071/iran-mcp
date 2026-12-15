@@ -2626,7 +2626,7 @@
     "repository": "https://github.com/sepehr071/divar-mcp",
     "registry_name": "io.github.sepehr071/divar-mcp",
     "run": "uvx divar-mcp",
-    "read_only": true,
+    "read_only": false,
     "env": [
       {
         "name": "DIVAR_MCP_PROXY",
@@ -2815,13 +2815,13 @@
         "name": "dv_watch",
         "title": "Saved watches",
         "summary": "Save a search and later get only the ads that appeared since the last check; stored in a local file, nothing is pushed.",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "dv_price_trend",
         "title": "Price trend",
         "summary": "The median asking price of a search over the days you have checked it: records one point per day in a local file.",
-        "read_only": true
+        "read_only": false
       }
     ]
   },
@@ -11808,37 +11808,37 @@
         "name": "payping_create_customer",
         "title": "PayPing: create customer",
         "summary": "Save a new customer; returns its `code` (needed for invoices).",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "payping_create_product",
         "title": "PayPing: create product",
         "summary": "Create a product; returns its `code`.",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "payping_create_payment_link",
         "title": "PayPing: create payment link",
         "summary": "Make a permanent public payment page for a product; returns `url`.",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "payping_create_coupon",
         "title": "PayPing: create coupon",
         "summary": "Create an active discount coupon; returns its `code`.",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "payping_create_invoice",
         "title": "PayPing: create invoice",
         "summary": "Create an invoice for a saved customer; returns `code`, `payCode`, `url` (pay page).",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "payping_send_invoice",
         "title": "PayPing: send invoice",
         "summary": "Send an invoice to its customer by SMS/email.",
-        "read_only": true
+        "read_only": false
       }
     ]
   },
@@ -11910,61 +11910,61 @@
         "name": "bot_send_message",
         "title": "Bot: send message",
         "summary": "Send a real text message from the bot.",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "bot_send_file",
         "title": "Bot: send file",
         "summary": "Send a real photo, document, video, audio or voice file from the bot.",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "bot_edit_message",
         "title": "Bot: edit message",
         "summary": "Replace the text of a message the bot sent earlier.",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "bot_delete_message",
         "title": "Bot: delete message",
         "summary": "Delete a message the bot may delete (its own, or as admin).",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "bot_get_new_messages",
         "title": "Bot: new messages",
         "summary": "Get messages people sent the bot since the last check, from all chats, oldest first, and mark them read.",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "bot_list_chats",
         "title": "Bot: list chats",
         "summary": "List the chats this bot has talked in, newest first, with unread count and last message.",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "bot_read_chat",
         "title": "Bot: read chat",
         "summary": "Show a chat's recent messages in both directions, oldest first, and mark the chat read (local store; Bale keeps no history).",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "bot_search_messages",
         "title": "Bot: search messages",
         "summary": "Search stored messages by text, newest first.",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "bot_wait_for_reply",
         "title": "Bot: wait for reply",
         "summary": "Wait until someone writes in a chat or presses a button, then return the new messages (marked read).",
-        "read_only": true
+        "read_only": false
       },
       {
         "name": "bot_download_file",
         "title": "Bot: download file",
         "summary": "Download a file someone sent the bot (max 20 MB) and return its local path.",
-        "read_only": true
+        "read_only": false
       }
     ]
   },

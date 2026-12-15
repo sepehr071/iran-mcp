@@ -1,8 +1,8 @@
 {
   "name": "iran-tax",
   "displayName": "Iran Tax",
-  "version": "0.2.3",
-  "description": "Unofficial read-only Iranian tax: goods IDs and VAT, activity codes, property values, tax laws.",
+  "version": "0.2.3+skill.4810fd1048",
+  "description": "Unofficial read-only Iranian tax: goods IDs and VAT, activity codes, property values, tax laws. (tax.gov.ir) سازمان امور مالیاتی، سامانهٔ شناسه کالا، پایگاه قوانین مالیاتی — شناسهٔ کالا و خدمت با نرخ ارزش افزوده، کد فعالیت، ارزش معاملاتی املاک، قوانین و بخشنامه\u200cهای مالیاتی، پرسش\u200cهای متداول",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

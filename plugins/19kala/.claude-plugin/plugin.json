@@ -1,8 +1,8 @@
 {
   "name": "19kala",
   "displayName": "19Kala",
-  "version": "0.1.0",
-  "description": "Unofficial read-only 19Kala device catalog with prices, availability and specifications.",
+  "version": "0.1.0+skill.bc5ab075fd",
+  "description": "Unofficial read-only 19Kala device catalog with prices, availability and specifications. (19kala.com) ۱۹کالا — جست\u200cوجوی گوشی بر اساس برند و مدل، بررسی موجودی و مقایسهٔ قیمت و مشخصات فنی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

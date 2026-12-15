@@ -1,8 +1,8 @@
 {
   "name": "bale",
   "displayName": "Bale Bot",
-  "version": "0.3.2",
-  "description": "Private, local Bale bot for agents: read, search and answer messages, ask and wait, files.",
+  "version": "0.3.2+skill.6269059c6e",
+  "description": "Private, local Bale bot for agents: read, search and answer messages, ask and wait, files. (bale.ai) بله — خواندن و پاسخ دادن به پیام\u200cهای ربات شما، پرسیدن و منتظر جواب ماندن، ارسال فایل",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

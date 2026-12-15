@@ -1,8 +1,8 @@
 {
   "name": "digistyle",
   "displayName": "Digistyle Fashion",
-  "version": "0.1.2",
-  "description": "Read-only Digistyle (digistyle.com) fashion store: search, filters, product details, brands, deals.",
+  "version": "0.1.2+skill.14e66eb2f7",
+  "description": "Read-only Digistyle (digistyle.com) fashion store: search, filters, product details, brands, deals. (digistyle.com) دیجی\u200cاستایل — پوشاک: جست\u200cوجو با فیلتر، جزئیات کالا، برندها، تخفیف\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

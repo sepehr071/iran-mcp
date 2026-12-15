@@ -1,12 +1,18 @@
 # Changelog
 
-## Unreleased
+## v2.7 (2026-12-15)
 
 ### Added
 
 - 50 Persian website servers with 258 read-only tools across 19 categories. The catalog now covers 147 servers and 1,426 tools. All 50 work without a site login. The catalog pins Karnaval v0.1.1 for its updated guide, attraction and itinerary pages and v0.1.0 for the other 49 servers.
 - Five new Claude Code bundles bring the total to 29. Use `iran-research` for Elmnet, Ensani and Noormags, `iran-sports` for football coverage, `iran-entertainment` for gaming news, `iran-video` for streaming catalogs and `iran-calendar` for dates and conversions.
-- English and Persian server descriptions, example tool names for agents, and a complete [llms.txt](llms.txt) index.
+- The [50 new servers](https://github.com/sepehr071/iran-mcp/pull/27) appear in [llms.txt](llms.txt) and both READMEs. The English and Persian tables include per-server tool counts.
+
+### Changed
+
+- Refreshed all 147 Agent Skills with English and Persian descriptions, suggested read-only tools, exact connection instructions and guidance for handling website data. The plugin version now changes when the skill changes, even when the pinned server package stays the same.
+- Corrected 18 tool flags for Bale, Divar and PayPing. The catalog now distinguishes 142 read-only servers from the 144 that work without required credentials.
+- Updated the GitHub description, marketplace, install and update guides, and English and Persian release banners.
 
 
 ## v2.6 (2026-12-11)

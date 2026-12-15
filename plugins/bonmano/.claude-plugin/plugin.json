@@ -1,8 +1,8 @@
 {
   "name": "bonmano",
   "displayName": "Bonmano",
-  "version": "0.1.0",
-  "description": "Unofficial read-only Bonmano catalog with coffee profiles, brewing methods, stock and prices.",
+  "version": "0.1.0+skill.82b2d2f246",
+  "description": "Unofficial read-only Bonmano catalog with coffee profiles, brewing methods, stock and prices. (bonmano.com) بن\u200cمانو — انتخاب قهوه بر اساس روش دم\u200cآوری، گونه و میزان کافئین، مقایسهٔ قیمت و موجودی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

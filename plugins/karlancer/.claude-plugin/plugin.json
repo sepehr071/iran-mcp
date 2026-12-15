@@ -1,8 +1,8 @@
 {
   "name": "karlancer",
   "displayName": "Karlancer Freelance",
-  "version": "0.2.3",
-  "description": "Read-only Karlancer (karlancer.com) freelance projects, freelancers and services in Iran.",
+  "version": "0.2.3+skill.5039ecd788",
+  "description": "Read-only Karlancer (karlancer.com) freelance projects, freelancers and services in Iran. (karlancer.com) کارلنسر — پروژه\u200cهای فریلنسری، فریلنسرها، خدمات، نرخ بازار، مهارت\u200cهای پرطرفدار",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

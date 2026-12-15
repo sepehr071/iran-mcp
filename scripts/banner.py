@@ -133,13 +133,13 @@ def banner(fa: bool, catalog: list, h: int = H) -> str:
         subtitle = f"وب ایران، آماده برای ایجنت{ZWNJ}های هوش مصنوعی"
         stats = [(f"{servers} سرور".translate(FA_DIGITS), "#2fe0cf", 140),
                  (f"{tools} ابزار".translate(FA_DIGITS), "#ffc23d", 140),
-                 ("قیمت به تومان", "#ff5c8f", 186)]
+                 (f"{servers} اسکیل".translate(FA_DIGITS), "#ff5c8f", 186)]
         font, desc = PERSIAN, f"{servers} سرور MCP و {tools} ابزار برای ایجنت{ZWNJ}های هوش مصنوعی"
     else:
         anchor, tx = "start", card_x + 44
         subtitle = "The Iranian web, wired for AI agents."
         stats = [(f"{servers} servers", "#2fe0cf", 150), (f"{tools} tools", "#ffc23d", 140),
-                 ("Toman prices", "#ff5c8f", 170)]
+                 (f"{servers} skills", "#ff5c8f", 170)]
         font, desc = LATIN, f"{servers} MCP servers and {tools} tools that give AI agents the Iranian web"
 
     return frame(fa, h, desc, f"""<rect x="{tx - (490 if fa else 0)}" y="70" width="490" height="38" rx="19" fill="#000" fill-opacity="0.28" stroke="#fff" stroke-opacity="0.25"/>
@@ -154,14 +154,14 @@ def banner(fa: bool, catalog: list, h: int = H) -> str:
 
 # Release banner: version and the changelog's headline numbers, updated by hand each release.
 # (figure, Persian figure, English line, Persian line, colour)
-RELEASE = "v2.6"
+RELEASE = "v2.7"
 # Preserve the figures on the tagged release when the live catalog grows.
-RELEASE_TOTALS = (97, 1168, 93)  # servers, tools, read-only
+RELEASE_TOTALS = (147, 1426, 142)  # servers, tools, read-only
 HIGHLIGHTS = [
-    ("+1", "+۱", "new server", "سرور تازه", "#2fe0cf"),
-    ("+18", "+۱۸", "Ganjoor tools", "ابزار گنجور", "#ffc23d"),
-    ("38", "۳۸", "server source updates", "سرور با کد به\u200cروز", "#ff5c8f"),
-    ("Git", "Git", "pinned source release", "انتشار کد منبع", "#7c3aed"),
+    ("+50", "+۵۰", "new servers", "سرور جدید", "#2fe0cf"),
+    ("+258", "+۲۵۸", "new tools", "ابزار جدید", "#ffc23d"),
+    ("147", "۱۴۷", "bilingual skills", "اسکیل دوزبانه", "#ff5c8f"),
+    ("29", "۲۹", "plugin bundles", "بستهٔ پلاگین", "#c5a5ff"),
 ]
 
 
@@ -170,16 +170,16 @@ def release(fa: bool, catalog: list, h: int = H) -> str:
     card_x, panel_x = (650, 40) if fa else (40, 670)
     if fa:
         anchor, tx, font = "end", card_x + 590 - 44, PERSIAN
-        title, subtitle, changes = "رفع خطاها", "گنجور به فهرست اضافه شد", "همهٔ تغییرها: CHANGELOG.md"
+        title, subtitle, changes = "وب فارسی", "اسکیل به فارسی و انگلیسی", "همهٔ تغییرها در CHANGELOG.md"
         stats = [(f"{servers} سرور".translate(FA_DIGITS), "#2fe0cf", 140),
                  (f"{tools} ابزار".translate(FA_DIGITS), "#ffc23d", 140),
-                 (f"{read_only} فقط خواندنی".translate(FA_DIGITS), "#ff5c8f", 170)]
+                 (f"{read_only} فقط خواندنی".translate(FA_DIGITS), "#ff5c8f", 194)]
         desc = f"iran-mcp {RELEASE}: " + "، ".join(f"{n} {fa_line}" for _, n, _, fa_line, _ in HIGHLIGHTS)
     else:
         anchor, tx, font = "start", card_x + 44, LATIN
-        title, subtitle, changes = "Audit fixes", "Ganjoor joins the catalog.", "Full changelog: CHANGELOG.md"
+        title, subtitle, changes = "Iranian websites", "Skills in Persian and English", "Full changelog in CHANGELOG.md"
         stats = [(f"{servers} servers", "#2fe0cf", 150), (f"{tools} tools", "#ffc23d", 140),
-                 (f"{read_only} read-only", "#ff5c8f", 150)]
+                 (f"{read_only} read-only", "#ff5c8f", 186)]
         desc = f"iran-mcp {RELEASE}: " + ", ".join(f"{n} {en_line}" for n, _, en_line, _, _ in HIGHLIGHTS)
 
     out = []

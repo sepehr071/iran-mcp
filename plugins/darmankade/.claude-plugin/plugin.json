@@ -1,8 +1,8 @@
 {
   "name": "darmankade",
   "displayName": "Darmankade directory",
-  "version": "0.1.0",
-  "description": "Read-only Darmankade city, specialty, physician and clinic directory for Iran.",
+  "version": "0.1.0+skill.8e17dfdd42",
+  "description": "Read-only Darmankade city, specialty, physician and clinic directory for Iran. (darmankade.com) درمانکده — یافتن پزشک بر اساس تخصص، شهر و محله و بررسی نشانی و روزهای حضور در مطب",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

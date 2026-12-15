@@ -1,8 +1,8 @@
 {
   "name": "shenoto",
   "displayName": "Shenoto",
-  "version": "0.1.0",
-  "description": "Read-only Shenoto Persian podcast channels, episodes, audiobooks and categories.",
+  "version": "0.1.0+skill.fb6e7d4e72",
+  "description": "Read-only Shenoto Persian podcast channels, episodes, audiobooks and categories. (shenoto.com) شنوتو — جست\u200cوجوی قسمت\u200cهای پادکست و کتاب صوتی، بررسی توضیحات، مدت پخش و نام پدیدآورندگان",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

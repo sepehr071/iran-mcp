@@ -1,8 +1,8 @@
 {
   "name": "basalam",
   "displayName": "Basalam",
-  "version": "0.2.3",
-  "description": "Unofficial read-only Basalam marketplace: search products, cheapest offers, shops, reviews.",
+  "version": "0.2.3+skill.3b36b781f6",
+  "description": "Unofficial read-only Basalam marketplace: search products, cheapest offers, shops, reviews. (basalam.com) باسلام — کالای هزاران غرفهٔ کوچک: فیلتر قیمت، ارسال و تخفیف، ارزان\u200cترین پیشنهاد، امتیاز غرفه، نظرها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

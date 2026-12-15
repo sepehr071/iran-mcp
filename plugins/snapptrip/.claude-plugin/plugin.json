@@ -1,8 +1,8 @@
 {
   "name": "snapptrip",
   "displayName": "SnappTrip Hotels and Flights",
-  "version": "0.1.3",
-  "description": "Read-only SnappTrip: Iranian hotel search, rooms, reviews, calendar prices and domestic flights.",
+  "version": "0.1.3+skill.5018b78778",
+  "description": "Read-only SnappTrip: Iranian hotel search, rooms, reviews, calendar prices and domestic flights. (snapptrip.com) اسنپ\u200cتریپ — هتل: جست\u200cوجو، اتاق\u200cها، تقویم قیمت، نظرها؛ پرواز داخلی و قیمت\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

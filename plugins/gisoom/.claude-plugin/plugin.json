@@ -1,8 +1,8 @@
 {
   "name": "gisoom",
   "displayName": "Gisoom Book Catalogue",
-  "version": "0.1.0",
-  "description": "Find Persian books, national bibliographic records, related authors and publishers on Gisoom.",
+  "version": "0.1.0+skill.14cd4bf2ce",
+  "description": "Find Persian books, national bibliographic records, related authors and publishers on Gisoom. (gisoom.com) گیسوم — بررسی شابک و اطلاعات کتاب\u200cشناختی و یافتن کتاب\u200cهای دیگر یک نویسنده، مترجم یا ناشر",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

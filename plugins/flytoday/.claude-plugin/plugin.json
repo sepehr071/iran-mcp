@@ -1,8 +1,8 @@
 {
   "name": "flytoday",
   "displayName": "Flytoday",
-  "version": "0.4.3",
-  "description": "Unofficial read-only Flytoday: Iranian and international flights, hotels, villas, trains, buses.",
+  "version": "0.4.3+skill.5f13f3c948",
+  "description": "Unofficial read-only Flytoday: Iranian and international flights, hotels, villas, trains, buses. (flytoday.ir) فلای\u200cتودی — پرواز، قطار، اتوبوس، هتل، ویلا؛ CIP، سیم\u200cکارت eSIM، ویزا، تفریحات",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "sabzlearn",
   "displayName": "Sabzlearn Courses",
-  "version": "0.1.0",
-  "description": "Find Sabzlearn courses and explore current prices, prerequisites, chapters and lesson outlines.",
+  "version": "0.1.0+skill.dd36090d2f",
+  "description": "Find Sabzlearn courses and explore current prices, prerequisites, chapters and lesson outlines. (sabzlearn.ir) سبزلرن — مقایسهٔ قیمت و پیش\u200cنیاز دوره\u200cهای برنامه\u200cنویسی، مرور سرفصل\u200cها، مدت درس\u200cها و وضعیت تکمیل دوره",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

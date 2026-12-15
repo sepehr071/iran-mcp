@@ -1,8 +1,8 @@
 {
   "name": "irantalent",
   "displayName": "IranTalent Jobs",
-  "version": "0.2.2",
-  "description": "Read-only IranTalent (irantalent.com) job portal: search jobs, ad details, companies, reviews.",
+  "version": "0.2.2+skill.9c4bc22ad4",
+  "description": "Read-only IranTalent (irantalent.com) job portal: search jobs, ad details, companies, reviews. (irantalent.com) ایران\u200cتلنت — جست\u200cوجوی شغل، شرکت\u200cها، نظر کارکنان، گزارش حقوق",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

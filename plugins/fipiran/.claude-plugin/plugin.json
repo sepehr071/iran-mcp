@@ -1,8 +1,8 @@
 {
   "name": "fipiran",
   "displayName": "Fipiran Funds",
-  "version": "0.2.2",
-  "description": "Read-only Fipiran (fipiran.ir) data on Iranian mutual funds and ETFs: NAV, returns, size, managers.",
+  "version": "0.2.2+skill.8c86e5b4f4",
+  "description": "Read-only Fipiran (fipiran.ir) data on Iranian mutual funds and ETFs: NAV, returns, size, managers. (fipiran.ir) فیپیران — صندوق\u200cهای سرمایه\u200cگذاری و ETF: ارزش هر واحد، بازده، اندازه، مدیر، مقایسهٔ صندوق\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

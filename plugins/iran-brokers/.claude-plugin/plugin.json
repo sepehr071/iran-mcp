@@ -1,8 +1,8 @@
 {
   "name": "iran-brokers",
   "displayName": "Iran Brokers Market Data",
-  "version": "0.2.3",
-  "description": "Read-only Iran broker data from Mofid and Agah: stocks, funds, options, bonds, gold, education.",
+  "version": "0.2.3+skill.9f3ebde563",
+  "description": "Read-only Iran broker data from Mofid and Agah: stocks, funds, options, bonds, gold, education. (emofid.com) کارگزاری مفید، کارگزاری آگاه — سهام، صندوق\u200cها، اختیار معامله، اوراق و صکوک، طلا و سکه، دیده\u200cبان، اطلاعیه\u200cهای کدال از دو کارگزاری (ریال)",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

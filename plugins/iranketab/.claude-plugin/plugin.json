@@ -1,8 +1,8 @@
 {
   "name": "iranketab",
   "displayName": "Iranketab Books",
-  "version": "0.2.3",
-  "description": "Read-only Iranketab (iranketab.ir) books: search, translations compared, ratings, reviews, prices.",
+  "version": "0.2.3+skill.15a1b7a364",
+  "description": "Read-only Iranketab (iranketab.ir) books: search, translations compared, ratings, reviews, prices. (iranketab.ir) ایران\u200cکتاب — کتاب چاپی: مقایسهٔ ترجمه\u200cها و چاپ\u200cها، امتیاز، نظرها، قیمت",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

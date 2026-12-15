@@ -1,8 +1,8 @@
 {
   "name": "mosbatesabz",
   "displayName": "Mosbat-e Sabz",
-  "version": "0.1.0",
-  "description": "Unofficial read-only Mosbat-e Sabz product catalog with brands, package sizes and prices.",
+  "version": "0.1.0+skill.73ec539191",
+  "description": "Unofficial read-only Mosbat-e Sabz product catalog with brands, package sizes and prices. (mosbatesabz.com) مثبت سبز — مقایسهٔ برند، سازنده، اندازهٔ بسته، قیمت و موجودی محصولات داروخانه",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

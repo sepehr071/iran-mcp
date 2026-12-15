@@ -1,8 +1,8 @@
 {
   "name": "persian-wikipedia",
   "displayName": "Persian Wikipedia",
-  "version": "0.1.0",
-  "description": "Read-only Persian Wikipedia (fa.wikipedia.org): search, summaries, article text, nearby places.",
+  "version": "0.1.0+skill.a32611fbc6",
+  "description": "Read-only Persian Wikipedia (fa.wikipedia.org): search, summaries, article text, nearby places. (fa.wikipedia.org) ویکی\u200cپدیای فارسی — جست\u200cوجوی مقاله، خلاصه، متن کامل و بخش\u200cها، جعبهٔ اطلاعات، داغ\u200cترین\u200cها، مکان\u200cهای نزدیک",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

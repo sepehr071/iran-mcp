@@ -1,8 +1,8 @@
 {
   "name": "digiato",
   "displayName": "Digiato Tech News",
-  "version": "0.1.2",
-  "description": "Read-only Digiato tech news: latest, by category, search, full articles, reviews and tags.",
+  "version": "0.1.2+skill.e21eed6dde",
+  "description": "Read-only Digiato tech news: latest, by category, search, full articles, reviews and tags. (digiato.com) دیجیاتو — خبر فناوری: تازه\u200cها، بر اساس دسته و برچسب، جست\u200cوجو، نقدها، متن کامل",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

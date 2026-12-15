@@ -1,8 +1,8 @@
 {
   "name": "cbi",
   "displayName": "Central Bank of Iran",
-  "version": "0.2.2",
-  "description": "Read-only Central Bank of Iran (cbi.ir): official FX rates, inflation, policy rates, news.",
+  "version": "0.2.2+skill.287313b236",
+  "description": "Read-only Central Bank of Iran (cbi.ir): official FX rates, inflation, policy rates, news. (cbi.ir) بانک مرکزی — نرخ رسمی ارز و تاریخچهٔ آن، تورم، نرخ\u200cهای سیاستی، نقدینگی، حراج اوراق، خبرها (ریال)",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

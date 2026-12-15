@@ -1,8 +1,8 @@
 {
   "name": "papion",
   "displayName": "Sarashpaz Papion",
-  "version": "0.1.0",
-  "description": "Read-only Papion Persian recipe search, ingredients, instructions, times and categories.",
+  "version": "0.1.0+skill.042030aa8d",
+  "description": "Read-only Papion Persian recipe search, ingredients, instructions, times and categories. (sarashpazpapion.com) سرآشپز پاپیون — یافتن دستور غذا، مقدار مواد اولیه، تعداد نفرات، زمان پخت و مراحل آماده\u200cسازی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

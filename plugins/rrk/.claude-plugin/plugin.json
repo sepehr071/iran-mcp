@@ -1,8 +1,8 @@
 {
   "name": "rrk",
   "displayName": "Official Gazette of Iran",
-  "version": "0.2.2",
-  "description": "Read-only Official Gazette of Iran (rrk.ir): search laws and rulings, read their text.",
+  "version": "0.2.2+skill.bada7c187f",
+  "description": "Read-only Official Gazette of Iran (rrk.ir): search laws and rulings, read their text. (rrk.ir) روزنامهٔ رسمی — قوانین، مصوبات و آرای منتشرشده در روزنامهٔ رسمی: جست\u200cوجو، تازه\u200cترین\u200cها، متن کامل",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

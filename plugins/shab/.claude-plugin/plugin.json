@@ -1,8 +1,8 @@
 {
   "name": "shab",
   "displayName": "Shab villa rentals",
-  "version": "0.1.0",
-  "description": "Read-only Shab tools for Iranian villa and apartment listings, rates, rules and reviews.",
+  "version": "0.1.0+skill.14e37cb49a",
+  "description": "Read-only Shab tools for Iranian villa and apartment listings, rates, rules and reviews. (shab.ir) شب — یافتن ویلاهای ساحلی، جنگلی یا استخردار، بررسی قوانین اقامتگاه و قیمت هر شب در ماه شمسی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

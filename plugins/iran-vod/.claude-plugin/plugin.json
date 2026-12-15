@@ -1,8 +1,8 @@
 {
   "name": "iran-vod",
   "displayName": "Filimo and Namava",
-  "version": "0.2.2",
-  "description": "Read-only Filimo and Namava catalogs: search, title details, episodes, new, genres, where to watch.",
+  "version": "0.2.2+skill.d8ef0c1e71",
+  "description": "Read-only Filimo and Namava catalogs: search, title details, episodes, new, genres, where to watch. (filimo.com) فیلیمو، نماوا — فیلم و سریال در فیلیمو و نماوا: جست\u200cوجو، کجا ببینیم، جزئیات، قسمت\u200cها، تازه\u200cها، مجموعه\u200cها، اشتراک\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

@@ -1,8 +1,8 @@
 {
   "name": "iran-cloud-status",
   "displayName": "Iran Cloud Status",
-  "version": "0.2.2",
-  "description": "Read-only status, incidents and prices of Iranian clouds: Arvan, Hamravesh, Chabokan, Liara, more.",
+  "version": "0.2.2+skill.c09c27c096",
+  "description": "Read-only status, incidents and prices of Iranian clouds: Arvan, Hamravesh, Chabokan, Liara, more. (arvancloud.ir) ابر آروان، هم\u200cروش، چابکان، لیارا — وضعیت لحظه\u200cای، قطعی\u200cها، تعمیرات برنامه\u200cریزی\u200cشده، پایداری، مقایسهٔ قیمت\u200cهای عمومی",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

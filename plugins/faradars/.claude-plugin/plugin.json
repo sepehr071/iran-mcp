@@ -1,8 +1,8 @@
 {
   "name": "faradars",
   "displayName": "Faradars Courses",
-  "version": "0.2.3",
-  "description": "Read-only Faradars (faradars.org) courses: search, prices, syllabus, reviews, instructors, magazine.",
+  "version": "0.2.3+skill.301a7ed4b8",
+  "description": "Read-only Faradars (faradars.org) courses: search, prices, syllabus, reviews, instructors, magazine. (faradars.org) فرادرس — دوره\u200cهای آموزشی فارسی: قیمت، سرفصل، مدرس، مسیر یادگیری، تخفیف\u200cها",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

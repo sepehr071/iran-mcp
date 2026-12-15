@@ -1,8 +1,8 @@
 {
   "name": "swapwallet",
   "displayName": "SwapWallet",
-  "version": "1.0.1",
-  "description": "Crypto wallet: balances, P&L, history. Swaps, transfers and withdrawals need Telegram approval.",
+  "version": "1.0.1+skill.12ea15a749",
+  "description": "Crypto wallet: balances, P&L, history. Swaps, transfers and withdrawals need Telegram approval. (swapwallet.app) سواپ\u200cولت — خواندن موجودی، سود و زیان و تاریخچه؛ درخواست سواپ، انتقال و برداشت که فقط بعد از تأیید شما در تلگرام انجام می\u200cشود",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

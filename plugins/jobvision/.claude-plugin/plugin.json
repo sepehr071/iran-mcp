@@ -1,8 +1,8 @@
 {
   "name": "jobvision",
   "displayName": "Jobvision Jobs",
-  "version": "0.2.2",
-  "description": "Read-only Jobvision (jobvision.ir) Iran jobs: search ads, job and company details, advertised pay.",
+  "version": "0.2.2+skill.e619cff945",
+  "description": "Read-only Jobvision (jobvision.ir) Iran jobs: search ads, job and company details, advertised pay. (jobvision.ir) جاب\u200cویژن — جست\u200cوجوی شغل، حقوق اعلام\u200cشده، شرکت\u200cها، تجربهٔ مصاحبه، بازار کار",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",

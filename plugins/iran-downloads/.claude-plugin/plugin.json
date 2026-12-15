@@ -1,8 +1,8 @@
 {
   "name": "iran-downloads",
   "displayName": "Iran Software Downloads",
-  "version": "0.2.3",
-  "description": "Unofficial read-only metadata search of Soft98, P30Download, Downloadly and VGDL. Links only.",
+  "version": "0.2.3+skill.ffe4a1f137",
+  "description": "Unofficial read-only metadata search of Soft98, P30Download, Downloadly and VGDL. Links only. (soft98.ir) سافت۹۸، P30Download، Downloadly، VGDL — جست\u200cوجوی فقط\u200cفراداده در سایت\u200cهای دانلود نرم\u200cافزار و بازی: صفحهٔ مطلب را می\u200cدهد، نه لینک دانلود",
   "author": {
     "name": "Sepehr Radmard",
     "email": "sepehrr80@gmail.com",
